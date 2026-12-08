@@ -169,7 +169,7 @@ date,topic,countries,sources,cities,best_rank,peak_traffic
 2026-11-24,mukbang,8,1,0,2,0
 2026-11-24,numberblocks,8,1,0,2,0
 2026-11-24,new york,8,1,0,1,0
-2026-11-24,Champions League,7,2,4,7,500
+2026-11-24,champions league,7,2,4,7,500
 2026-11-24,love songs,7,1,0,1,0
 2026-11-24,pakistani drama,7,1,0,1,0
 2026-11-24,dar-e-nijaat,7,1,0,1,0
@@ -240,7 +240,6 @@ date,topic,countries,sources,cities,best_rank,peak_traffic
 2026-11-24,jynxzi,6,1,0,3,0
 2026-11-24,outdoor boys,6,1,0,2,0
 2026-11-24,xqc,6,1,0,3,0
-2026-11-24,nfl highlights,6,1,0,2,0
 2026-11-24,old macdonald had a farm,6,1,0,1,0
 2026-11-24,would you rather,6,1,0,6,0
 2026-11-24,yoga with adriene,6,1,0,2,0
@@ -305,8 +304,8 @@ date,topic,countries,sources,cities,best_rank,peak_traffic
 2026-11-24,best cars gta 6,5,1,0,3,0
 2026-11-24,gothamchess,5,1,0,5,0
 2026-11-24,xpeng l03,5,1,0,4,0
-2026-11-24,top 10 songs of the week,5,1,0,1,0
 2026-11-24,best controller settings for fortnite,5,1,0,4,0
+2026-11-24,caseoh,5,1,0,4,0
 2026-11-24,in this town,5,1,0,2,0
 2026-11-24,lindsay clancy,5,1,0,3,0
 2026-11-24,zhc,5,1,0,6,0
@@ -329,7 +328,6 @@ date,topic,countries,sources,cities,best_rank,peak_traffic
 2026-11-24,top 10 pakistani dramas,4,1,0,2,0
 2026-11-24,emraan hashmi song,4,1,0,2,0
 2026-11-24,old songs,4,1,0,1,0
-2026-11-24,yo yo honey singh,4,1,0,3,0
 2026-11-24,sad song,4,1,0,2,0
 2026-11-24,zumba dance,4,1,0,1,0
 2026-11-24,why this kolaveri song,4,1,0,2,0
@@ -344,7 +342,6 @@ date,topic,countries,sources,cities,best_rank,peak_traffic
 2026-11-24,sheru bhai,4,1,0,2,0
 2026-11-24,norris nuts,4,1,0,2,0
 2026-11-24,caylus,4,1,0,5,0
-2026-11-24,hindi songs,4,1,0,2,0
 2026-11-24,sam and colby,4,1,0,5,0
 2026-11-24,queens of the stone age,4,1,0,5,0
 2026-11-24,kalogeras sisters,4,1,0,2,0
@@ -388,15 +385,16 @@ date,topic,countries,sources,cities,best_rank,peak_traffic
 2026-11-24,Manchester United,3,2,0,7,0
 2026-11-24,new malayalam full movie,3,1,0,1,0
 2026-11-24,formula 1,3,1,0,1,0
-2026-11-24,qawwali,3,1,0,1,0
 2026-11-24,iphone duo,3,1,0,4,0
 2026-11-24,top 10 nba,3,1,0,2,0
 2026-11-24,you are my sunshine,3,1,0,3,0
+2026-11-24,top 10 sad songs,3,1,0,2,0
 2026-11-24,prestonplayz,3,1,0,5,0
 2026-11-24,korean drama,3,1,0,1,0
 2026-11-24,efootball,3,1,0,4,0
 2026-11-24,rudolph the red nosed reindeer,3,1,0,2,0
 2026-11-24,christmas ambience,3,1,0,5,0
+2026-11-24,backrooms,3,1,0,8,0
 2026-11-24,how to fish,3,1,0,1,0
 2026-11-24,how to save a life,3,1,0,1,0
 2026-11-24,shakira,3,1,0,3,0
@@ -409,6 +407,7 @@ date,topic,countries,sources,cities,best_rank,peak_traffic
 2026-11-24,bad bunny,3,1,0,1,0
 2026-11-24,elvis presley,3,1,0,7,0
 2026-11-24,yolanda,3,1,0,10,0
+2026-11-24,best song ever,3,1,0,5,0
 2026-11-24,karaoke songs,3,1,0,2,0
 2026-11-24,dance,3,1,0,4,0
 2026-11-24,what is love dance,3,1,0,3,0
@@ -443,7 +442,6 @@ date,topic,countries,sources,cities,best_rank,peak_traffic
 2026-11-24,gulbahar,1,1,0,6,0
 2026-11-24,google,1,1,0,7,0
 2026-11-24,Bitcoin,1,1,0,7,0
-2026-11-24,o holy night,1,1,0,8,0
 2026-11-24,jo bachay hain sang samait lo,1,1,0,1,0
 2026-11-24,genshin impact,1,1,0,7,0
 2026-11-24,parrotx2,1,1,0,9,0
@@ -551,7 +549,7 @@ date,topic,countries,sources,cities,best_rank,peak_traffic
 2026-11-25,best part,11,1,0,1,0
 2026-11-25,Bruno Fernandes,10,2,16,3,500
 2026-11-25,Jensen Huang,10,3,9,1,110888
-2026-11-25,Champions League,10,2,7,1,0
+2026-11-25,champions league,10,2,7,1,0
 2026-11-25,Lammens,10,1,47,1,0
 2026-11-25,why this kolaveri di,10,1,0,1,0
 2026-11-25,new movie,10,1,0,2,0
@@ -792,7 +790,6 @@ date,topic,countries,sources,cities,best_rank,peak_traffic
 2026-11-25,top 10 pakistani dramas,4,1,0,2,0
 2026-11-25,indian songs,4,1,0,2,0
 2026-11-25,best of luck nikki,4,1,0,3,0
-2026-11-25,yo yo honey singh,4,1,0,3,0
 2026-11-25,emraan hashmi song,4,1,0,2,0
 2026-11-25,cid,4,1,0,2,0
 2026-11-25,karan aujla,4,1,0,3,0
@@ -808,12 +805,12 @@ date,topic,countries,sources,cities,best_rank,peak_traffic
 2026-11-25,off campus,4,1,0,5,0
 2026-11-25,epl highlights,4,1,0,2,0
 2026-11-25,norris nuts,4,1,0,2,0
-2026-11-25,hindi songs,4,1,0,3,0
 2026-11-25,new punjabi song 2026,4,1,0,2,0
 2026-11-25,top 10 best songs,4,1,0,5,0
 2026-11-25,queens of the stone age,4,1,0,5,0
 2026-11-25,whistlindiesel,4,1,0,6,0
 2026-11-25,zoink,4,1,0,6,0
+2026-11-25,top 10 sad songs,4,1,0,2,0
 2026-11-25,rudolph the red nosed reindeer,4,1,0,3,0
 2026-11-25,in this town,4,1,0,3,0
 2026-11-25,you are my sunshine,4,1,0,3,0
@@ -836,7 +833,6 @@ date,topic,countries,sources,cities,best_rank,peak_traffic
 2026-11-25,Lisa,4,1,0,2,0
 2026-11-25,babymonster,4,1,0,4,0
 2026-11-25,rihanna,4,1,0,4,0
-2026-11-25,top 10 songs of the week,4,1,0,2,0
 2026-11-25,omz,4,1,0,4,0
 2026-11-25,ninja kidz,4,1,0,6,0
 2026-11-25,bing,4,1,0,4,0
@@ -852,21 +848,23 @@ date,topic,countries,sources,cities,best_rank,peak_traffic
 2026-11-25,USAID,3,1,12,11,0
 2026-11-25,Vini,3,2,3,2,0
 2026-11-25,Napoli,3,2,6,3,0
+2026-11-25,Barcelona,3,1,9,11,0
 2026-11-25,Liverpool,3,2,4,2,0
-2026-11-25,qawwali,3,1,0,1,0
 2026-11-25,cristiano ronaldo,3,1,0,3,0
 2026-11-25,home alone,3,1,0,1,0
 2026-11-25,why don't you spend the night,3,1,0,5,0
 2026-11-25,iphone duo,3,1,0,4,0
+2026-11-25,caseoh,3,1,0,3,0
 2026-11-25,efootball,3,1,0,4,0
 2026-11-25,sheru bhai,3,1,0,3,0
 2026-11-25,masha and the bear,3,1,0,4,0
 2026-11-25,top 10 respect moments in football,3,1,0,3,0
 2026-11-25,christmas ambience,3,1,0,5,0
-2026-11-25,nfl highlights,3,1,0,3,0
+2026-11-25,backrooms,3,1,0,8,0
 2026-11-25,unstoppable,3,1,0,2,0
 2026-11-25,sonic,3,1,0,5,0
 2026-11-25,united stand,3,1,0,3,0
+2026-11-25,best song ever,3,1,0,3,0
 2026-11-25,erling haaland,3,1,0,4,0
 2026-11-25,karaoke songs,3,1,0,2,0
 2026-11-25,dance,3,1,0,3,0
@@ -888,6 +886,7 @@ date,topic,countries,sources,cities,best_rank,peak_traffic
 2026-11-25,pokemon,2,1,0,4,0
 2026-11-25,genshin impact,2,1,0,7,0
 2026-11-25,lil wayne,2,1,0,6,0
+2026-11-25,Gadi Eisenkot,1,1,0,4,200
 2026-11-25,Alberto Núñez Feijóo,1,1,0,13,8100
 2026-11-25,Pedro Sánchez,1,1,0,25,5700
 2026-11-25,.xxx,1,1,0,3,36600
@@ -899,7 +898,6 @@ date,topic,countries,sources,cities,best_rank,peak_traffic
 2026-11-25,Dalot,1,1,2,29,0
 2026-11-25,Doku,1,1,0,1,0
 2026-11-25,Bitcoin,1,1,0,8,0
-2026-11-25,o holy night,1,1,0,7,0
 2026-11-25,israel adesanya,1,1,0,6,0
 2026-11-25,cheema y,1,1,0,7,0
 2026-11-25,parrotx2,1,1,0,10,0
@@ -958,7 +956,7 @@ date,topic,countries,sources,cities,best_rank,peak_traffic
 2026-11-26,jordan matter,14,1,0,1,0
 2026-11-26,verity,14,1,0,1,0
 2026-11-26,paw patrol,14,1,0,1,0
-2026-11-26,Champions League,13,3,11,1,100
+2026-11-26,champions league,13,3,11,1,100
 2026-11-26,Lammens,13,1,23,1,0
 2026-11-26,avengers doomsday trailer,13,1,0,1,0
 2026-11-26,english songs,13,1,0,1,0
@@ -1144,6 +1142,7 @@ date,topic,countries,sources,cities,best_rank,peak_traffic
 2026-11-26,english,6,1,0,3,0
 2026-11-26,twinkle twinkle little star,6,1,0,7,0
 2026-11-26,top 10 movies 2026,6,1,0,4,0
+2026-11-26,backrooms,6,1,0,5,0
 2026-11-26,nba,6,1,0,1,0
 2026-11-26,ksi,6,1,0,3,0
 2026-11-26,how to draw christmas stuff,6,1,0,2,0
@@ -1209,8 +1208,10 @@ date,topic,countries,sources,cities,best_rank,peak_traffic
 2026-11-26,yoga bikini,5,1,0,6,0
 2026-11-26,lindsay clancy,5,1,0,2,0
 2026-11-26,quando rondo,5,1,0,3,0
+2026-11-26,top 10 sad songs,5,1,0,1,0
 2026-11-26,sml,5,1,0,1,0
 2026-11-26,new trailers,5,1,0,3,0
+2026-11-26,caseoh,5,1,0,4,0
 2026-11-26,white screen,5,1,0,3,0
 2026-11-26,korean drama,5,1,0,1,0
 2026-11-26,best song,5,1,0,1,0
@@ -1239,7 +1240,6 @@ date,topic,countries,sources,cities,best_rank,peak_traffic
 2026-11-26,english movie,4,1,0,1,0
 2026-11-26,best of luck nikki,4,1,0,3,0
 2026-11-26,emraan hashmi song,4,1,0,2,0
-2026-11-26,yo yo honey singh,4,1,0,4,0
 2026-11-26,cid,4,1,0,2,0
 2026-11-26,karan aujla,4,1,0,4,0
 2026-11-26,why this kolaveri song,4,1,0,2,0
@@ -1255,7 +1255,6 @@ date,topic,countries,sources,cities,best_rank,peak_traffic
 2026-11-26,taarak mehta ka ooltah chashmah,4,1,0,4,0
 2026-11-26,off campus,4,1,0,4,0
 2026-11-26,norris nuts,4,1,0,3,0
-2026-11-26,hindi songs,4,1,0,3,0
 2026-11-26,new punjabi song 2026,4,1,0,2,0
 2026-11-26,rudolph the red nosed reindeer,4,1,0,1,0
 2026-11-26,caylus,4,1,0,6,0
@@ -1265,7 +1264,6 @@ date,topic,countries,sources,cities,best_rank,peak_traffic
 2026-11-26,how to crochet for beginners,4,1,0,6,0
 2026-11-26,new zealand,4,1,0,1,0
 2026-11-26,top 10 nba,4,1,0,2,0
-2026-11-26,top 10 songs of the week,4,1,0,2,0
 2026-11-26,kalogeras sisters,4,1,0,4,0
 2026-11-26,prestonplayz,4,1,0,7,0
 2026-11-26,zoink,4,1,0,6,0
@@ -1285,6 +1283,7 @@ date,topic,countries,sources,cities,best_rank,peak_traffic
 2026-11-26,top 10 christmas songs,4,1,0,1,0
 2026-11-26,dazn,4,1,0,2,0
 2026-11-26,what is love remix,4,1,0,3,0
+2026-11-26,Barcelona,4,1,0,4,0
 2026-11-26,love,4,1,0,2,0
 2026-11-26,jennie,4,1,0,3,0
 2026-11-26,anime,4,1,0,2,0
@@ -1304,7 +1303,6 @@ date,topic,countries,sources,cities,best_rank,peak_traffic
 2026-11-26,bayern,3,2,4,1,0
 2026-11-26,jo bachay hain sang samait lo,3,1,0,1,0
 2026-11-26,live,3,1,0,4,0
-2026-11-26,qawwali,3,1,0,1,0
 2026-11-26,home alone,3,1,0,1,0
 2026-11-26,cristiano ronaldo,3,1,0,2,0
 2026-11-26,christmas ambience,3,1,0,5,0
@@ -1314,6 +1312,7 @@ date,topic,countries,sources,cities,best_rank,peak_traffic
 2026-11-26,why michael jackson,3,1,0,4,0
 2026-11-26,sonic,3,1,0,5,0
 2026-11-26,aphmau,3,1,0,4,0
+2026-11-26,best song ever,3,1,0,5,0
 2026-11-26,jingle bell rock,3,1,0,3,0
 2026-11-26,dance,3,1,0,3,0
 2026-11-26,what is love dance,3,1,0,3,0
@@ -1329,7 +1328,6 @@ date,topic,countries,sources,cities,best_rank,peak_traffic
 2026-11-26,pokemon,2,1,0,4,0
 2026-11-26,uzak sehir,2,1,0,2,0
 2026-11-26,how to beat,2,1,0,6,0
-2026-11-26,o holy night,2,1,0,7,0
 2026-11-26,yolanda,2,1,0,6,0
 2026-11-26,why do we fall,2,1,0,6,0
 2026-11-26,parrotx2,2,1,0,9,0
@@ -1349,7 +1347,6 @@ date,topic,countries,sources,cities,best_rank,peak_traffic
 2026-11-26,karaoke songs,1,1,0,2,0
 2026-11-26,cheema y,1,1,0,6,0
 2026-11-26,Luka,1,1,0,9,0
-2026-11-26,nfl highlights,1,1,0,7,0
 2026-11-26,wwe raw,1,1,0,4,0
 2026-11-27,Thanksgiving,32,3,57,1,11498
 2026-11-27,Black Friday,29,2,58,1,500
@@ -1598,7 +1595,6 @@ date,topic,countries,sources,cities,best_rank,peak_traffic
 2026-11-27,nick eh 30,6,1,0,1,0
 2026-11-27,new movies,6,1,0,1,0
 2026-11-27,prestonplayz,6,1,0,7,0
-2026-11-27,nfl highlights,6,1,0,2,0
 2026-11-27,how to beat,6,1,0,7,0
 2026-11-27,xbox,6,1,0,6,0
 2026-11-27,zhc,6,1,0,6,0
@@ -1657,7 +1653,6 @@ date,topic,countries,sources,cities,best_rank,peak_traffic
 2026-11-27,joe bartolozzi,5,1,0,2,0
 2026-11-27,lindsay clancy,5,1,0,2,0
 2026-11-27,outdoor boys,5,1,0,2,0
-2026-11-27,top 10 songs of the week,5,1,0,1,0
 2026-11-27,quizzes,5,1,0,5,0
 2026-11-27,yoga bikini,5,1,0,6,0
 2026-11-27,top 10 best songs,5,1,0,4,0
@@ -1697,11 +1692,9 @@ date,topic,countries,sources,cities,best_rank,peak_traffic
 2026-11-27,top 10 pakistani dramas,4,1,0,2,0
 2026-11-27,indian songs,4,1,0,2,0
 2026-11-27,emraan hashmi song,4,1,0,3,0
-2026-11-27,yo yo honey singh,4,1,0,4,0
 2026-11-27,karan aujla,4,1,0,4,0
 2026-11-27,yeh rishta kya kehlata hai,4,1,0,2,0
 2026-11-27,best of luck nikki,4,1,0,4,0
-2026-11-27,qawwali,4,1,0,1,0
 2026-11-27,tamil full movie,4,1,0,1,0
 2026-11-27,live news,4,1,0,1,0
 2026-11-27,new movie trailer,4,1,0,3,0
@@ -1711,7 +1704,6 @@ date,topic,countries,sources,cities,best_rank,peak_traffic
 2026-11-27,taarak mehta ka ooltah chashmah,4,1,0,3,0
 2026-11-27,new punjabi song 2026,4,1,0,2,0
 2026-11-27,rudolph the red nosed reindeer,4,1,0,1,0
-2026-11-27,hindi songs,4,1,0,3,0
 2026-11-27,new zealand,4,1,0,1,0
 2026-11-27,documentaries,4,1,0,4,0
 2026-11-27,queens of the stone age,4,1,0,5,0
@@ -1721,6 +1713,7 @@ date,topic,countries,sources,cities,best_rank,peak_traffic
 2026-11-27,uzak sehir,4,1,0,5,0
 2026-11-27,jingle bell rock,4,1,0,4,0
 2026-11-27,aphmau,4,1,0,5,0
+2026-11-27,best song ever,4,1,0,6,0
 2026-11-27,pictures,4,1,0,1,0
 2026-11-27,welcome welcome,4,1,0,2,0
 2026-11-27,what is the,4,1,0,2,0
@@ -1738,6 +1731,7 @@ date,topic,countries,sources,cities,best_rank,peak_traffic
 2026-11-27,omz,4,1,0,2,0
 2026-11-27,top 10 games,4,1,0,5,0
 2026-11-27,ai movies,4,1,0,1,0
+2026-11-27,top 10 sad songs,4,1,0,1,0
 2026-11-27,why did i get married again,4,1,0,1,0
 2026-11-27,zombie full movie,4,1,0,3,0
 2026-11-27,what is love dance,4,1,0,3,0
@@ -1750,6 +1744,7 @@ date,topic,countries,sources,cities,best_rank,peak_traffic
 2026-11-27,live,3,1,0,4,0
 2026-11-27,norris nuts,3,1,0,3,0
 2026-11-27,billie jean,3,1,0,8,0
+2026-11-27,caseoh,3,1,0,4,0
 2026-11-27,sad song,3,1,0,2,0
 2026-11-27,game,3,1,0,3,0
 2026-11-27,why don't you spend the night,3,1,0,1,0
@@ -1772,7 +1767,8 @@ date,topic,countries,sources,cities,best_rank,peak_traffic
 2026-11-27,Afghanistan,2,1,20,9,0
 2026-11-27,jo bachay hain sang samait lo,2,1,0,1,0
 2026-11-27,epl highlights,2,1,0,9,0
-2026-11-27,Champions League,2,1,0,1,0
+2026-11-27,backrooms,2,1,0,8,0
+2026-11-27,champions league,2,1,0,1,0
 2026-11-27,cristiano ronaldo,2,1,0,3,0
 2026-11-27,valorant,2,1,0,2,0
 2026-11-27,hurmat drama,2,1,0,1,0
@@ -1783,6 +1779,7 @@ date,topic,countries,sources,cities,best_rank,peak_traffic
 2026-11-27,Alberto Núñez Feijóo,1,1,0,5,26765
 2026-11-27,Pedro Sánchez,1,1,0,8,18499
 2026-11-27,Hoofdpagina,1,1,0,1,50900
+2026-11-27,Barcelona,1,1,2,25,0
 2026-11-27,Sporting,1,1,1,4,0
 2026-11-27,Amad,1,1,1,8,0
 2026-11-27,delimitation bill,1,1,16,5,0
@@ -1791,7 +1788,6 @@ date,topic,countries,sources,cities,best_rank,peak_traffic
 2026-11-27,bayern,1,1,0,1,0
 2026-11-27,Doku,1,1,0,1,0
 2026-11-27,psg,1,1,0,6,0
-2026-11-27,o holy night,1,1,0,8,0
 2026-11-27,Vini,1,1,0,2,0
 2026-11-27,israel adesanya,1,1,0,5,0
 2026-11-27,pokemon,1,1,0,4,0
@@ -2107,7 +2103,6 @@ date,topic,countries,sources,cities,best_rank,peak_traffic
 2026-11-28,yoga with adriene,5,1,0,3,0
 2026-11-28,fireplace,5,1,0,1,0
 2026-11-28,lindsay clancy,5,1,0,6,0
-2026-11-28,nfl highlights,5,1,0,2,0
 2026-11-28,top 10 respect moments in football,5,1,0,3,0
 2026-11-28,christmas ambience,5,1,0,3,0
 2026-11-28,linkin park,5,1,0,8,0
@@ -2131,7 +2126,6 @@ date,topic,countries,sources,cities,best_rank,peak_traffic
 2026-11-28,vishnu sahasranamam,4,1,0,2,0
 2026-11-28,best of luck nikki,4,1,0,3,0
 2026-11-28,emraan hashmi song,4,1,0,2,0
-2026-11-28,yo yo honey singh,4,1,0,4,0
 2026-11-28,cid,4,1,0,2,0
 2026-11-28,cash,4,1,0,4,0
 2026-11-28,karan aujla,4,1,0,4,0
@@ -2156,11 +2150,9 @@ date,topic,countries,sources,cities,best_rank,peak_traffic
 2026-11-28,xrp news today,4,1,0,4,0
 2026-11-28,caylus,4,1,0,5,0
 2026-11-28,new punjabi song 2026,4,1,0,2,0
-2026-11-28,top 10 songs of the week,4,1,0,1,0
 2026-11-28,queens of the stone age,4,1,0,5,0
 2026-11-28,rudolph the red nosed reindeer,4,1,0,1,0
 2026-11-28,xpeng l03,4,1,0,6,0
-2026-11-28,hindi songs,4,1,0,3,0
 2026-11-28,zoink,4,1,0,6,0
 2026-11-28,trump,4,1,0,2,0
 2026-11-28,ninja kidz,4,1,0,8,0
@@ -2190,6 +2182,7 @@ date,topic,countries,sources,cities,best_rank,peak_traffic
 2026-11-28,king von,4,1,0,4,0
 2026-11-28,dance,4,1,0,3,0
 2026-11-28,best movies 2026,4,1,0,1,0
+2026-11-28,top 10 sad songs,4,1,0,2,0
 2026-11-28,why did i get married again,4,1,0,1,0
 2026-11-28,zombie full movie,4,1,0,3,0
 2026-11-28,cortis,4,1,0,2,0
@@ -2198,11 +2191,11 @@ date,topic,countries,sources,cities,best_rank,peak_traffic
 2026-11-28,Hong Kong,3,2,0,3,6204
 2026-11-28,indian songs,3,1,0,2,0
 2026-11-28,rutba drama,3,1,0,3,0
-2026-11-28,qawwali,3,1,0,1,0
 2026-11-28,live,3,1,0,4,0
 2026-11-28,twinkle twinkle little star,3,1,0,7,0
 2026-11-28,kalogeras sisters,3,1,0,4,0
 2026-11-28,pokemon,3,1,0,5,0
+2026-11-28,best song ever,3,1,0,6,0
 2026-11-28,korean drama,3,1,0,1,0
 2026-11-28,dj song,3,1,0,1,0
 2026-11-28,efootball,3,1,0,2,0
@@ -2229,22 +2222,25 @@ date,topic,countries,sources,cities,best_rank,peak_traffic
 2026-11-28,google,2,2,2,7,0
 2026-11-28,uzak sehir,2,1,0,5,0
 2026-11-28,billie jean,2,1,0,8,0
+2026-11-28,backrooms,2,1,0,10,0
 2026-11-28,yeraltı,2,1,0,2,0
 2026-11-28,cristiano ronaldo,2,1,0,3,0
 2026-11-28,valorant,2,1,0,2,0
 2026-11-28,erling haaland,2,1,0,5,0
+2026-11-28,caseoh,2,1,0,4,0
 2026-11-28,newjeans,2,1,0,5,0
 2026-11-28,lil wayne,2,1,0,7,0
 2026-11-28,Alberto Núñez Feijóo,1,1,0,8,18681
 2026-11-28,Pedro Sánchez,1,1,0,12,12818
 2026-11-28,miss universe 2026,1,1,0,2,6700
+2026-11-28,Barcelona,1,1,2,17,0
 2026-11-28,Coventry,1,1,3,11,0
 2026-11-28,delimitation bill,1,1,10,4,0
+2026-11-28,Gadi Eisenkot,1,1,3,30,0
 2026-11-28,Amad,1,1,1,23,0
 2026-11-28,Doku,1,1,0,1,0
-2026-11-28,Champions League,1,1,0,5,0
+2026-11-28,champions league,1,1,0,5,0
 2026-11-28,Christmas,1,1,0,4,0
-2026-11-28,o holy night,1,1,0,7,0
 2026-11-28,Napoli,1,1,0,10,0
 2026-11-28,Vini,1,1,0,2,0
 2026-11-28,Enzo,1,1,0,8,0
@@ -2546,7 +2542,6 @@ date,topic,countries,sources,cities,best_rank,peak_traffic
 2026-11-29,top 10 christmas songs,5,1,0,1,0
 2026-11-29,caylus,5,1,0,4,0
 2026-11-29,quizzes,5,1,0,4,0
-2026-11-29,top 10 songs of the week,5,1,0,2,0
 2026-11-29,animal,5,1,0,3,0
 2026-11-29,documentaries,5,1,0,4,0
 2026-11-29,olivia dean,5,1,0,2,0
@@ -2590,7 +2585,6 @@ date,topic,countries,sources,cities,best_rank,peak_traffic
 2026-11-29,top 10 pakistani dramas,4,1,0,2,0
 2026-11-29,emraan hashmi song,4,1,0,2,0
 2026-11-29,yeralti,4,1,0,3,0
-2026-11-29,yo yo honey singh,4,1,0,4,0
 2026-11-29,jailer 2 movie,4,1,0,3,0
 2026-11-29,karan aujla,4,1,0,4,0
 2026-11-29,xiaomi 17 pro max,4,1,0,6,0
@@ -2604,7 +2598,6 @@ date,topic,countries,sources,cities,best_rank,peak_traffic
 2026-11-29,karuppu song,4,1,0,4,0
 2026-11-29,what is trading,4,1,0,1,0
 2026-11-29,norris nuts,4,1,0,1,0
-2026-11-29,hindi songs,4,1,0,2,0
 2026-11-29,queens of the stone age,4,1,0,6,0
 2026-11-29,rudolph the red nosed reindeer,4,1,0,1,0
 2026-11-29,yoga bikini,4,1,0,5,0
@@ -2633,6 +2626,7 @@ date,topic,countries,sources,cities,best_rank,peak_traffic
 2026-11-29,omz,4,1,0,1,0
 2026-11-29,top 10 games,4,1,0,5,0
 2026-11-29,best movies 2026,4,1,0,1,0
+2026-11-29,top 10 sad songs,4,1,0,2,0
 2026-11-29,why did i get married again,4,1,0,1,0
 2026-11-29,zombie full movie,4,1,0,3,0
 2026-11-29,blackpink,4,1,0,7,0
@@ -2645,7 +2639,6 @@ date,topic,countries,sources,cities,best_rank,peak_traffic
 2026-11-29,Lammens,3,1,4,13,0
 2026-11-29,indian songs,3,1,0,2,0
 2026-11-29,vishnu sahasranamam,3,1,0,2,0
-2026-11-29,qawwali,3,1,0,1,0
 2026-11-29,hurmat,3,1,0,3,0
 2026-11-29,twinkle twinkle little star,3,1,0,9,0
 2026-11-29,abc,3,1,0,3,0
@@ -2682,15 +2675,16 @@ date,topic,countries,sources,cities,best_rank,peak_traffic
 2026-11-29,Spain,2,1,2,10,0
 2026-11-29,rutba drama,2,1,0,3,0
 2026-11-29,Aaron Rodgers,2,1,0,2,0
-2026-11-29,nfl highlights,2,1,0,3,0
+2026-11-29,backrooms,2,1,0,5,0
 2026-11-29,yeraltı,2,1,0,2,0
 2026-11-29,cristiano ronaldo,2,1,0,3,0
 2026-11-29,valorant,2,1,0,2,0
 2026-11-29,shakira,2,1,0,10,0
 2026-11-29,taarak mehta ka ooltah chashmah,2,1,0,4,0
 2026-11-29,jingle bell rock,2,1,0,6,0
-2026-11-29,o holy night,2,1,0,7,0
 2026-11-29,why do we fall,2,1,0,7,0
+2026-11-29,best song ever,2,1,0,9,0
+2026-11-29,caseoh,2,1,0,4,0
 2026-11-29,newjeans,2,1,0,5,0
 2026-11-29,genshin impact,2,1,0,7,0
 2026-11-29,how to beat,2,1,0,5,0
@@ -2698,17 +2692,17 @@ date,topic,countries,sources,cities,best_rank,peak_traffic
 2026-11-29,delimitation bill,1,1,0,2,100
 2026-11-29,Spurs,1,1,0,5,100
 2026-11-29,miss universe 2026,1,1,0,4,3500
-2026-11-29,McLaren,1,1,1,28,0
 2026-11-29,Bellingham,1,1,2,25,0
 2026-11-29,Tottenham,1,1,1,26,0
 2026-11-29,Napoli,1,1,1,10,0
+2026-11-29,Barcelona,1,1,2,23,0
 2026-11-29,Iowa,1,1,9,1,0
 2026-11-29,gulbahar,1,1,0,4,0
 2026-11-29,trailer,1,1,0,8,0
 2026-11-29,xauusd live,1,1,0,10,0
 2026-11-29,google,1,1,0,7,0
 2026-11-29,uzak sehir,1,1,0,5,0
-2026-11-29,Champions League,1,1,0,8,0
+2026-11-29,champions league,1,1,0,8,0
 2026-11-29,off campus,1,1,0,4,0
 2026-11-29,why michael jackson,1,1,0,8,0
 2026-11-29,billie jean,1,1,0,9,0
@@ -2997,7 +2991,6 @@ date,topic,countries,sources,cities,best_rank,peak_traffic
 2026-11-30,what is it,5,1,0,2,0
 2026-11-30,top 10 christmas songs,5,1,0,1,0
 2026-11-30,quizzes,5,1,0,4,0
-2026-11-30,top 10 songs of the week,5,1,0,2,0
 2026-11-30,christmas ambience,5,1,0,4,0
 2026-11-30,documentaries,5,1,0,4,0
 2026-11-30,olivia dean,5,1,0,2,0
@@ -3047,7 +3040,6 @@ date,topic,countries,sources,cities,best_rank,peak_traffic
 2026-11-30,top 10 pakistani dramas,4,1,0,2,0
 2026-11-30,emraan hashmi song,4,1,0,2,0
 2026-11-30,cid,4,1,0,2,0
-2026-11-30,yo yo honey singh,4,1,0,4,0
 2026-11-30,jailer 2 movie,4,1,0,3,0
 2026-11-30,karan aujla,4,1,0,4,0
 2026-11-30,xiaomi 17 pro max,4,1,0,6,0
@@ -3061,7 +3053,6 @@ date,topic,countries,sources,cities,best_rank,peak_traffic
 2026-11-30,what is trading,4,1,0,1,0
 2026-11-30,norris nuts,4,1,0,1,0
 2026-11-30,caylus,4,1,0,5,0
-2026-11-30,hindi songs,4,1,0,2,0
 2026-11-30,queens of the stone age,4,1,0,6,0
 2026-11-30,rudolph the red nosed reindeer,4,1,0,1,0
 2026-11-30,victoria secret fashion show 2026,4,1,0,3,0
@@ -3092,6 +3083,7 @@ date,topic,countries,sources,cities,best_rank,peak_traffic
 2026-11-30,omz,4,1,0,1,0
 2026-11-30,top 10 games,4,1,0,5,0
 2026-11-30,best movies 2026,4,1,0,1,0
+2026-11-30,top 10 sad songs,4,1,0,2,0
 2026-11-30,why did i get married again,4,1,0,1,0
 2026-11-30,zombie full movie,4,1,0,3,0
 2026-11-30,Hong Kong,3,3,2,6,2100
@@ -3100,7 +3092,6 @@ date,topic,countries,sources,cities,best_rank,peak_traffic
 2026-11-30,Christmas,3,2,2,5,0
 2026-11-30,indian songs,3,1,0,2,0
 2026-11-30,vishnu sahasranamam,3,1,0,2,0
-2026-11-30,qawwali,3,1,0,1,0
 2026-11-30,hurmat,3,1,0,3,0
 2026-11-30,live,3,1,0,4,0
 2026-11-30,twinkle twinkle little star,3,1,0,9,0
@@ -3135,16 +3126,16 @@ date,topic,countries,sources,cities,best_rank,peak_traffic
 2026-11-30,Hoofdpagina,2,1,0,1,53600
 2026-11-30,rutba drama,2,1,0,3,0
 2026-11-30,Aaron Rodgers,2,1,0,2,0
-2026-11-30,nfl highlights,2,1,0,3,0
 2026-11-30,yeraltı,2,1,0,2,0
 2026-11-30,cristiano ronaldo,2,1,0,3,0
 2026-11-30,valorant,2,1,0,2,0
 2026-11-30,taarak mehta ka ooltah chashmah,2,1,0,4,0
 2026-11-30,jingle bell rock,2,1,0,6,0
-2026-11-30,o holy night,2,1,0,7,0
 2026-11-30,Liverpool,2,1,0,4,0
 2026-11-30,why do we fall,2,1,0,7,0
+2026-11-30,best song ever,2,1,0,9,0
 2026-11-30,bad bunny,2,1,0,1,0
+2026-11-30,caseoh,2,1,0,4,0
 2026-11-30,newjeans,2,1,0,5,0
 2026-11-30,genshin impact,2,1,0,7,0
 2026-11-30,lil wayne,2,1,0,7,0
@@ -3156,8 +3147,9 @@ date,topic,countries,sources,cities,best_rank,peak_traffic
 2026-11-30,trailer,1,1,0,8,0
 2026-11-30,xauusd live,1,1,0,10,0
 2026-11-30,google,1,1,0,7,0
+2026-11-30,backrooms,1,1,0,10,0
 2026-11-30,uzak sehir,1,1,0,5,0
-2026-11-30,Champions League,1,1,0,8,0
+2026-11-30,champions league,1,1,0,8,0
 2026-11-30,off campus,1,1,0,4,0
 2026-11-30,why michael jackson,1,1,0,8,0
 2026-11-30,psg,1,1,0,7,0
@@ -3422,10 +3414,10 @@ date,topic,countries,sources,cities,best_rank,peak_traffic
 2026-12-01,billie jean,5,1,0,6,0
 2026-12-01,yoga with adriene,5,1,0,4,0
 2026-12-01,new movies,5,1,0,1,0
-2026-12-01,top 10 songs of the week,5,1,0,1,0
 2026-12-01,xrp news today,5,1,0,6,0
 2026-12-01,zoink,5,1,0,6,0
 2026-12-01,why don't we,5,1,0,1,0
+2026-12-01,best song ever,5,1,0,7,0
 2026-12-01,best song,5,1,0,1,0
 2026-12-01,free fire,5,1,0,4,0
 2026-12-01,top 10 sad song,5,1,0,3,0
@@ -3446,7 +3438,6 @@ date,topic,countries,sources,cities,best_rank,peak_traffic
 2026-12-01,tamil full movie,4,1,0,2,0
 2026-12-01,anazala family,4,1,0,3,0
 2026-12-01,bigg boss 20,4,1,0,3,0
-2026-12-01,yo yo honey singh,4,1,0,2,0
 2026-12-01,emraan hashmi song,4,1,0,4,0
 2026-12-01,live news,4,1,0,3,0
 2026-12-01,punjabi movies,4,1,0,2,0
@@ -3460,16 +3451,18 @@ date,topic,countries,sources,cities,best_rank,peak_traffic
 2026-12-01,japji sahib,4,1,0,1,0
 2026-12-01,masha and the bear,4,1,0,4,0
 2026-12-01,norris nuts,4,1,0,2,0
-2026-12-01,hindi songs,4,1,0,2,0
 2026-12-01,new punjabi song 2026,4,1,0,2,0
 2026-12-01,queens of the stone age,4,1,0,3,0
+2026-12-01,caseoh,4,1,0,6,0
 2026-12-01,sam and colby,4,1,0,6,0
 2026-12-01,caylus,4,1,0,7,0
 2026-12-01,pokemon,4,1,0,4,0
 2026-12-01,elvis presley,4,1,0,8,0
 2026-12-01,top 10 best songs,4,1,0,5,0
+2026-12-01,backrooms,4,1,0,6,0
 2026-12-01,iran war,4,1,0,5,0
 2026-12-01,new zealand,4,1,0,1,0
+2026-12-01,top 10 sad songs,4,1,0,6,0
 2026-12-01,korean drama,4,1,0,1,0
 2026-12-01,pictures,4,1,0,1,0
 2026-12-01,welcome welcome,4,1,0,1,0
@@ -3479,7 +3472,6 @@ date,topic,countries,sources,cities,best_rank,peak_traffic
 2026-12-01,last christmas,4,1,0,1,0
 2026-12-01,ibella,4,1,0,1,0
 2026-12-01,top 10 christmas songs,4,1,0,1,0
-2026-12-01,nfl highlights,4,1,0,4,0
 2026-12-01,you can see everything,4,1,0,1,0
 2026-12-01,nick eh 30,4,1,0,1,0
 2026-12-01,ukraine,4,1,0,5,0
@@ -3502,7 +3494,6 @@ date,topic,countries,sources,cities,best_rank,peak_traffic
 2026-12-01,new malayalam full movie,3,1,0,3,0
 2026-12-01,cheema y,3,1,0,4,0
 2026-12-01,live,3,1,0,4,0
-2026-12-01,qawwali,3,1,0,1,0
 2026-12-01,why this kolaveri song,3,1,0,2,0
 2026-12-01,funk,3,1,0,3,0
 2026-12-01,funny,3,1,0,6,0
@@ -3557,7 +3548,6 @@ date,topic,countries,sources,cities,best_rank,peak_traffic
 2026-12-01,home alone,2,1,0,6,0
 2026-12-01,how to save a life,2,1,0,1,0
 2026-12-01,Elizabeth Holmes,2,1,0,9,0
-2026-12-01,o holy night,2,1,0,8,0
 2026-12-01,bing,2,1,0,4,0
 2026-12-01,Liverpool,2,1,0,2,0
 2026-12-01,avengers doomsday,2,1,0,8,0
@@ -3885,7 +3875,6 @@ date,topic,countries,sources,cities,best_rank,peak_traffic
 2026-12-02,doraemon,5,1,0,2,0
 2026-12-02,fireplace,5,1,0,1,0
 2026-12-02,home alone,5,1,0,1,0
-2026-12-02,o holy night,5,1,0,4,0
 2026-12-02,avengers doomsday trailer,5,1,0,2,0
 2026-12-02,one piece,5,1,0,7,0
 2026-12-02,love,5,1,0,2,0
@@ -3908,7 +3897,6 @@ date,topic,countries,sources,cities,best_rank,peak_traffic
 2026-12-02,live news,4,1,0,1,0
 2026-12-02,english movie,4,1,0,1,0
 2026-12-02,vishnu sahasranamam,4,1,0,2,0
-2026-12-02,yo yo honey singh,4,1,0,4,0
 2026-12-02,cid,4,1,0,2,0
 2026-12-02,jailer 2 movie,4,1,0,3,0
 2026-12-02,karan aujla,4,1,0,5,0
@@ -3919,7 +3907,6 @@ date,topic,countries,sources,cities,best_rank,peak_traffic
 2026-12-02,vlad and chris,4,1,0,3,0
 2026-12-02,norris nuts,4,1,0,2,0
 2026-12-02,new movie trailer,4,1,0,3,0
-2026-12-02,hindi songs,4,1,0,3,0
 2026-12-02,new punjabi song 2026,4,1,0,2,0
 2026-12-02,trump,4,1,0,1,0
 2026-12-02,uzak sehir,4,1,0,2,0
@@ -3929,7 +3916,6 @@ date,topic,countries,sources,cities,best_rank,peak_traffic
 2026-12-02,nfl,4,1,0,3,0
 2026-12-02,vanilla mace,4,1,0,4,0
 2026-12-02,would you rather,4,1,0,8,0
-2026-12-02,top 10 songs of the week,4,1,0,3,0
 2026-12-02,gta 6 trailer,4,1,0,7,0
 2026-12-02,prestonplayz,4,1,0,8,0
 2026-12-02,top 10 nba,4,1,0,2,0
@@ -3961,7 +3947,6 @@ date,topic,countries,sources,cities,best_rank,peak_traffic
 2026-12-02,Ansel Adams,3,1,0,7,2300
 2026-12-02,Jensen Huang,3,2,0,1,31000
 2026-12-02,blackpink,3,2,0,7,0
-2026-12-02,qawwali,3,1,0,1,0
 2026-12-02,how to make pancakes,3,1,0,1,0
 2026-12-02,why this kolaveri song,3,1,0,2,0
 2026-12-02,waka waka,3,1,0,4,0
@@ -3970,6 +3955,7 @@ date,topic,countries,sources,cities,best_rank,peak_traffic
 2026-12-02,iphone duo,3,1,0,4,0
 2026-12-02,pokemon,3,1,0,6,0
 2026-12-02,xpeng l03,3,1,0,4,0
+2026-12-02,caseoh,3,1,0,2,0
 2026-12-02,linkin park,3,1,0,6,0
 2026-12-02,quizzes,3,1,0,6,0
 2026-12-02,whistlindiesel,3,1,0,7,0
@@ -4003,6 +3989,7 @@ date,topic,countries,sources,cities,best_rank,peak_traffic
 2026-12-02,newjeans,3,1,0,5,0
 2026-12-02,why did i get married again,3,1,0,1,0
 2026-12-02,songs with lyrics,3,1,0,2,0
+2026-12-02,top 10 sad songs,3,1,0,6,0
 2026-12-02,google,2,2,0,3,200
 2026-12-02,Chi McBride,2,1,0,9,100372
 2026-12-02,Hong Kong,2,2,0,5,5304
@@ -4011,7 +3998,7 @@ date,topic,countries,sources,cities,best_rank,peak_traffic
 2026-12-02,live,2,1,0,4,0
 2026-12-02,why don't you spend the night,2,1,0,2,0
 2026-12-02,erling haaland,2,1,0,5,0
-2026-12-02,nfl highlights,2,1,0,4,0
+2026-12-02,backrooms,2,1,0,7,0
 2026-12-02,abc,2,1,0,3,0
 2026-12-02,valorant,2,1,0,3,0
 2026-12-02,sonic,2,1,0,6,0
@@ -4021,6 +4008,7 @@ date,topic,countries,sources,cities,best_rank,peak_traffic
 2026-12-02,elvis presley,2,1,0,8,0
 2026-12-02,gta6,2,1,0,1,0
 2026-12-02,Liverpool,2,1,0,6,0
+2026-12-02,best song ever,2,1,0,8,0
 2026-12-02,Manchester United,2,1,0,10,0
 2026-12-02,rihanna,2,1,0,4,0
 2026-12-02,verity song,2,1,0,6,0
@@ -4259,7 +4247,6 @@ date,topic,countries,sources,cities,best_rank,peak_traffic
 2026-12-03,jingle bell rock,6,1,0,4,0
 2026-12-03,movies,6,1,0,2,0
 2026-12-03,united stand,6,1,0,1,0
-2026-12-03,o holy night,6,1,0,5,0
 2026-12-03,parrotx2,6,1,0,5,0
 2026-12-03,why do birds suddenly appear,6,1,0,4,0
 2026-12-03,bruno mars,6,1,0,8,0
@@ -4313,6 +4300,7 @@ date,topic,countries,sources,cities,best_rank,peak_traffic
 2026-12-03,zach bryan,5,1,0,2,0
 2026-12-03,sml,5,1,0,1,0
 2026-12-03,why women kill,5,1,0,6,0
+2026-12-03,top 10 sad songs,5,1,0,1,0
 2026-12-03,tiktok,5,1,0,1,0
 2026-12-03,best song,5,1,0,1,0
 2026-12-03,english,5,1,0,3,0
@@ -4366,7 +4354,6 @@ date,topic,countries,sources,cities,best_rank,peak_traffic
 2026-12-03,sam and colby,4,1,0,5,0
 2026-12-03,trump,4,1,0,1,0
 2026-12-03,victoria secret fashion show 2026,4,1,0,3,0
-2026-12-03,hindi songs,4,1,0,3,0
 2026-12-03,outdoor boys,4,1,0,2,0
 2026-12-03,quizzes,4,1,0,6,0
 2026-12-03,elvis presley,4,1,0,8,0
@@ -4400,22 +4387,23 @@ date,topic,countries,sources,cities,best_rank,peak_traffic
 2026-12-03,quando rondo,4,1,0,3,0
 2026-12-03,king von,4,1,0,4,0
 2026-12-03,ninja kidz,4,1,0,7,0
+2026-12-03,best song ever,4,1,0,6,0
 2026-12-03,top 10 games,4,1,0,5,0
 2026-12-03,why did i get married again,4,1,0,1,0
 2026-12-03,vlog,4,1,0,1,0
 2026-12-03,cristiano ronaldo,3,2,0,3,100
 2026-12-03,Odegaard,3,1,7,9,0
 2026-12-03,Amad,3,1,3,4,0
-2026-12-03,yo yo honey singh,3,1,0,5,0
 2026-12-03,karaoke songs,3,1,0,2,0
-2026-12-03,qawwali,3,1,0,1,0
 2026-12-03,how to make pancakes,3,1,0,1,0
 2026-12-03,new movie trailer,3,1,0,3,0
 2026-12-03,new zealand,3,1,0,1,0
 2026-12-03,iphone duo,3,1,0,4,0
+2026-12-03,caseoh,3,1,0,4,0
 2026-12-03,off campus,3,1,0,5,0
 2026-12-03,whistlindiesel,3,1,0,7,0
 2026-12-03,top 10 nba,3,1,0,3,0
+2026-12-03,backrooms,3,1,0,7,0
 2026-12-03,erling haaland,3,1,0,6,0
 2026-12-03,lindsay clancy,3,1,0,3,0
 2026-12-03,game,3,1,0,3,0
@@ -4466,6 +4454,7 @@ date,topic,countries,sources,cities,best_rank,peak_traffic
 2026-12-03,gta6,2,1,0,1,0
 2026-12-03,genshin impact,2,1,0,7,0
 2026-12-03,lil wayne,2,1,0,8,0
+2026-12-03,Gadi Eisenkot,1,1,0,6,200
 2026-12-03,Tottenham,1,1,0,1,100
 2026-12-03,Marc Márquez,1,1,0,3,16322
 2026-12-03,Alberto Núñez Feijóo,1,1,0,6,13774
@@ -4479,6 +4468,7 @@ date,topic,countries,sources,cities,best_rank,peak_traffic
 2026-12-03,Doku,1,1,0,1,0
 2026-12-03,bayern,1,1,0,7,0
 2026-12-03,Dortmund,1,1,0,7,0
+2026-12-03,Barcelona,1,1,0,10,0
 2026-12-03,why don't you spend the night,1,1,0,9,0
 2026-12-03,delimitation bill,1,1,0,8,0
 2026-12-03,Vini,1,1,0,2,0
@@ -4726,7 +4716,6 @@ date,topic,countries,sources,cities,best_rank,peak_traffic
 2026-12-04,sidemen,6,1,0,1,0
 2026-12-04,best controller settings for fortnite,6,1,0,5,0
 2026-12-04,how to crochet for beginners,6,1,0,6,0
-2026-12-04,o holy night,6,1,0,5,0
 2026-12-04,free movies,6,1,0,1,0
 2026-12-04,old macdonald had a farm,6,1,0,4,0
 2026-12-04,parrotx2,6,1,0,5,0
@@ -4776,7 +4765,6 @@ date,topic,countries,sources,cities,best_rank,peak_traffic
 2026-12-04,voltron,5,1,0,3,0
 2026-12-04,zach bryan,5,1,0,1,0
 2026-12-04,would you rather,5,1,0,5,0
-2026-12-04,top 10 songs of the week,5,1,0,2,0
 2026-12-04,joe bartolozzi,5,1,0,3,0
 2026-12-04,new trailers,5,1,0,3,0
 2026-12-04,kalogeras sisters,5,1,0,3,0
@@ -4785,6 +4773,7 @@ date,topic,countries,sources,cities,best_rank,peak_traffic
 2026-12-04,linkin park,5,1,0,7,0
 2026-12-04,prestonplayz,5,1,0,7,0
 2026-12-04,ninja kidz,5,1,0,6,0
+2026-12-04,top 10 sad songs,5,1,0,2,0
 2026-12-04,king von,5,1,0,5,0
 2026-12-04,sml,5,1,0,1,0
 2026-12-04,nick eh 30,5,1,0,6,0
@@ -4812,11 +4801,9 @@ date,topic,countries,sources,cities,best_rank,peak_traffic
 2026-12-04,old songs,4,1,0,1,0
 2026-12-04,best of luck nikki,4,1,0,3,0
 2026-12-04,yeralti,4,1,0,2,0
-2026-12-04,yo yo honey singh,4,1,0,4,0
 2026-12-04,cid,4,1,0,2,0
 2026-12-04,karan aujla,4,1,0,4,0
 2026-12-04,jailer 2 movie,4,1,0,1,0
-2026-12-04,qawwali,4,1,0,1,0
 2026-12-04,yeh rishta kya kehlata hai,4,1,0,3,0
 2026-12-04,how to make pancakes,4,1,0,1,0
 2026-12-04,live news,4,1,0,2,0
@@ -4830,7 +4817,6 @@ date,topic,countries,sources,cities,best_rank,peak_traffic
 2026-12-04,new punjabi song 2026,4,1,0,2,0
 2026-12-04,sam and colby,4,1,0,4,0
 2026-12-04,new movie trailer,4,1,0,3,0
-2026-12-04,hindi songs,4,1,0,3,0
 2026-12-04,iran war,4,1,0,5,0
 2026-12-04,quizzes,4,1,0,5,0
 2026-12-04,outdoor boys,4,1,0,2,0
@@ -4859,6 +4845,7 @@ date,topic,countries,sources,cities,best_rank,peak_traffic
 2026-12-04,zumba,4,1,0,4,0
 2026-12-04,why michael jackson,4,1,0,6,0
 2026-12-04,Liverpool,4,1,0,2,0
+2026-12-04,best song ever,4,1,0,7,0
 2026-12-04,omz,4,1,0,1,0
 2026-12-04,quando rondo,4,1,0,2,0
 2026-12-04,bing,4,1,0,3,0
@@ -4872,6 +4859,7 @@ date,topic,countries,sources,cities,best_rank,peak_traffic
 2026-12-04,live,3,1,0,5,0
 2026-12-04,karaoke songs,3,1,0,2,0
 2026-12-04,top 10 nba,3,1,0,2,0
+2026-12-04,caseoh,3,1,0,2,0
 2026-12-04,iphone duo,3,1,0,5,0
 2026-12-04,whistlindiesel,3,1,0,7,0
 2026-12-04,billie jean,3,1,0,9,0
@@ -4906,6 +4894,7 @@ date,topic,countries,sources,cities,best_rank,peak_traffic
 2026-12-04,Hoofdpagina,2,1,0,1,46900
 2026-12-04,uzak sehir,2,1,0,8,0
 2026-12-04,twinkle twinkle little star,2,1,0,6,0
+2026-12-04,backrooms,2,1,0,7,0
 2026-12-04,abc,2,1,0,3,0
 2026-12-04,numberblocks,2,1,0,4,0
 2026-12-04,valorant,2,1,0,2,0
@@ -4932,11 +4921,11 @@ date,topic,countries,sources,cities,best_rank,peak_traffic
 2026-12-04,Havertz,1,1,1,27,0
 2026-12-04,google,1,1,0,8,0
 2026-12-04,Doku,1,1,0,1,0
+2026-12-04,Barcelona,1,1,0,4,0
 2026-12-04,xpeng l03,1,1,0,7,0
 2026-12-04,Vini,1,1,0,2,0
 2026-12-04,israel adesanya,1,1,0,2,0
 2026-12-04,doomsday,1,1,0,4,0
-2026-12-04,nfl highlights,1,1,0,9,0
 2026-12-04,wwe raw,1,1,0,9,0
 2026-12-05,Bitcoin,24,2,61,1,0
 2026-12-05,Coventry,24,1,63,1,0
@@ -5165,7 +5154,6 @@ date,topic,countries,sources,cities,best_rank,peak_traffic
 2026-12-05,documentaries,6,1,0,3,0
 2026-12-05,outdoor boys,6,1,0,2,0
 2026-12-05,ed sheeran,6,1,0,4,0
-2026-12-05,o holy night,6,1,0,3,0
 2026-12-05,ukraine,6,1,0,5,0
 2026-12-05,xqc,6,1,0,4,0
 2026-12-05,best controller settings for fortnite,6,1,0,5,0
@@ -5260,10 +5248,8 @@ date,topic,countries,sources,cities,best_rank,peak_traffic
 2026-12-05,emraan hashmi song,4,1,0,2,0
 2026-12-05,indian songs,4,1,0,2,0
 2026-12-05,old songs,4,1,0,1,0
-2026-12-05,yo yo honey singh,4,1,0,4,0
 2026-12-05,karan aujla,4,1,0,4,0
 2026-12-05,cid,4,1,0,2,0
-2026-12-05,qawwali,4,1,0,1,0
 2026-12-05,why this kolaveri song,4,1,0,2,0
 2026-12-05,live news,4,1,0,1,0
 2026-12-05,zumba dance,4,1,0,1,0
@@ -5279,7 +5265,6 @@ date,topic,countries,sources,cities,best_rank,peak_traffic
 2026-12-05,rudolph the red nosed reindeer,4,1,0,1,0
 2026-12-05,queens of the stone age,4,1,0,4,0
 2026-12-05,verity song,4,1,0,5,0
-2026-12-05,hindi songs,4,1,0,3,0
 2026-12-05,iran war,4,1,0,5,0
 2026-12-05,elvis presley,4,1,0,4,0
 2026-12-05,kalogeras sisters,4,1,0,2,0
@@ -5310,6 +5295,7 @@ date,topic,countries,sources,cities,best_rank,peak_traffic
 2026-12-05,white screen,4,1,0,3,0
 2026-12-05,omz,4,1,0,1,0
 2026-12-05,king von,4,1,0,4,0
+2026-12-05,best song ever,4,1,0,8,0
 2026-12-05,top 10 games,4,1,0,4,0
 2026-12-05,vijay songs,4,1,0,4,0
 2026-12-05,what is love remix,4,1,0,7,0
@@ -5329,6 +5315,8 @@ date,topic,countries,sources,cities,best_rank,peak_traffic
 2026-12-05,xpeng l03,3,1,0,3,0
 2026-12-05,yoga bikini,3,1,0,6,0
 2026-12-05,top 10 nba,3,1,0,2,0
+2026-12-05,top 10 sad songs,3,1,0,6,0
+2026-12-05,caseoh,3,1,0,3,0
 2026-12-05,what is the,3,1,0,2,0
 2026-12-05,yeh rishta kya kehlata hai,3,1,0,2,0
 2026-12-05,iphone duo,3,1,0,4,0
@@ -5352,6 +5340,7 @@ date,topic,countries,sources,cities,best_rank,peak_traffic
 2026-12-05,twinkle twinkle little star,2,1,0,7,0
 2026-12-05,voltron,2,1,0,10,0
 2026-12-05,doomsday,2,1,0,3,0
+2026-12-05,backrooms,2,1,0,9,0
 2026-12-05,yeraltı,2,1,0,2,0
 2026-12-05,abc,2,1,0,2,0
 2026-12-05,how to fish,2,1,0,2,0
@@ -5377,8 +5366,6 @@ date,topic,countries,sources,cities,best_rank,peak_traffic
 2026-12-05,Doku,1,1,0,1,0
 2026-12-05,dazn,1,1,0,7,0
 2026-12-05,Vini,1,1,0,2,0
-2026-12-05,top 10 songs of the week,1,1,0,9,0
-2026-12-05,nfl highlights,1,1,0,9,0
 2026-12-05,wwe raw,1,1,0,10,0
 2026-12-06,Arsenal,28,3,65,1,200
 2026-12-06,fortnite,23,2,29,1,0
@@ -5462,7 +5449,6 @@ date,topic,countries,sources,cities,best_rank,peak_traffic
 2026-12-06,real madrid,12,3,10,2,500
 2026-12-06,WILLIAMEST ONE REIGN,12,1,22,8,0
 2026-12-06,Havertz,12,1,40,1,0
-2026-12-06,McLaren,12,1,19,3,0
 2026-12-06,english songs,12,1,0,1,0
 2026-12-06,best songs,12,1,0,1,0
 2026-12-06,zack d films,12,1,0,1,0
@@ -5574,6 +5560,7 @@ date,topic,countries,sources,cities,best_rank,peak_traffic
 2026-12-06,horror movie,8,1,0,1,0
 2026-12-06,new song 2026,8,1,0,1,0
 2026-12-06,dance,8,1,0,1,0
+2026-12-06,Gadi Eisenkot,7,2,10,1,500
 2026-12-06,cortis,7,2,0,1,9100
 2026-12-06,Old Trafford,7,1,11,15,0
 2026-12-06,english movie,7,1,0,1,0
@@ -5637,7 +5624,6 @@ date,topic,countries,sources,cities,best_rank,peak_traffic
 2026-12-06,nba,6,1,0,2,0
 2026-12-06,quizzes,6,1,0,4,0
 2026-12-06,xrp news today,6,1,0,5,0
-2026-12-06,o holy night,6,1,0,2,0
 2026-12-06,xpeng l03,6,1,0,3,0
 2026-12-06,kai cenat,6,1,0,3,0
 2026-12-06,ibella,6,1,0,3,0
@@ -5688,7 +5674,6 @@ date,topic,countries,sources,cities,best_rank,peak_traffic
 2026-12-06,animal,5,1,0,3,0
 2026-12-06,outdoor boys,5,1,0,2,0
 2026-12-06,documentaries,5,1,0,2,0
-2026-12-06,top 10 songs of the week,5,1,0,2,0
 2026-12-06,sidemen,5,1,0,2,0
 2026-12-06,joe bartolozzi,5,1,0,3,0
 2026-12-06,xqc,5,1,0,5,0
@@ -5735,7 +5720,6 @@ date,topic,countries,sources,cities,best_rank,peak_traffic
 2026-12-06,top 10 pakistani dramas,4,1,0,2,0
 2026-12-06,old songs,4,1,0,1,0
 2026-12-06,emraan hashmi song,4,1,0,2,0
-2026-12-06,yo yo honey singh,4,1,0,3,0
 2026-12-06,best of luck nikki,4,1,0,3,0
 2026-12-06,cheema y,4,1,0,4,0
 2026-12-06,live news,4,1,0,1,0
@@ -5743,7 +5727,6 @@ date,topic,countries,sources,cities,best_rank,peak_traffic
 2026-12-06,why this kolaveri song,4,1,0,2,0
 2026-12-06,cid,4,1,0,2,0
 2026-12-06,karan aujla,4,1,0,5,0
-2026-12-06,qawwali,4,1,0,1,0
 2026-12-06,xiaomi 17 pro max,4,1,0,5,0
 2026-12-06,jailer 2 movie,4,1,0,3,0
 2026-12-06,top 10 english songs,4,1,0,4,0
@@ -5754,7 +5737,6 @@ date,topic,countries,sources,cities,best_rank,peak_traffic
 2026-12-06,norris nuts,4,1,0,2,0
 2026-12-06,new zealand,4,1,0,1,0
 2026-12-06,rudolph the red nosed reindeer,4,1,0,1,0
-2026-12-06,hindi songs,4,1,0,4,0
 2026-12-06,trump,4,1,0,2,0
 2026-12-06,queens of the stone age,4,1,0,6,0
 2026-12-06,vanilla mace,4,1,0,3,0
@@ -5778,6 +5760,7 @@ date,topic,countries,sources,cities,best_rank,peak_traffic
 2026-12-06,gta6,4,1,0,1,0
 2026-12-06,top 10 games,4,1,0,5,0
 2026-12-06,vijay songs,4,1,0,4,0
+2026-12-06,top 10 sad songs,4,1,0,1,0
 2026-12-06,why did i get married again,4,1,0,1,0
 2026-12-06,genshin impact,4,1,0,3,0
 2026-12-06,.xxx,3,1,0,2,101504
@@ -5790,6 +5773,7 @@ date,topic,countries,sources,cities,best_rank,peak_traffic
 2026-12-06,twinkle twinkle little star,3,1,0,7,0
 2026-12-06,iran war,3,1,0,5,0
 2026-12-06,old macdonald had a farm,3,1,0,3,0
+2026-12-06,caseoh,3,1,0,3,0
 2026-12-06,Jensen Huang,3,1,0,1,0
 2026-12-06,whistlindiesel,3,1,0,8,0
 2026-12-06,off campus,3,1,0,4,0
@@ -5802,10 +5786,13 @@ date,topic,countries,sources,cities,best_rank,peak_traffic
 2026-12-06,dazn,3,1,0,2,0
 2026-12-06,bad bunny,3,1,0,1,0
 2026-12-06,parrotx2,3,1,0,7,0
+2026-12-06,best song ever,3,1,0,7,0
 2026-12-06,quando rondo,3,1,0,4,0
+2026-12-06,Barcelona,2,2,1,2,100
 2026-12-06,ChatGPT,2,1,0,8,2600
 2026-12-06,rutba drama,2,1,0,5,0
 2026-12-06,hurmat drama,2,1,0,1,0
+2026-12-06,backrooms,2,1,0,9,0
 2026-12-06,uzak sehir,2,1,0,4,0
 2026-12-06,yeraltı,2,1,0,2,0
 2026-12-06,abc,2,1,0,3,0
@@ -5889,7 +5876,6 @@ date,topic,countries,sources,cities,best_rank,peak_traffic
 2026-12-07,salish matter,13,1,0,1,0
 2026-12-07,music,13,1,0,2,0
 2026-12-07,yoga,13,1,0,3,0
-2026-12-07,McLaren,12,1,20,4,0
 2026-12-07,royalty family,12,1,0,1,0
 2026-12-07,fifa world cup 2026,12,1,0,1,0
 2026-12-07,vlad,12,1,0,1,0
@@ -5921,6 +5907,7 @@ date,topic,countries,sources,cities,best_rank,peak_traffic
 2026-12-07,top 10 phonk songs,11,1,0,1,0
 2026-12-07,msa,11,1,0,1,0
 2026-12-07,how to train your dragon,11,1,0,1,0
+2026-12-07,Gadi Eisenkot,10,3,7,8,86775
 2026-12-07,gta 6,10,2,0,1,100
 2026-12-07,Lisa,10,3,12,1,200
 2026-12-07,why this kolaveri di,10,1,0,1,0
@@ -5950,6 +5937,7 @@ date,topic,countries,sources,cities,best_rank,peak_traffic
 2026-12-07,how to draw anime,9,1,0,4,0
 2026-12-07,x cool,9,1,0,4,0
 2026-12-07,taylor swift,8,2,0,3,200
+2026-12-07,you can see everything,8,2,0,2,69448
 2026-12-07,Arteta,8,1,15,7,0
 2026-12-07,Bitcoin,8,2,17,1,0
 2026-12-07,WILLIAMEST LEGENDARY,8,1,42,3,0
@@ -5968,7 +5956,6 @@ date,topic,countries,sources,cities,best_rank,peak_traffic
 2026-12-07,try not to laugh,8,1,0,1,0
 2026-12-07,danny go,8,1,0,1,0
 2026-12-07,avengers doomsday,8,1,0,2,0
-2026-12-07,you can see everything,8,1,0,2,0
 2026-12-07,zara larsson,8,1,0,2,0
 2026-12-07,home alone,8,1,0,1,0
 2026-12-07,why women kill,8,1,0,4,0
@@ -6015,6 +6002,8 @@ date,topic,countries,sources,cities,best_rank,peak_traffic
 2026-12-07,zhong,7,1,0,5,0
 2026-12-07,bts,7,1,0,1,0
 2026-12-07,baby doll,7,1,0,1,0
+2026-12-07,Elizabeth Holmes,6,2,0,6,75137
+2026-12-07,Nidal Hasan,6,1,0,4,136427
 2026-12-07,Tottenham,6,1,10,3,0
 2026-12-07,Spurs,6,1,12,3,0
 2026-12-07,Arsenal,6,2,7,3,0
@@ -6050,7 +6039,6 @@ date,topic,countries,sources,cities,best_rank,peak_traffic
 2026-12-07,why you so obsessed with me,6,1,0,4,0
 2026-12-07,joe bartolozzi,6,1,0,3,0
 2026-12-07,nba,6,1,0,2,0
-2026-12-07,o holy night,6,1,0,3,0
 2026-12-07,quizzes,6,1,0,4,0
 2026-12-07,sam and colby,6,1,0,3,0
 2026-12-07,tiktok mashup 2026,6,1,0,1,0
@@ -6066,6 +6054,7 @@ date,topic,countries,sources,cities,best_rank,peak_traffic
 2026-12-07,you,6,1,0,3,0
 2026-12-07,podcast,6,1,0,2,0
 2026-12-07,zombie full movie,6,1,0,2,0
+2026-12-07,Michael Caine,5,1,0,9,85481
 2026-12-07,Coventry,5,1,7,6,0
 2026-12-07,Timber,5,1,10,10,0
 2026-12-07,iran,5,2,2,3,0
@@ -6120,6 +6109,11 @@ date,topic,countries,sources,cities,best_rank,peak_traffic
 2026-12-07,football highlights,5,1,0,2,0
 2026-12-07,ai movies,5,1,0,1,0
 2026-12-07,jo bachay hain sang samait lo,4,3,15,1,100
+2026-12-07,Ansel Adams,4,1,0,3,70071
+2026-12-07,Warren Buffett,4,1,0,10,71400
+2026-12-07,ChatGPT,4,1,0,4,3700
+2026-12-07,.xxx,4,1,0,3,135078
+2026-12-07,cortis,4,3,1,3,5200
 2026-12-07,Vini,4,2,4,2,0
 2026-12-07,Mourinho,4,1,5,11,0
 2026-12-07,Liverpool,4,2,6,4,0
@@ -6136,9 +6130,7 @@ date,topic,countries,sources,cities,best_rank,peak_traffic
 2026-12-07,live news,4,1,0,1,0
 2026-12-07,karan aujla,4,1,0,4,0
 2026-12-07,live,4,1,0,3,0
-2026-12-07,yo yo honey singh,4,1,0,4,0
 2026-12-07,cid,4,1,0,2,0
-2026-12-07,qawwali,4,1,0,1,0
 2026-12-07,japji sahib,4,1,0,2,0
 2026-12-07,xiaomi 17 pro max,4,1,0,6,0
 2026-12-07,yeralti,4,1,0,1,0
@@ -6150,14 +6142,14 @@ date,topic,countries,sources,cities,best_rank,peak_traffic
 2026-12-07,caylus,4,1,0,5,0
 2026-12-07,trump,4,1,0,2,0
 2026-12-07,new punjabi song 2026,4,1,0,2,0
-2026-12-07,hindi songs,4,1,0,2,0
+2026-12-07,caseoh,4,1,0,5,0
 2026-12-07,kalogeras sisters,4,1,0,2,0
 2026-12-07,old macdonald had a farm,4,1,0,2,0
 2026-12-07,xpeng l03,4,1,0,5,0
 2026-12-07,coryxkenshin,4,1,0,2,0
-2026-12-07,nfl highlights,4,1,0,2,0
 2026-12-07,queens of the stone age,4,1,0,5,0
 2026-12-07,zoink,4,1,0,3,0
+2026-12-07,top 10 sad songs,4,1,0,1,0
 2026-12-07,pictures,4,1,0,1,0
 2026-12-07,welcome welcome,4,1,0,2,0
 2026-12-07,what is the,4,1,0,2,0
@@ -6193,7 +6185,8 @@ date,topic,countries,sources,cities,best_rank,peak_traffic
 2026-12-07,vijay songs,4,1,0,4,0
 2026-12-07,why did i get married again,4,1,0,1,0
 2026-12-07,ariana grande,4,1,0,5,0
-2026-12-07,cortis,3,2,1,3,0
+2026-12-07,Grand Theft Auto VI,3,2,0,3,2000
+2026-12-07,Marlyne Barrett,3,1,0,3,85371
 2026-12-07,vishnu sahasranamam,3,1,0,2,0
 2026-12-07,rutba drama,3,1,0,5,0
 2026-12-07,how to make pancakes,3,1,0,2,0
@@ -6203,7 +6196,6 @@ date,topic,countries,sources,cities,best_rank,peak_traffic
 2026-12-07,jailer 2 movie,3,1,0,3,0
 2026-12-07,new zealand,3,1,0,1,0
 2026-12-07,iran war,3,1,0,4,0
-2026-12-07,top 10 songs of the week,3,1,0,1,0
 2026-12-07,vanilla mace,3,1,0,4,0
 2026-12-07,iphone duo,3,1,0,4,0
 2026-12-07,gta 6 gameplay,3,1,0,4,0
@@ -6233,6 +6225,7 @@ date,topic,countries,sources,cities,best_rank,peak_traffic
 2026-12-07,babymonster,3,1,0,5,0
 2026-12-07,bruno mars,3,1,0,9,0
 2026-12-07,quando rondo,3,1,0,6,0
+2026-12-07,Hoofdpagina,2,1,0,1,52300
 2026-12-07,Steelers,2,1,11,1,0
 2026-12-07,hurmat drama,2,1,0,1,0
 2026-12-07,twinkle twinkle little star,2,1,0,7,0
@@ -6241,6 +6234,7 @@ date,topic,countries,sources,cities,best_rank,peak_traffic
 2026-12-07,billie jean,2,1,0,9,0
 2026-12-07,linkin park,2,1,0,9,0
 2026-12-07,pokemon,2,1,0,5,0
+2026-12-07,backrooms,2,1,0,9,0
 2026-12-07,how to save a life,2,1,0,1,0
 2026-12-07,what is love remix,2,1,0,3,0
 2026-12-07,dazn,2,1,0,9,0
@@ -6254,8 +6248,11 @@ date,topic,countries,sources,cities,best_rank,peak_traffic
 2026-12-07,parrotx2,2,1,0,10,0
 2026-12-07,gta6,2,1,0,1,0
 2026-12-07,erling haaland,2,1,0,5,0
+2026-12-07,best song ever,2,1,0,10,0
 2026-12-07,blackpink,2,1,0,8,0
-2026-12-07,Grand Theft Auto VI,1,1,0,3,500
+2026-12-07,Alberto Núñez Feijóo,1,1,0,7,8820
+2026-12-07,Pedro Sánchez,1,1,0,23,4500
+2026-12-07,Hong Kong,1,1,0,3,4210
 2026-12-07,Chelsea,1,1,1,13,0
 2026-12-07,gulbahar,1,1,0,3,0
 2026-12-07,xauusd live,1,1,0,6,0
@@ -6263,7 +6260,6 @@ date,topic,countries,sources,cities,best_rank,peak_traffic
 2026-12-07,Doku,1,1,0,2,0
 2026-12-07,numberblocks,1,1,0,4,0
 2026-12-07,psg,1,1,0,7,0
-2026-12-07,Elizabeth Holmes,1,1,0,8,0
 2026-12-07,top 10 nba,1,1,0,3,0
 2026-12-07,genshin impact,1,1,0,7,0
 2026-12-07,Jensen Huang,1,1,0,1,0
@@ -6271,433 +6267,444 @@ date,topic,countries,sources,cities,best_rank,peak_traffic
 2026-12-07,you are my sunshine,1,1,0,4,0
 2026-12-07,Nvidia,1,1,0,7,0
 2026-12-07,lil wayne,1,1,0,7,0
-2026-12-08,dan thy,20,1,0,1,0
-2026-12-08,cocomelon,19,1,0,1,0
-2026-12-08,what is love,18,1,0,1,0
-2026-12-08,youtube,18,1,0,1,0
+2026-12-08,asmr,26,1,0,1,0
+2026-12-08,cocomelon,24,1,0,1,0
+2026-12-08,eminem,23,1,0,1,0
+2026-12-08,baby shark,22,1,0,1,0
+2026-12-08,ishowspeed,22,1,0,1,0
+2026-12-08,dai dai,22,1,0,2,0
+2026-12-08,dan thy,21,1,0,1,0
+2026-12-08,golden,21,1,0,1,0
+2026-12-08,quran,20,1,0,1,0
+2026-12-08,what is love,20,1,0,1,0
+2026-12-08,youtube,20,1,0,1,0
+2026-12-08,mrbeast,20,1,0,1,0
+2026-12-08,bluey,20,1,0,1,0
+2026-12-08,Frank Miller,19,2,51,1,2000
+2026-12-08,top 10 songs,19,1,0,1,0
+2026-12-08,peppa pig,19,1,0,1,0
+2026-12-08,best friend,19,1,0,1,0
+2026-12-08,bts,19,1,0,1,0
+2026-12-08,fifa world cup 2026,18,1,0,1,0
+2026-12-08,katseye,18,1,0,1,0
+2026-12-08,what is your name,18,1,0,2,0
+2026-12-08,zombie,18,1,0,1,0
+2026-12-08,wwe,18,1,0,1,0
+2026-12-08,christmas songs,18,1,0,1,0
+2026-12-08,justin bieber,18,1,0,1,0
+2026-12-08,music,18,1,0,1,0
 2026-12-08,#WilliamEstConcertD3,17,1,45,1,0
-2026-12-08,ishowspeed,17,1,0,1,0
-2026-12-08,quran,17,1,0,1,0
-2026-12-08,what is your name,17,1,0,2,0
-2026-12-08,wwe,17,1,0,1,0
-2026-12-08,how to draw,16,1,0,1,0
-2026-12-08,xxxtentacion,16,1,0,2,0
-2026-12-08,top 10 songs,16,1,0,1,0
-2026-12-08,exercise,16,1,0,2,0
-2026-12-08,dai dai,16,1,0,3,0
-2026-12-08,queen,16,1,0,3,0
-2026-12-08,baby shark,15,1,0,1,0
-2026-12-08,vlad and niki,15,1,0,1,0
-2026-12-08,katseye,15,1,0,1,0
-2026-12-08,xenost,15,1,0,1,0
-2026-12-08,zombie,15,1,0,1,0
-2026-12-08,happy birthday song,15,1,0,2,0
-2026-12-08,mrbeast,15,1,0,1,0
-2026-12-08,best friend,15,1,0,1,0
-2026-12-08,fifa world cup 2026,14,1,0,1,0
-2026-12-08,foltyn,14,1,0,1,0
-2026-12-08,how to tie a tie,14,1,0,1,0
-2026-12-08,quiz,14,1,0,1,0
-2026-12-08,peppa pig,14,1,0,1,0
-2026-12-08,asmr,14,1,0,1,0
-2026-12-08,english songs,13,1,0,1,0
+2026-12-08,spider-man,17,2,1,1,0
+2026-12-08,fortnite,17,2,2,1,0
+2026-12-08,how to draw,17,1,0,1,0
+2026-12-08,xxxtentacion,17,1,0,1,0
+2026-12-08,iconic by mistake,17,1,0,2,0
+2026-12-08,michael jackson,17,1,0,1,0
+2026-12-08,queen,17,1,0,1,0
+2026-12-08,vlad and niki,16,1,0,1,0
+2026-12-08,foltyn,16,1,0,1,0
+2026-12-08,how to tie a tie,16,1,0,1,0
+2026-12-08,quiz,16,1,0,1,0
+2026-12-08,tom and jerry,16,1,0,1,0
+2026-12-08,exercise,16,1,0,1,0
+2026-12-08,karaoke,16,1,0,1,0
+2026-12-08,xenost,16,1,0,1,0
+2026-12-08,happy birthday song,16,1,0,1,0
+2026-12-08,WILLIAMEST LEGENDARY,15,1,27,4,0
+2026-12-08,quiz game,15,1,0,1,0
+2026-12-08,jordan matter,15,1,0,1,0
+2026-12-08,roblox,15,1,0,1,0
+2026-12-08,olivia rodrigo,15,1,0,2,0
+2026-12-08,minecraft,15,1,0,1,0
+2026-12-08,obsession,15,1,0,1,0
+2026-12-08,ariana grande,15,1,0,2,0
+2026-12-08,top 10 anime,15,1,0,3,0
+2026-12-08,english songs,14,1,0,1,0
+2026-12-08,top 10 movies,14,1,0,1,0
+2026-12-08,new song,14,1,0,1,0
+2026-12-08,wheels on the bus,14,1,0,2,0
+2026-12-08,verity,14,1,0,1,0
+2026-12-08,why files,14,1,0,1,0
+2026-12-08,paw patrol,14,1,0,1,0
+2026-12-08,podcast,14,1,0,1,0
 2026-12-08,wemmbu,13,1,0,1,0
-2026-12-08,top 10 movies,13,1,0,1,0
-2026-12-08,new song,13,1,0,1,0
-2026-12-08,golden,13,1,0,1,0
-2026-12-08,quiz game,13,1,0,1,0
-2026-12-08,jordan matter,13,1,0,2,0
-2026-12-08,verity,13,1,0,1,0
-2026-12-08,bluey,13,1,0,1,0
-2026-12-08,eminem,13,1,0,1,0
-2026-12-08,justin bieber,13,1,0,1,0
-2026-12-08,roblox,13,1,0,1,0
-2026-12-08,christmas songs,13,1,0,1,0
-2026-12-08,WILLIAMEST LEGENDARY,12,1,20,8,0
-2026-12-08,fortnite,12,2,2,1,0
-2026-12-08,tom and jerry,12,1,0,1,0
-2026-12-08,wheels on the bus,12,1,0,3,0
-2026-12-08,karaoke,12,1,0,1,0
-2026-12-08,best day of my life,12,1,0,1,0
+2026-12-08,best songs,13,1,0,1,0
+2026-12-08,diana and roma,13,1,0,1,0
+2026-12-08,best day of my life,13,1,0,1,0
+2026-12-08,oliver tree,13,1,0,1,0
+2026-12-08,yoga,13,1,0,2,0
+2026-12-08,phonk,13,1,0,1,0
+2026-12-08,how to train your dragon,13,1,0,1,0
+2026-12-08,new york,12,2,0,1,0
+2026-12-08,cartoon,12,1,0,1,0
+2026-12-08,zack d films,12,1,0,1,0
+2026-12-08,xxl,12,1,0,1,0
+2026-12-08,ufc,12,1,0,1,0
+2026-12-08,royalty family,12,1,0,1,0
+2026-12-08,fifa world cup,12,1,0,2,0
+2026-12-08,how to make slime,12,1,0,2,0
+2026-12-08,news,12,1,0,1,0
+2026-12-08,dhar mann,12,1,0,1,0
+2026-12-08,jingle bells,12,1,0,1,0
 2026-12-08,xmas songs,12,1,0,1,0
-2026-12-08,top 10 anime,12,1,0,3,0
-2026-12-08,best songs,11,1,0,1,0
-2026-12-08,diana and roma,11,1,0,3,0
-2026-12-08,iconic by mistake,11,1,0,2,0
-2026-12-08,royalty family,11,1,0,1,0
-2026-12-08,why files,11,1,0,1,0
-2026-12-08,xxl,11,1,0,1,0
-2026-12-08,jingle bells,11,1,0,1,0
-2026-12-08,dhar mann,11,1,0,1,0
-2026-12-08,paw patrol,11,1,0,2,0
-2026-12-08,unstable smp,11,1,0,1,0
+2026-12-08,top 10 horror movies,12,1,0,1,0
+2026-12-08,just dance,12,1,0,1,0
+2026-12-08,unstable smp,12,1,0,1,0
+2026-12-08,happy birthday,12,1,0,1,0
+2026-12-08,salish matter,12,1,0,1,0
+2026-12-08,drake,12,1,0,1,0
+2026-12-08,ed sheeran,12,1,0,2,0
+2026-12-08,gta 6,12,1,0,1,0
+2026-12-08,illit,12,1,0,2,0
+2026-12-08,what is love haddaway,12,1,0,2,0
+2026-12-08,top 10 phonk songs,12,1,0,1,0
+2026-12-08,songs,11,1,0,1,0
+2026-12-08,world cup,11,1,0,1,0
+2026-12-08,waka waka,11,1,0,4,0
 2026-12-08,what is love twice,11,1,0,2,0
-2026-12-08,olivia rodrigo,11,1,0,2,0
-2026-12-08,salish matter,11,1,0,1,0
-2026-12-08,minecraft,11,1,0,1,0
-2026-12-08,yoga,11,1,0,4,0
-2026-12-08,how to train your dragon,11,1,0,1,0
+2026-12-08,x cool,11,1,0,3,0
+2026-12-08,you,11,1,0,2,0
+2026-12-08,msa,11,1,0,1,0
+2026-12-08,champions league,10,4,19,1,20000
 2026-12-08,avengers doomsday,10,3,4,1,2000
-2026-12-08,spider-man,10,2,1,1,0
-2026-12-08,songs,10,1,0,1,0
+2026-12-08,dar-e-nijaat,10,1,0,1,0
 2026-12-08,why this kolaveri di,10,1,0,1,0
-2026-12-08,cartoon,10,1,0,1,0
 2026-12-08,like nastya,10,1,0,1,0
-2026-12-08,world cup,10,1,0,1,0
-2026-12-08,zack d films,10,1,0,1,0
-2026-12-08,ufc,10,1,0,1,0
-2026-12-08,how to make slime,10,1,0,2,0
-2026-12-08,doomsday trailer,10,1,0,2,0
-2026-12-08,how to make a paper airplane,10,1,0,4,0
+2026-12-08,relaxing music,10,1,0,1,0
+2026-12-08,jj and mikey,10,1,0,2,0
+2026-12-08,white noise,10,1,0,1,0
+2026-12-08,doomsday trailer,10,1,0,1,0
+2026-12-08,xrp,10,1,0,1,0
+2026-12-08,how to make a paper airplane,10,1,0,3,0
+2026-12-08,zara larsson,10,1,0,2,0
 2026-12-08,blippi,10,1,0,3,0
-2026-12-08,just dance,10,1,0,1,0
-2026-12-08,music,10,1,0,1,0
-2026-12-08,obsession,10,1,0,1,0
+2026-12-08,funk,10,1,0,3,0
 2026-12-08,best ever food review show,10,1,0,1,0
-2026-12-08,michael jackson,10,1,0,1,0
-2026-12-08,illit,10,1,0,2,0
+2026-12-08,funny videos,10,1,0,1,0
+2026-12-08,why you so obsessed with me,10,1,0,3,0
 2026-12-08,nick digiovanni,10,1,0,1,0
-2026-12-08,what is love haddaway,10,1,0,2,0
+2026-12-08,shorts,10,1,0,1,0
+2026-12-08,best day ever,10,1,0,3,0
+2026-12-08,tiktok,9,2,0,1,500
+2026-12-08,vlad,9,2,4,1,0
 2026-12-08,anazala family,9,1,0,1,0
-2026-12-08,dar-e-nijaat,9,1,0,1,0
+2026-12-08,pakistani drama,9,1,0,1,0
 2026-12-08,hurmat,9,1,0,1,0
+2026-12-08,hindi movie,9,1,0,2,0
+2026-12-08,romantic video,9,1,0,1,0
 2026-12-08,hanuman chalisa,9,1,0,1,0
-2026-12-08,white noise,9,1,0,1,0
+2026-12-08,quran recitation,9,1,0,1,0
+2026-12-08,cash,9,1,0,4,0
+2026-12-08,why me,9,1,0,1,0
 2026-12-08,gothamchess,9,1,0,1,0
-2026-12-08,news,9,1,0,1,0
-2026-12-08,relaxing music,9,1,0,2,0
-2026-12-08,xrp,9,1,0,1,0
-2026-12-08,top 10 horror movies,9,1,0,1,0
+2026-12-08,enhypen,9,1,0,2,0
+2026-12-08,zoo,9,1,0,3,0
+2026-12-08,kissing,9,1,0,2,0
+2026-12-08,horror movie,9,1,0,1,0
+2026-12-08,wwe raw,9,1,0,1,0
+2026-12-08,zhong,9,1,0,5,0
 2026-12-08,home alone full movie,9,1,0,1,0
-2026-12-08,oliver tree,9,1,0,2,0
-2026-12-08,funny videos,9,1,0,1,0
+2026-12-08,why are you running,9,1,0,2,0
+2026-12-08,taylor swift,9,1,0,1,0
+2026-12-08,why so serious,9,1,0,2,0
+2026-12-08,animal,9,1,0,2,0
+2026-12-08,ben azelart,9,1,0,2,0
+2026-12-08,linkin park,9,1,0,2,0
+2026-12-08,kai cenat,9,1,0,2,0
+2026-12-08,kpop demon hunters,9,1,0,5,0
 2026-12-08,best part,9,1,0,1,0
-2026-12-08,msa,9,1,0,1,0
-2026-12-08,new york,9,1,0,1,0
-2026-12-08,vlad,8,2,3,1,0
+2026-12-08,zootopia 2,9,1,0,4,0
+2026-12-08,movies,9,1,0,1,0
+2026-12-08,what is this feeling wicked,9,1,0,2,0
+2026-12-08,caseoh,9,1,0,4,0
+2026-12-08,mukbang,9,1,0,1,0
+2026-12-08,new song 2026,9,1,0,1,0
+2026-12-08,ukraine,8,2,5,5,0
+2026-12-08,love songs,8,1,0,1,0
 2026-12-08,what is this,8,1,0,2,0
 2026-12-08,why not me,8,1,0,1,0
+2026-12-08,new movie,8,1,0,2,0
+2026-12-08,movie,8,1,0,2,0
 2026-12-08,beta squad,8,1,0,1,0
-2026-12-08,romantic video,8,1,0,1,0
-2026-12-08,jj and mikey,8,1,0,2,0
-2026-12-08,cash,8,1,0,4,0
-2026-12-08,fifa world cup,8,1,0,2,0
+2026-12-08,how to make a squishy,8,1,0,3,0
+2026-12-08,what is ai,8,1,0,3,0
+2026-12-08,worship songs,8,1,0,1,0
+2026-12-08,unstoppable,8,1,0,2,0
+2026-12-08,cat,8,1,0,5,0
+2026-12-08,football,8,1,0,3,0
+2026-12-08,abc song,8,1,0,4,0
 2026-12-08,unspeakable,8,1,0,1,0
+2026-12-08,twinkle twinkle little star,8,1,0,3,0
 2026-12-08,last christmas,8,1,0,1,0
-2026-12-08,kissing,8,1,0,2,0
-2026-12-08,zoo,8,1,0,3,0
+2026-12-08,top 10 movies 2026,8,1,0,4,0
+2026-12-08,love story,8,1,0,3,0
+2026-12-08,off campus,8,1,0,3,0
 2026-12-08,trailer,8,1,0,3,0
-2026-12-08,zara larsson,8,1,0,2,0
-2026-12-08,why are you running,8,1,0,2,0
-2026-12-08,why so serious,8,1,0,2,0
-2026-12-08,ben azelart,8,1,0,2,0
-2026-12-08,taylor swift,8,1,0,2,0
+2026-12-08,erling haaland,8,1,0,3,0
+2026-12-08,ksi,8,1,0,3,0
+2026-12-08,victoria secret fashion show 2026,8,1,0,2,0
+2026-12-08,danny go,8,1,0,1,0
+2026-12-08,glitch,8,1,0,2,0
 2026-12-08,lego,8,1,0,2,0
-2026-12-08,kpop demon hunters,8,1,0,5,0
-2026-12-08,glitch,8,1,0,3,0
-2026-12-08,top 10 phonk songs,8,1,0,2,0
+2026-12-08,top 10 songs 2026,8,1,0,1,0
+2026-12-08,rebecca zamolo,8,1,0,2,0
+2026-12-08,techy,8,1,0,2,0
+2026-12-08,new movies,8,1,0,1,0
 2026-12-08,in this town,8,1,0,2,0
-2026-12-08,news today,8,1,0,4,0
+2026-12-08,news today,8,1,0,2,0
+2026-12-08,how to draw anime,8,1,0,4,0
+2026-12-08,why do birds suddenly appear,8,1,0,4,0
 2026-12-08,home alone,8,1,0,1,0
+2026-12-08,dance,8,1,0,3,0
+2026-12-08,why women kill,8,1,0,6,0
+2026-12-08,bruno mars,8,1,0,5,0
 2026-12-08,why don't we,8,1,0,1,0
-2026-12-08,best day ever,8,1,0,4,0
-2026-12-08,horror movie,8,1,0,1,0
-2026-12-08,bts,8,1,0,1,0
-2026-12-08,you,8,1,0,3,0
-2026-12-08,pakistani drama,7,1,0,1,0
+2026-12-08,one piece,8,1,0,5,0
+2026-12-08,doraemon,8,1,0,1,0
+2026-12-08,Barcelona,7,1,10,1,0
+2026-12-08,iran,7,2,3,3,0
 2026-12-08,punjabi song,7,1,0,1,0
-2026-12-08,new movie,7,1,0,2,0
-2026-12-08,movie,7,1,0,2,0
 2026-12-08,new punjabi song,7,1,0,1,0
-2026-12-08,what is ai,7,1,0,4,0
+2026-12-08,new hindi movie,7,1,0,4,0
+2026-12-08,video,7,1,0,1,0
+2026-12-08,xiaomi 17 pro max,7,1,0,4,0
 2026-12-08,punjabi movies,7,1,0,1,0
-2026-12-08,quran recitation,7,1,0,5,0
 2026-12-08,funny video,7,1,0,1,0
 2026-12-08,yoga for kids,7,1,0,5,0
-2026-12-08,podcast,7,1,0,2,0
-2026-12-08,gta 6,7,1,0,1,0
+2026-12-08,y que fue,7,1,0,3,0
+2026-12-08,cristiano ronaldo,7,1,0,2,0
+2026-12-08,english,7,1,0,3,0
+2026-12-08,iphone duo,7,1,0,3,0
+2026-12-08,x men,7,1,0,3,0
+2026-12-08,you are my sunshine,7,1,0,3,0
 2026-12-08,try not to laugh,7,1,0,1,0
 2026-12-08,nfl,7,1,0,1,0
 2026-12-08,ukraine war,7,1,0,1,0
 2026-12-08,top 10 christmas songs,7,1,0,1,0
-2026-12-08,animal,7,1,0,3,0
-2026-12-08,danny go,7,1,0,1,0
-2026-12-08,nfl highlights,7,1,0,1,0
-2026-12-08,ukraine,7,1,0,5,0
-2026-12-08,top 10 songs 2026,7,1,0,1,0
-2026-12-08,rebecca zamolo,7,1,0,2,0
-2026-12-08,techy,7,1,0,2,0
-2026-12-08,what is this feeling wicked,7,1,0,2,0
+2026-12-08,best controller settings for fortnite,7,1,0,3,0
+2026-12-08,olivia dean,7,1,0,2,0
+2026-12-08,xqc,7,1,0,3,0
+2026-12-08,new rockstars,7,1,0,1,0
+2026-12-08,his story,7,1,0,3,0
+2026-12-08,xbox,7,1,0,3,0
+2026-12-08,how to crochet for beginners,7,1,0,5,0
+2026-12-08,billie jean,7,1,0,6,0
 2026-12-08,premier league highlights,7,1,0,2,0
 2026-12-08,zhc,7,1,0,1,0
-2026-12-08,how to draw anime,7,1,0,4,0
-2026-12-08,why do birds suddenly appear,7,1,0,4,0
-2026-12-08,zootopia 2,7,1,0,4,0
-2026-12-08,why women kill,7,1,0,6,0
-2026-12-08,phonk,7,1,0,1,0
-2026-12-08,xbox,7,1,0,3,0
+2026-12-08,funny,7,1,0,6,0
+2026-12-08,rihanna,7,1,0,2,0
+2026-12-08,pokemon,7,1,0,4,0
+2026-12-08,newjeans,7,1,0,5,0
+2026-12-08,backrooms,7,1,0,4,0
+2026-12-08,korean drama,7,1,0,1,0
 2026-12-08,song,7,1,0,1,0
-2026-12-08,x cool,7,1,0,4,0
+2026-12-08,xxv,7,1,0,2,0
 2026-12-08,why why,7,1,0,2,0
-2026-12-08,new song 2026,7,1,0,1,0
-2026-12-08,mukbang,7,1,0,1,0
-2026-12-08,tiktok,6,2,0,1,500
-2026-12-08,Bitcoin,6,2,10,2,0
-2026-12-08,iran,6,2,1,3,0
-2026-12-08,love songs,6,1,0,1,0
-2026-12-08,hindi movie,6,1,0,3,0
-2026-12-08,how to make a squishy,6,1,0,3,0
-2026-12-08,why me,6,1,0,1,0
-2026-12-08,worship songs,6,1,0,2,0
-2026-12-08,cat,6,1,0,5,0
+2026-12-08,anime,7,1,0,2,0
+2026-12-08,baby doll,7,1,0,2,0
+2026-12-08,Bitcoin,6,2,11,2,0
+2026-12-08,Lisa,6,2,3,1,0
+2026-12-08,babymonster,6,2,1,2,0
+2026-12-08,yaseen surah,6,1,0,1,0
+2026-12-08,quran tilawat,6,1,0,1,0
+2026-12-08,vishnu sahasranamam,6,1,0,2,0
+2026-12-08,best movies,6,1,0,1,0
+2026-12-08,xiaomi 18 pro max,6,1,0,5,0
 2026-12-08,masha and the bear,6,1,0,4,0
-2026-12-08,english,6,1,0,3,0
-2026-12-08,x men,6,1,0,3,0
+2026-12-08,why am i baby mafia,6,1,0,3,0
 2026-12-08,epl highlights,6,1,0,1,0
-2026-12-08,christmas music,6,1,0,1,0
-2026-12-08,ed sheeran,6,1,0,3,0
-2026-12-08,jynxzi,6,1,0,2,0
-2026-12-08,ksi,6,1,0,3,0
 2026-12-08,sidemen,6,1,0,1,0
+2026-12-08,christmas music,6,1,0,1,0
+2026-12-08,jynxzi,6,1,0,1,0
 2026-12-08,ukraine war news update today,6,1,0,1,0
 2026-12-08,xrp news today,6,1,0,3,0
 2026-12-08,how to draw christmas stuff,6,1,0,2,0
-2026-12-08,best controller settings for fortnite,6,1,0,3,0
 2026-12-08,ella langley,6,1,0,1,0
+2026-12-08,top 10 scary videos,6,1,0,1,0
+2026-12-08,sam and colby,6,1,0,4,0
 2026-12-08,you can see everything,6,1,0,2,0
-2026-12-08,zoink,6,1,0,3,0
-2026-12-08,joe bartolozzi,6,1,0,3,0
 2026-12-08,nba,6,1,0,2,0
-2026-12-08,xqc,6,1,0,4,0
-2026-12-08,drake,6,1,0,3,0
+2026-12-08,zoink,6,1,0,3,0
+2026-12-08,valorant,6,1,0,2,0
+2026-12-08,documentaries,6,1,0,3,0
+2026-12-08,joe bartolozzi,6,1,0,2,0
+2026-12-08,avengers doomsday trailer,6,1,0,6,0
+2026-12-08,free movies,6,1,0,2,0
+2026-12-08,real madrid,6,1,0,3,0
 2026-12-08,new trailers,6,1,0,1,0
-2026-12-08,o holy night,6,1,0,3,0
-2026-12-08,ariana grande,6,1,0,5,0
-2026-12-08,his story,6,1,0,3,0
-2026-12-08,new movies,6,1,0,1,0
-2026-12-08,xxv,6,1,0,2,0
-2026-12-08,doraemon,6,1,0,2,0
-2026-12-08,love story,6,1,0,3,0
+2026-12-08,old macdonald had a farm,6,1,0,3,0
+2026-12-08,yolanda,6,1,0,5,0
+2026-12-08,top 10 sad songs,6,1,0,1,0
+2026-12-08,verity song,6,1,0,4,0
+2026-12-08,free fire,6,1,0,2,0
+2026-12-08,top 10 sad song,6,1,0,3,0
 2026-12-08,best cars gta 6,6,1,0,1,0
+2026-12-08,shakira,6,1,0,2,0
+2026-12-08,love,6,1,0,2,0
+2026-12-08,cortis,6,1,0,1,0
+2026-12-08,zombie full movie,6,1,0,2,0
+2026-12-08,blackpink,6,1,0,6,0
+2026-12-08,Arsenal,5,2,4,3,0
 2026-12-08,trump,5,2,2,1,0
 2026-12-08,hindi song,5,1,0,1,0
 2026-12-08,jailer 2 song,5,1,0,1,0
 2026-12-08,kalyani song,5,1,0,1,0
 2026-12-08,tamil songs,5,1,0,1,0
-2026-12-08,yaseen surah,5,1,0,1,0
+2026-12-08,english movie,5,1,0,1,0
+2026-12-08,indian songs,5,1,0,2,0
 2026-12-08,jailer 2,5,1,0,2,0
-2026-12-08,quran tilawat,5,1,0,1,0
-2026-12-08,vishnu sahasranamam,5,1,0,2,0
-2026-12-08,best movies,5,1,0,1,0
 2026-12-08,udi udi,5,1,0,1,0
 2026-12-08,how to make,5,1,0,3,0
 2026-12-08,hurmat drama,5,1,0,1,0
-2026-12-08,karuppu song,5,1,0,3,0
-2026-12-08,new hindi movie,5,1,0,5,0
-2026-12-08,abc song,5,1,0,5,0
-2026-12-08,what is trading,5,1,0,1,0
+2026-12-08,karan aujla,5,1,0,4,0
 2026-12-08,new movie 2026,5,1,0,2,0
-2026-12-08,video,5,1,0,1,0
-2026-12-08,xiaomi 18 pro max,5,1,0,5,0
+2026-12-08,vijay songs,5,1,0,3,0
+2026-12-08,karuppu song,5,1,0,3,0
+2026-12-08,taarak mehta ka ooltah chashmah,5,1,0,4,0
+2026-12-08,how to make pancakes,5,1,0,1,0
+2026-12-08,what is trading,5,1,0,1,0
 2026-12-08,how to delete instagram account,5,1,0,1,0
+2026-12-08,dj song,5,1,0,1,0
 2026-12-08,new movie trailer,5,1,0,3,0
-2026-12-08,happy birthday,5,1,0,1,0
-2026-12-08,japji sahib,5,1,0,2,0
-2026-12-08,twinkle twinkle little star,5,1,0,6,0
-2026-12-08,waka waka,5,1,0,5,0
-2026-12-08,why am i baby mafia,5,1,0,3,0
-2026-12-08,top 10 movies 2026,5,1,0,4,0
-2026-12-08,vijay songs,5,1,0,4,0
-2026-12-08,y que fue,5,1,0,3,0
+2026-12-08,top 10 english songs,5,1,0,4,0
+2026-12-08,japji sahib,5,1,0,1,0
+2026-12-08,yeh rishta kya kehlata hai,5,1,0,2,0
+2026-12-08,vlog,5,1,0,1,0
 2026-12-08,what is it,5,1,0,2,0
-2026-12-08,kai cenat,5,1,0,3,0
-2026-12-08,olivia dean,5,1,0,2,0
+2026-12-08,lindsay clancy,5,1,0,1,0
 2026-12-08,rudolph the red nosed reindeer,5,1,0,1,0
-2026-12-08,why you so obsessed with me,5,1,0,4,0
 2026-12-08,top 10 respect moments in football,5,1,0,3,0
-2026-12-08,documentaries,5,1,0,3,0
-2026-12-08,movies,5,1,0,2,0
-2026-12-08,prestonplayz,5,1,0,5,0
-2026-12-08,valorant,5,1,0,2,0
 2026-12-08,zach bryan,5,1,0,1,0
-2026-12-08,how to crochet for beginners,5,1,0,6,0
-2026-12-08,free movies,5,1,0,2,0
+2026-12-08,queens of the stone age,5,1,0,5,0
+2026-12-08,caylus,5,1,0,2,0
+2026-12-08,prestonplayz,5,1,0,5,0
+2026-12-08,kalogeras sisters,5,1,0,1,0
 2026-12-08,quizzes,5,1,0,4,0
-2026-12-08,yoga with adriene,5,1,0,3,0
+2026-12-08,yoga with adriene,5,1,0,2,0
 2026-12-08,ibella,5,1,0,3,0
-2026-12-08,shorts,5,1,0,5,0
-2026-12-08,yolanda,5,1,0,5,0
-2026-12-08,korean drama,5,1,0,1,0
+2026-12-08,tiktok mashup 2026,5,1,0,1,0
+2026-12-08,how to beat,5,1,0,4,0
+2026-12-08,top 10 best songs,5,1,0,4,0
 2026-12-08,best song,5,1,0,1,0
-2026-12-08,top 10 sad song,5,1,0,3,0
-2026-12-08,itsfunneh,5,1,0,8,0
-2026-12-08,zhong,5,1,0,6,0
-2026-12-08,new rockstars,5,1,0,3,0
-2026-12-08,love,5,1,0,2,0
+2026-12-08,game,5,1,0,3,0
+2026-12-08,fireplace,5,1,0,1,0
+2026-12-08,itsfunneh,5,1,0,5,0
+2026-12-08,bad bunny,5,1,0,1,0
+2026-12-08,what is love dance,5,1,0,3,0
+2026-12-08,nastya,5,1,0,1,0
 2026-12-08,zumba,5,1,0,4,0
+2026-12-08,best movies 2026,5,1,0,2,0
 2026-12-08,football highlights,5,1,0,1,0
-2026-12-08,baby doll,5,1,0,3,0
+2026-12-08,king von,5,1,0,2,0
 2026-12-08,ninja kidz,5,1,0,9,0
 2026-12-08,ai movies,5,1,0,1,0
-2026-12-08,zombie full movie,5,1,0,2,0
 2026-12-08,Tottenham,4,1,5,20,0
-2026-12-08,McLaren,4,1,6,9,0
-2026-12-08,Lisa,4,2,2,2,0
+2026-12-08,sonic,4,2,2,4,0
 2026-12-08,new malayalam full movie,4,1,0,1,0
 2026-12-08,old songs,4,1,0,1,0
 2026-12-08,rutba drama,4,1,0,1,0
 2026-12-08,xauusd live,4,1,0,1,0
-2026-12-08,english movie,4,1,0,1,0
-2026-12-08,indian songs,4,1,0,2,0
 2026-12-08,top 10 pakistani dramas,4,1,0,2,0
 2026-12-08,emraan hashmi song,4,1,0,2,0
 2026-12-08,om song,4,1,0,3,0
 2026-12-08,best of luck nikki,4,1,0,3,0
+2026-12-08,live,4,1,0,3,0
+2026-12-08,tamil full movie,4,1,0,1,0
 2026-12-08,cheema y,4,1,0,4,0
-2026-12-08,yo yo honey singh,4,1,0,4,0
-2026-12-08,karan aujla,4,1,0,4,0
-2026-12-08,new nepali movie,4,1,0,1,0
-2026-12-08,live,4,1,0,4,0
-2026-12-08,taarak mehta ka ooltah chashmah,4,1,0,4,0
-2026-12-08,why this kolaveri song,4,1,0,2,0
 2026-12-08,live news,4,1,0,1,0
+2026-12-08,new nepali movie,4,1,0,1,0
 2026-12-08,cid,4,1,0,2,0
-2026-12-08,enhypen,4,1,0,2,0
-2026-12-08,tamil full movie,4,1,0,3,0
+2026-12-08,why this kolaveri song,4,1,0,2,0
 2026-12-08,zumba dance,4,1,0,1,0
-2026-12-08,top 10 english songs,4,1,0,4,0
-2026-12-08,football,4,1,0,6,0
-2026-12-08,xiaomi 17 pro max,4,1,0,5,0
-2026-12-08,yeh rishta kya kehlata hai,4,1,0,2,0
-2026-12-08,dj song,4,1,0,1,0
 2026-12-08,sad song,4,1,0,2,0
 2026-12-08,iran war,4,1,0,3,0
-2026-12-08,victoria secret fashion show 2026,4,1,0,3,0
-2026-12-08,norris nuts,4,1,0,3,0
-2026-12-08,sam and colby,4,1,0,4,0
+2026-12-08,norris nuts,4,1,0,2,0
 2026-12-08,new punjabi song 2026,4,1,0,2,0
-2026-12-08,hindi songs,4,1,0,2,0
-2026-12-08,queens of the stone age,4,1,0,5,0
 2026-12-08,vanilla mace,4,1,0,4,0
-2026-12-08,iphone duo,4,1,0,4,0
 2026-12-08,outdoor boys,4,1,0,2,0
 2026-12-08,would you rather,4,1,0,6,0
-2026-12-08,kalogeras sisters,4,1,0,2,0
-2026-12-08,real madrid,4,1,0,5,0
-2026-12-08,top 10 songs of the week,4,1,0,1,0
-2026-12-08,tiktok mashup 2026,4,1,0,1,0
+2026-12-08,uzak sehir,4,1,0,1,0
 2026-12-08,yoga bikini,4,1,0,6,0
+2026-12-08,elvis presley,4,1,0,6,0
 2026-12-08,coryxkenshin,4,1,0,2,0
-2026-12-08,old macdonald had a farm,4,1,0,3,0
 2026-12-08,united stand,4,1,0,2,0
-2026-12-08,how to beat,4,1,0,6,0
-2026-12-08,top 10 best songs,4,1,0,5,0
+2026-12-08,xpeng l03,4,1,0,4,0
 2026-12-08,aphmau,4,1,0,4,0
+2026-12-08,best song ever,4,1,0,5,0
+2026-12-08,pictures,4,1,0,1,0
 2026-12-08,sheru bhai,4,1,0,2,0
-2026-12-08,welcome welcome,4,1,0,2,0
-2026-12-08,cartoon cartoon,4,1,0,3,0
-2026-12-08,free fire,4,1,0,4,0
-2026-12-08,funny,4,1,0,6,0
-2026-12-08,game,4,1,0,3,0
+2026-12-08,welcome welcome,4,1,0,1,0
+2026-12-08,what is the,4,1,0,2,0
+2026-12-08,cartoon cartoon,4,1,0,2,0
 2026-12-08,why not,4,1,0,4,0
-2026-12-08,fireplace,4,1,0,1,0
 2026-12-08,sml,4,1,0,2,0
 2026-12-08,jingle bell rock,4,1,0,6,0
-2026-12-08,avengers doomsday trailer,4,1,0,7,0
-2026-12-08,bruno mars,4,1,0,9,0
-2026-12-08,nastya,4,1,0,1,0
-2026-12-08,funk,4,1,0,3,0
+2026-12-08,how to fish,4,1,0,1,0
+2026-12-08,how to save a life,4,1,0,1,0
+2026-12-08,why michael jackson,4,1,0,5,0
+2026-12-08,why do we fall,4,1,0,3,0
 2026-12-08,jennie,4,1,0,3,0
-2026-12-08,babymonster,4,1,0,4,0
-2026-12-08,one piece,4,1,0,5,0
 2026-12-08,white screen,4,1,0,3,0
-2026-12-08,top 10 scary videos,4,1,0,1,0
 2026-12-08,songs with lyrics,4,1,0,1,0
-2026-12-08,dance,4,1,0,4,0
-2026-12-08,vlog,4,1,0,1,0
-2026-12-08,Arsenal,3,2,4,3,0
+2026-12-08,gta 6 gameplay,4,1,0,2,0
+2026-12-08,top 10 games,4,1,0,4,0
+2026-12-08,why did i get married again,4,1,0,1,0
+2026-12-08,Manchester City,3,1,4,3,0
 2026-12-08,Havertz,3,1,3,20,0
 2026-12-08,Odegaard,3,1,2,16,0
-2026-12-08,Liverpool,3,2,1,3,0
+2026-12-08,Liverpool,3,2,1,2,0
 2026-12-08,formula 1,3,1,0,1,0
 2026-12-08,bigg boss 20,3,1,0,4,0
-2026-12-08,qawwali,3,1,0,1,0
-2026-12-08,how to make pancakes,3,1,0,1,0
-2026-12-08,cristiano ronaldo,3,1,0,3,0
-2026-12-08,caylus,3,1,0,6,0
-2026-12-08,uzak sehir,3,1,0,7,0
-2026-12-08,billie jean,3,1,0,8,0
-2026-12-08,lindsay clancy,3,1,0,4,0
-2026-12-08,xpeng l03,3,1,0,4,0
-2026-12-08,linkin park,3,1,0,8,0
-2026-12-08,off campus,3,1,0,3,0
-2026-12-08,pictures,3,1,0,2,0
-2026-12-08,what is the,3,1,0,2,0
-2026-12-08,efootball,3,1,0,4,0
+2026-12-08,new zealand,3,1,0,1,0
+2026-12-08,yeralti,3,1,0,1,0
+2026-12-08,efootball,3,1,0,2,0
 2026-12-08,christmas ambience,3,1,0,4,0
-2026-12-08,unstoppable,3,1,0,2,0
-2026-12-08,how to fish,3,1,0,2,0
-2026-12-08,why michael jackson,3,1,0,7,0
-2026-12-08,dazn,3,1,0,3,0
-2026-12-08,why do we fall,3,1,0,5,0
+2026-12-08,why don't you spend the night,3,1,0,6,0
+2026-12-08,yeraltı,3,1,0,2,0
+2026-12-08,abc,3,1,0,3,0
+2026-12-08,dazn,3,1,0,2,0
+2026-12-08,vlad and chris,3,1,0,3,0
 2026-12-08,Manchester United,3,1,0,7,0
 2026-12-08,bing,3,1,0,4,0
 2026-12-08,hunger games,3,1,0,7,0
 2026-12-08,karaoke songs,3,1,0,2,0
-2026-12-08,rihanna,3,1,0,4,0
-2026-12-08,verity song,3,1,0,5,0
-2026-12-08,top 10 games,3,1,0,5,0
-2026-12-08,cortis,3,1,0,3,0
-2026-12-08,what is love dance,3,1,0,3,0
-2026-12-08,why did i get married again,3,1,0,1,0
-2026-12-08,king von,3,1,0,5,0
-2026-12-08,quando rondo,3,1,0,5,0
+2026-12-08,omz,3,1,0,2,0
+2026-12-08,quando rondo,3,1,0,3,0
+2026-12-08,Sabah,2,1,0,1,500
 2026-12-08,Mourinho,2,2,2,9,100
-2026-12-08,Manchester City,2,1,2,3,0
+2026-12-08,Gadi Eisenkot,2,1,6,17,0
 2026-12-08,jo bachay hain sang samait lo,2,1,0,1,0
-2026-12-08,new zealand,2,1,0,1,0
 2026-12-08,israel adesanya,2,1,0,2,0
-2026-12-08,yeralti,2,1,0,9,0
-2026-12-08,why don't you spend the night,2,1,0,6,0
+2026-12-08,google,2,1,0,7,0
 2026-12-08,nick eh 30,2,1,0,5,0
 2026-12-08,whistlindiesel,2,1,0,9,0
-2026-12-08,yeraltı,2,1,0,2,0
-2026-12-08,abc,2,1,0,3,0
-2026-12-08,anime,2,1,0,4,0
 2026-12-08,numberblocks,2,1,0,4,0
-2026-12-08,sonic,2,1,0,7,0
-2026-12-08,shakira,2,1,0,10,0
-2026-12-08,vlad and chris,2,1,0,3,0
-2026-12-08,elvis presley,2,1,0,6,0
-2026-12-08,how to save a life,2,1,0,1,0
+2026-12-08,parrotx2,2,1,0,5,0
 2026-12-08,gta6,2,1,0,1,0
-2026-12-08,erling haaland,2,1,0,5,0
-2026-12-08,bad bunny,2,1,0,1,0
 2026-12-08,skibidi toilet,2,1,0,7,0
-2026-12-08,blackpink,2,1,0,8,0
-2026-12-08,best movies 2026,2,1,0,6,0
-2026-12-08,gta 6 gameplay,2,1,0,5,0
 2026-12-08,top 10 nba,2,1,0,3,0
-2026-12-08,you are my sunshine,2,1,0,6,0
-2026-12-08,newjeans,2,1,0,5,0
 2026-12-08,genshin impact,2,1,0,7,0
-2026-12-08,lil wayne,2,1,0,6,0
-2026-12-08,omz,2,1,0,2,0
+2026-12-08,what is love remix,2,1,0,10,0
+2026-12-08,lil wayne,2,1,0,5,0
+2026-12-08,Nidal Hasan,1,1,0,2,100
+2026-12-08,Grand Theft Auto VI,1,1,0,6,100
+2026-12-08,Coventry,1,1,0,30,0
 2026-12-08,Spurs,1,1,3,24,0
 2026-12-08,Arteta,1,1,1,15,0
 2026-12-08,Afghanistan,1,1,2,18,0
+2026-12-08,USAID,1,1,0,23,0
 2026-12-08,gulbahar,1,1,0,3,0
 2026-12-08,jailer 2 movie,1,1,0,6,0
-2026-12-08,google,1,1,0,8,0
+2026-12-08,Doku,1,1,0,4,0
 2026-12-08,gta 5,1,1,0,7,0
+2026-12-08,psg,1,1,0,4,0
 2026-12-08,premier league,1,1,0,9,0
 2026-12-08,Elizabeth Holmes,1,1,0,9,0
+2026-12-08,Napoli,1,1,0,8,0
 2026-12-08,Vini,1,1,0,2,0
+2026-12-08,Chelsea,1,1,0,9,0
 2026-12-08,Christmas,1,1,0,9,0
 2026-12-08,Jensen Huang,1,1,0,3,0
 2026-12-08,Nvidia,1,1,0,3,0
 2026-12-08,doomsday,1,1,0,5,0
-2026-12-08,parrotx2,1,1,0,5,0
-2026-12-08,pokemon,1,1,0,6,0
 2026-12-08,Steelers,1,1,0,7,0
-2026-12-08,wwe raw,1,1,0,9,0
