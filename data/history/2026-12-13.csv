@@ -2811,6 +2811,992 @@ date,fetched_at,source,country,region,city,rank,topic,traffic,period,url,note
 2026-12-13,2026-12-13T21:41Z,lane-news,US,,,19,Anitocabtagene Autoleucel in Patients with Relapsed or Refractory Multiple Myeloma,0,now,https://news.google.com/rss/articles/CBMiYEFVX3lxTFBmbFF6RFEyaE1ZOHViM0RiNlVVb3Q4X3hEMVNxV240X09YWUQtd3hlRllZWE4wMmJEZnJ1QkRwdmNkZlVZeW83MjZQQzh4WllLWnVhWHhMc3U3QjV4WHQyXw?oc=5,markets|NEJM
 2026-12-13,2026-12-13T04:30Z,lane-news,US,,,20,Star Trek Is No Longer TV's Best Space Exploration Sci-Fi Thanks to Apple's 5-Part Series,0,now,https://news.google.com/rss/articles/CBMifEFVX3lxTE85b0hFM3E0RllJUDVIcGkxcnJ3XzVDY0dGa3d4WS1qSDlSYWZ6YW0zOVNwcURHanBUTVdLWHJtQWRldU10SU5KQTV6NllHQVEtYXdJMVZ6dkowTF9zMU4ycmV1UXZNWGNFcTFuSkJWNGVTOUh6WTBXdGlqSFc?oc=5,tech|Polygon.com
 2026-12-13,2026-12-13T21:41Z,lane-news,US,,,20,"China summons GM, other US automakers over connected-vehicle security bill",0,now,https://news.google.com/rss/articles/CBMi1gFBVV95cUxPSlIxMm1CNTNsVnFHQWVHUlFBaHVtendBRTh6UGROZG9tdGtTODJ3SWhBdXNMUzhMSHNaVkVMNnV6SnUtWXZwOU03emdzVFliOVRDYklpMmtWVUlhTVI1Y3ZuVDFIS2NUV0daZWJWZER5UVZhd3l5RVMzVkgzNzA2djVTQXhnOHBlOTlrRlQtOGw1djUwYVI2SXhucHdacE1PSVlBSjNlOEFjVnVhMU9KcFhtaDhERXBmcTh2WVFmejZpbUliTzg3VG1DaTRWZzFtTVp1MEJ3?oc=5,markets|Reuters
+2026-12-13,2026-12-14T14:11Z,wikipedia,AR,,,1,Axel Werner,11300,day,https://es.wikipedia.org/wiki/Axel_Werner,es.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,AR,,,2,Leonardo Ponzio,10600,day,https://es.wikipedia.org/wiki/Leonardo_Ponzio,es.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,AR,,,3,Lee Majors,7300,day,https://es.wikipedia.org/wiki/Lee_Majors,es.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,AR,,,4,Ángel Correa,6800,day,https://es.wikipedia.org/wiki/Ángel_Correa,es.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,AR,,,5,Cecilia Bonelli,5900,day,https://es.wikipedia.org/wiki/Cecilia_Bonelli,es.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,AR,,,6,Juli Savioli,5400,day,https://es.wikipedia.org/wiki/Juli_Savioli,es.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,AR,,,7,Darío Cvitanich,5200,day,https://es.wikipedia.org/wiki/Darío_Cvitanich,es.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,AR,,,8,Asesinato de JonBenét Ramsey,5200,day,https://es.wikipedia.org/wiki/Asesinato_de_JonBenét_Ramsey,es.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,AR,,,9,Aníbal Gordon,4800,day,https://es.wikipedia.org/wiki/Aníbal_Gordon,es.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,AR,,,10,Santiago Beltrán,4600,day,https://es.wikipedia.org/wiki/Santiago_Beltrán,es.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,AR,,,11,Nicolás Otamendi,4600,day,https://es.wikipedia.org/wiki/Nicolás_Otamendi,es.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,AR,,,12,Copa Libertadores 2027,4300,day,https://es.wikipedia.org/wiki/Copa_Libertadores_2027,es.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,AR,,,13,Club Atlético River Plate,4200,day,https://es.wikipedia.org/wiki/Club_Atlético_River_Plate,es.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,AR,,,14,Thiago Almada,3600,day,https://es.wikipedia.org/wiki/Thiago_Almada,es.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,AR,,,15,Tobías Andrada,3300,day,https://es.wikipedia.org/wiki/Tobías_Andrada,es.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,AR,,,16,Aníbal Moreno,3200,day,https://es.wikipedia.org/wiki/Aníbal_Moreno,es.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,AR,,,17,Felipe Colombo,3100,day,https://es.wikipedia.org/wiki/Felipe_Colombo,es.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,AR,,,18,Santiago Espíndola,3100,day,https://es.wikipedia.org/wiki/Santiago_Espíndola,es.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,AR,,,19,Gastón Ávila,2600,day,https://es.wikipedia.org/wiki/Gastón_Ávila,es.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,AR,,,20,Enzo Copetti,2400,day,https://es.wikipedia.org/wiki/Enzo_Copetti,es.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,AR,,,21,Príomhleathanach,2300,day,https://ga.wikipedia.org/wiki/Príomhleathanach,ga.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,AR,,,22,Ana Pauls,2200,day,https://es.wikipedia.org/wiki/Ana_Pauls,es.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,AR,,,23,Primera División de Argentina,2200,day,https://es.wikipedia.org/wiki/Primera_División_de_Argentina,es.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,AR,,,24,Deen Castronovo,2100,day,https://es.wikipedia.org/wiki/Deen_Castronovo,es.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,AR,,,25,Lucía de Siracusa,2100,day,https://es.wikipedia.org/wiki/Lucía_de_Siracusa,es.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,AU,,,1,Killing of JonBenét Ramsey,17600,day,https://en.wikipedia.org/wiki/Killing_of_JonBenét_Ramsey,en.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,AU,,,2,Lee Majors,16100,day,https://en.wikipedia.org/wiki/Lee_Majors,en.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,AU,,,3,UFC 335,12500,day,https://en.wikipedia.org/wiki/UFC_335,en.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,AU,,,4,Tim Tszyu,11600,day,https://en.wikipedia.org/wiki/Tim_Tszyu,en.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,AU,,,5,Erislandy Lara,11300,day,https://en.wikipedia.org/wiki/Erislandy_Lara,en.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,AU,,,6,Bondi Beach shooting,6900,day,https://en.wikipedia.org/wiki/Bondi_Beach_shooting,en.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,AU,,,7,2026 Victorian state election,6400,day,https://en.wikipedia.org/wiki/2026_Victorian_state_election,en.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,AU,,,8,Deaths in 2026,6100,day,https://en.wikipedia.org/wiki/Deaths_in_2026,en.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,AU,,,9,Diego Lopes (fighter),4700,day,https://en.wikipedia.org/wiki/Diego_Lopes_(fighter),en.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,AU,,,10,Harry Styles,4500,day,https://en.wikipedia.org/wiki/Harry_Styles,en.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,AU,,,11,Boy George,4400,day,https://en.wikipedia.org/wiki/Boy_George,en.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,AU,,,12,Patsy Ramsey,4200,day,https://en.wikipedia.org/wiki/Patsy_Ramsey,en.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,AU,,,13,Ansel Adams,4200,day,https://en.wikipedia.org/wiki/Ansel_Adams,en.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,AU,,,14,Killing of Jacky Jie Cai Liang,3700,day,https://en.wikipedia.org/wiki/Killing_of_Jacky_Jie_Cai_Liang,en.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,AU,,,15,Alex Pereira,3600,day,https://en.wikipedia.org/wiki/Alex_Pereira,en.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,AU,,,16,John Bennett Ramsey,3600,day,https://en.wikipedia.org/wiki/John_Bennett_Ramsey,en.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,AU,,,17,Jermell Charlo,3500,day,https://en.wikipedia.org/wiki/Jermell_Charlo,en.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,AU,,,18,Zoë Kravitz,3400,day,https://en.wikipedia.org/wiki/Zoë_Kravitz,en.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,AU,,,19,Elizabeth Holmes,3300,day,https://en.wikipedia.org/wiki/Elizabeth_Holmes,en.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,AU,,,20,Dick Van Dyke,3300,day,https://en.wikipedia.org/wiki/Dick_Van_Dyke,en.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,AU,,,21,Irresistible (2006 film),3100,day,https://en.wikipedia.org/wiki/Irresistible_(2006_film),en.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,AU,,,22,Joan Baez,3100,day,https://en.wikipedia.org/wiki/Joan_Baez,en.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,AU,,,23,Jon Moss,3100,day,https://en.wikipedia.org/wiki/Jon_Moss,en.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,AU,,,24,Dynatrace,2900,day,https://en.wikipedia.org/wiki/Dynatrace,en.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,AU,,,25,Charles Oliveira,2900,day,https://en.wikipedia.org/wiki/Charles_Oliveira,en.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,BR,,,1,Diego Lopes,48400,day,https://pt.wikipedia.org/wiki/Diego_Lopes,pt.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,BR,,,2,Charles Oliveira,13900,day,https://pt.wikipedia.org/wiki/Charles_Oliveira,pt.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,BR,,,3,Alex Poatan,12100,day,https://pt.wikipedia.org/wiki/Alex_Poatan,pt.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,BR,,,4,Mamelodi Sundowns Football Club,10700,day,https://pt.wikipedia.org/wiki/Mamelodi_Sundowns_Football_Club,pt.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,BR,,,5,Lee Majors,9600,day,https://pt.wikipedia.org/wiki/Lee_Majors,pt.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,BR,,,6,UFC 335,9300,day,https://en.wikipedia.org/wiki/UFC_335,en.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,BR,,,7,Marcus Menna,9000,day,https://pt.wikipedia.org/wiki/Marcus_Menna,pt.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,BR,,,8,Sergei Pavlovich,7800,day,https://pt.wikipedia.org/wiki/Sergei_Pavlovich,pt.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,BR,,,9,Talpidae,7200,day,https://pt.wikipedia.org/wiki/Talpidae,pt.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,BR,,,10,Mell Muzzillo,7200,day,https://pt.wikipedia.org/wiki/Mell_Muzzillo,pt.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,BR,,,11,JonBenét Ramsey,6400,day,https://pt.wikipedia.org/wiki/JonBenét_Ramsey,pt.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,BR,,,12,Almir Sater,5800,day,https://pt.wikipedia.org/wiki/Almir_Sater,pt.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,BR,,,13,Carlos Alberto de Nóbrega,5700,day,https://pt.wikipedia.org/wiki/Carlos_Alberto_de_Nóbrega,pt.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,BR,,,14,Deen Castronovo,5500,day,https://pt.wikipedia.org/wiki/Deen_Castronovo,pt.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,BR,,,15,Diego Lopes (fighter),4200,day,https://en.wikipedia.org/wiki/Diego_Lopes_(fighter),en.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,BR,,,16,Otto (cantor),3900,day,https://pt.wikipedia.org/wiki/Otto_(cantor),pt.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,BR,,,17,Lista de clubes campeões mundiais de futebol,3600,day,https://pt.wikipedia.org/wiki/Lista_de_clubes_campeões_mundiais_de_futebol,pt.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,BR,,,18,Copa Libertadores da América de 2027,3600,day,https://pt.wikipedia.org/wiki/Copa_Libertadores_da_América_de_2027,pt.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,BR,,,20,FalleN,3200,day,https://pt.wikipedia.org/wiki/FalleN,pt.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,BR,,,21,Renato Moicano,2900,day,https://pt.wikipedia.org/wiki/Renato_Moicano,pt.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,BR,,,22,Luzia de Siracusa,2900,day,https://pt.wikipedia.org/wiki/Luzia_de_Siracusa,pt.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,BR,,,23,Manuel de Nóbrega,2800,day,https://pt.wikipedia.org/wiki/Manuel_de_Nóbrega,pt.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,BR,,,24,Sociedade Esportiva Palmeiras,2800,day,https://pt.wikipedia.org/wiki/Sociedade_Esportiva_Palmeiras,pt.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,BR,,,25,Gabriel Sater,2800,day,https://pt.wikipedia.org/wiki/Gabriel_Sater,pt.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,CA,,,1,Lee Majors,54300,day,https://en.wikipedia.org/wiki/Lee_Majors,en.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,CA,,,2,Paul Martin,42300,day,https://en.wikipedia.org/wiki/Paul_Martin,en.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,CA,,,3,Killing of JonBenét Ramsey,26100,day,https://en.wikipedia.org/wiki/Killing_of_JonBenét_Ramsey,en.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,CA,,,4,UFC 335,18900,day,https://en.wikipedia.org/wiki/UFC_335,en.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,CA,,,5,Killing of Jacky Jie Cai Liang,12400,day,https://en.wikipedia.org/wiki/Killing_of_Jacky_Jie_Cai_Liang,en.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,CA,,,6,Deen Castronovo,12300,day,https://en.wikipedia.org/wiki/Deen_Castronovo,en.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,CA,,,7,Deaths in 2026,11000,day,https://en.wikipedia.org/wiki/Deaths_in_2026,en.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,CA,,,8,Diego Lopes (fighter),9700,day,https://en.wikipedia.org/wiki/Diego_Lopes_(fighter),en.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,CA,,,9,Slayyyter,8600,day,https://en.wikipedia.org/wiki/Slayyyter,en.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,CA,,,10,Dick Van Dyke,8500,day,https://en.wikipedia.org/wiki/Dick_Van_Dyke,en.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,CA,,,11,Patsy Ramsey,8200,day,https://en.wikipedia.org/wiki/Patsy_Ramsey,en.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,CA,,,12,Karen Velez,7900,day,https://en.wikipedia.org/wiki/Karen_Velez,en.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,CA,,,13,Jeffrey Manchester,7900,day,https://en.wikipedia.org/wiki/Jeffrey_Manchester,en.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,CA,,,14,John Bennett Ramsey,7200,day,https://en.wikipedia.org/wiki/John_Bennett_Ramsey,en.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,CA,,,15,Farrah Fawcett,6500,day,https://en.wikipedia.org/wiki/Farrah_Fawcett,en.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,CA,,,16,Alex Pereira,6400,day,https://en.wikipedia.org/wiki/Alex_Pereira,en.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,CA,,,17,Jake Lang,6200,day,https://en.wikipedia.org/wiki/Jake_Lang,en.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,CA,,,18,Sheila Martin,6100,day,https://en.wikipedia.org/wiki/Sheila_Martin,en.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,CA,,,19,Charles Oliveira,5700,day,https://en.wikipedia.org/wiki/Charles_Oliveira,en.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,CA,,,20,Jean Chrétien,5500,day,https://en.wikipedia.org/wiki/Jean_Chrétien,en.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,CA,,,21,Sergei Pavlovich,5400,day,https://en.wikipedia.org/wiki/Sergei_Pavlovich,en.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,CA,,,23,Elizabeth Holmes,4900,day,https://en.wikipedia.org/wiki/Elizabeth_Holmes,en.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,CA,,,24,Gadi Eisenkot,4700,day,https://en.wikipedia.org/wiki/Gadi_Eisenkot,en.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,CA,,,25,Cameron Diaz,4600,day,https://en.wikipedia.org/wiki/Cameron_Diaz,en.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,CL,,,1,Lee Majors,4200,day,https://es.wikipedia.org/wiki/Lee_Majors,es.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,CL,,,2,Copa Chile,3000,day,https://es.wikipedia.org/wiki/Copa_Chile,es.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,CL,,,3,Asesinato de JonBenét Ramsey,2500,day,https://es.wikipedia.org/wiki/Asesinato_de_JonBenét_Ramsey,es.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,CL,,,4,Deen Castronovo,2300,day,https://es.wikipedia.org/wiki/Deen_Castronovo,es.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,CL,,,5,Guido Vecchiola,2200,day,https://es.wikipedia.org/wiki/Guido_Vecchiola,es.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,CL,,,6,Gedeón Díaz,2100,day,https://es.wikipedia.org/wiki/Gedeón_Díaz,es.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,CL,,,7,Aldo Asenjo,1900,day,https://es.wikipedia.org/wiki/Aldo_Asenjo,es.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,CL,,,8,Copa Libertadores 2027,1800,day,https://es.wikipedia.org/wiki/Copa_Libertadores_2027,es.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,CL,,,9,Diego Lopes,1500,day,https://es.wikipedia.org/wiki/Diego_Lopes,es.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,CL,,,10,Fernando Gago,1400,day,https://es.wikipedia.org/wiki/Fernando_Gago,es.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,CL,,,11,Bloque Depresivo,1400,day,https://es.wikipedia.org/wiki/Bloque_Depresivo,es.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,CL,,,12,Luisa Durán,1300,day,https://es.wikipedia.org/wiki/Luisa_Durán,es.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,CL,,,13,Jorge González (cantautor),1300,day,https://es.wikipedia.org/wiki/Jorge_González_(cantautor),es.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,CL,,,14,Christopher Ewert,1300,day,https://es.wikipedia.org/wiki/Christopher_Ewert,es.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,CL,,,15,Marcelo Allende,1300,day,https://es.wikipedia.org/wiki/Marcelo_Allende,es.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,CO,,,1,Lee Majors,7400,day,https://es.wikipedia.org/wiki/Lee_Majors,es.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,CO,,,2,Marvel Moreno,3400,day,https://es.wikipedia.org/wiki/Marvel_Moreno,es.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,CO,,,3,En diciembre llegaban las brisas,2200,day,https://es.wikipedia.org/wiki/En_diciembre_llegaban_las_brisas,es.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,CO,,,4,Asesinato de JonBenét Ramsey,2000,day,https://es.wikipedia.org/wiki/Asesinato_de_JonBenét_Ramsey,es.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,CO,,,5,Copa Libertadores 2027,1800,day,https://es.wikipedia.org/wiki/Copa_Libertadores_2027,es.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,CO,,,6,Bruce Willis,1600,day,https://es.wikipedia.org/wiki/Bruce_Willis,es.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,CO,,,7,XXX,1400,day,https://es.wikipedia.org/wiki/XXX,es.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,CO,,,8,Farrah Fawcett,1400,day,https://es.wikipedia.org/wiki/Farrah_Fawcett,es.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,CO,,,9,Francisca Estévez,1300,day,https://es.wikipedia.org/wiki/Francisca_Estévez,es.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,CO,,,10,Daniel Ortega,1300,day,https://es.wikipedia.org/wiki/Daniel_Ortega,es.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,CO,,,11,Pablo Peirano,1200,day,https://es.wikipedia.org/wiki/Pablo_Peirano,es.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,DE,,,1,Lee Majors,132500,day,https://de.wikipedia.org/wiki/Lee_Majors,de.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,DE,,,2,Der Name der Rose (Film),58600,day,https://de.wikipedia.org/wiki/Der_Name_der_Rose_(Film),de.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,DE,,,3,Ulrich Siegmund,34100,day,https://de.wikipedia.org/wiki/Ulrich_Siegmund,de.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,DE,,,4,Liste der größten Auslegerbrücken,32800,day,https://de.wikipedia.org/wiki/Liste_der_größten_Auslegerbrücken,de.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,DE,,,5,Elevation (2024),29500,day,https://de.wikipedia.org/wiki/Elevation_(2024),de.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,DE,,,6,Faith Majors,26600,day,https://de.wikipedia.org/wiki/Faith_Majors,de.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,DE,,,7,Farrah Fawcett,26400,day,https://de.wikipedia.org/wiki/Farrah_Fawcett,de.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,DE,,,8,Ein Colt für alle Fälle,25800,day,https://de.wikipedia.org/wiki/Ein_Colt_für_alle_Fälle,de.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,DE,,,9,Seilbahnunfall von Cavalese (1976),24100,day,https://de.wikipedia.org/wiki/Seilbahnunfall_von_Cavalese_(1976),de.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,DE,,,10,Roland Seidler,24100,day,https://de.wikipedia.org/wiki/Roland_Seidler,de.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,DE,,,11,Annegret Kramp-Karrenbauer,24000,day,https://de.wikipedia.org/wiki/Annegret_Kramp-Karrenbauer,de.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,DE,,,12,JonBenét Ramsey,23400,day,https://de.wikipedia.org/wiki/JonBenét_Ramsey,de.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,DE,,,13,Peer Steinbrück,22200,day,https://de.wikipedia.org/wiki/Peer_Steinbrück,de.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,DE,,,14,Elif Oskan,21100,day,https://de.wikipedia.org/wiki/Elif_Oskan,de.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,DE,,,15,Heather Thomas,19900,day,https://de.wikipedia.org/wiki/Heather_Thomas,de.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,DE,,,16,Burkhard Jung,19800,day,https://de.wikipedia.org/wiki/Burkhard_Jung,de.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,DE,,,17,Elvis Presley,19500,day,https://de.wikipedia.org/wiki/Elvis_Presley,de.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,DE,,,18,Herbert Roth,19400,day,https://de.wikipedia.org/wiki/Herbert_Roth,de.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,DE,,,19,Die Päpstin (Film),19400,day,https://de.wikipedia.org/wiki/Die_Päpstin_(Film),de.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,DE,,,20,Sean Connery,19300,day,https://de.wikipedia.org/wiki/Sean_Connery,de.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,DE,,,21,Valentina Vargas,17600,day,https://de.wikipedia.org/wiki/Valentina_Vargas,de.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,DE,,,22,Manuela Schwesig,17400,day,https://de.wikipedia.org/wiki/Manuela_Schwesig,de.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,DE,,,23,Markus Stöckle,16500,day,https://de.wikipedia.org/wiki/Markus_Stöckle,de.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,DE,,,24,Tatort (Dortmund),16000,day,https://de.wikipedia.org/wiki/Tatort_(Dortmund),de.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,DE,,,25,Christian Slater,15700,day,https://de.wikipedia.org/wiki/Christian_Slater,de.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,ES,,,1,Pasqual Maragall,31000,day,https://es.wikipedia.org/wiki/Pasqual_Maragall,es.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,ES,,,2,Roberto Iniesta,16500,day,https://es.wikipedia.org/wiki/Roberto_Iniesta,es.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,ES,,,3,Asesinato de JonBenét Ramsey,12000,day,https://es.wikipedia.org/wiki/Asesinato_de_JonBenét_Ramsey,es.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,ES,,,4,Los Calis,8400,day,https://es.wikipedia.org/wiki/Los_Calis,es.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,ES,,,5,Cayetana Álvarez de Toledo,7900,day,https://es.wikipedia.org/wiki/Cayetana_Álvarez_de_Toledo,es.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,ES,,,6,Martín Landaluce,6300,day,https://es.wikipedia.org/wiki/Martín_Landaluce,es.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,ES,,,7,Pasqual Maragall i Mira,5800,day,https://ca.wikipedia.org/wiki/Pasqual_Maragall_i_Mira,ca.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,ES,,,8,Diana Garrigosa Laspeñas,5400,day,https://es.wikipedia.org/wiki/Diana_Garrigosa_Laspeñas,es.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,ES,,,9,Blanca Suárez,5400,day,https://es.wikipedia.org/wiki/Blanca_Suárez,es.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,ES,,,10,Lucía de Siracusa,5300,day,https://es.wikipedia.org/wiki/Lucía_de_Siracusa,es.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,ES,,,11,Portada,5300,day,https://ca.wikipedia.org/wiki/Portada,ca.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,ES,,,12,Clara Campoamor,4700,day,https://es.wikipedia.org/wiki/Clara_Campoamor,es.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,ES,,,13,Lee Majors,4700,day,https://es.wikipedia.org/wiki/Lee_Majors,es.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,ES,,,14,Ferran Adrià,4200,day,https://es.wikipedia.org/wiki/Ferran_Adrià,es.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,ES,,,15,Extremoduro,4000,day,https://es.wikipedia.org/wiki/Extremoduro,es.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,ES,,,16,Cecilia (cantautora),4000,day,https://es.wikipedia.org/wiki/Cecilia_(cantautora),es.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,ES,,,17,Kate Capshaw,3900,day,https://es.wikipedia.org/wiki/Kate_Capshaw,es.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,ES,,,18,Carlos Espí,3800,day,https://es.wikipedia.org/wiki/Carlos_Espí,es.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,ES,,,19,Harrison Ford,3700,day,https://es.wikipedia.org/wiki/Harrison_Ford,es.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,ES,,,20,Sarah Santaolalla,3700,day,https://es.wikipedia.org/wiki/Sarah_Santaolalla,es.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,ES,,,21,Erwin Schrödinger,3600,day,https://es.wikipedia.org/wiki/Erwin_Schrödinger,es.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,ES,,,22,Paquita Sauquillo,3500,day,https://es.wikipedia.org/wiki/Paquita_Sauquillo,es.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,ES,,,23,Silvia Intxaurrondo,3500,day,https://es.wikipedia.org/wiki/Silvia_Intxaurrondo,es.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,ES,,,24,Carles Puigdemont,3500,day,https://es.wikipedia.org/wiki/Carles_Puigdemont,es.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,ES,,,25,Álex Grijelmo,3400,day,https://es.wikipedia.org/wiki/Álex_Grijelmo,es.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,FR,,,1,Shana Mendes,156600,day,https://fr.wikipedia.org/wiki/Shana_Mendes,fr.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,FR,,,2,David Lisnard,113300,day,https://fr.wikipedia.org/wiki/David_Lisnard,fr.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,FR,,,3,Miss France 2027,90100,day,https://fr.wikipedia.org/wiki/Miss_France_2027,fr.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,FR,,,4,Lee Majors,78700,day,https://fr.wikipedia.org/wiki/Lee_Majors,fr.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,FR,,,5,Le Nom de la rose (film),55600,day,https://fr.wikipedia.org/wiki/Le_Nom_de_la_rose_(film),fr.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,FR,,,6,Miss France,48300,day,https://fr.wikipedia.org/wiki/Miss_France,fr.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,FR,,,7,Miss France 2026,43200,day,https://fr.wikipedia.org/wiki/Miss_France_2026,fr.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,FR,,,8,Liste de sondages sur l'élection présidentielle française de 2027,42400,day,https://fr.wikipedia.org/wiki/Liste_de_sondages_sur_l'élection_présidentielle_française_de_2027,fr.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,FR,,,9,"Frères (film, 2024)",35700,day,"https://fr.wikipedia.org/wiki/Frères_(film,_2024)",fr.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,FR,,,10,Hinaupoko Devèze,29200,day,https://fr.wikipedia.org/wiki/Hinaupoko_Devèze,fr.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,FR,,,11,Jean-Christophe Mitterrand,27800,day,https://fr.wikipedia.org/wiki/Jean-Christophe_Mitterrand,fr.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,FR,,,12,Gérard Filoche,27600,day,https://fr.wikipedia.org/wiki/Gérard_Filoche,fr.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,FR,,,13,Dwayne Johnson,26300,day,https://fr.wikipedia.org/wiki/Dwayne_Johnson,fr.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,FR,,,14,Arnold Schwarzenegger,26100,day,https://fr.wikipedia.org/wiki/Arnold_Schwarzenegger,fr.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,FR,,,15,"Dune, deuxième partie",22900,day,"https://fr.wikipedia.org/wiki/Dune,_deuxième_partie",fr.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,FR,,,16,Christian Slater,18800,day,https://fr.wikipedia.org/wiki/Christian_Slater,fr.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,FR,,,17,Miss Nord-Pas-de-Calais,18500,day,https://fr.wikipedia.org/wiki/Miss_Nord-Pas-de-Calais,fr.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,FR,,,18,Iris Mittenaere,18100,day,https://fr.wikipedia.org/wiki/Iris_Mittenaere,fr.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,FR,,,19,"Dune (film, 2021)",17500,day,"https://fr.wikipedia.org/wiki/Dune_(film,_2021)",fr.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,FR,,,20,JonBenét Ramsey,17000,day,https://fr.wikipedia.org/wiki/JonBenét_Ramsey,fr.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,FR,,,21,Yaël Braun-Pivet,17000,day,https://fr.wikipedia.org/wiki/Yaël_Braun-Pivet,fr.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,FR,,,22,Ginette Kolinka,17000,day,https://fr.wikipedia.org/wiki/Ginette_Kolinka,fr.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,FR,,,23,Dominique Schnapper,16600,day,https://fr.wikipedia.org/wiki/Dominique_Schnapper,fr.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,FR,,,24,Richard Kolinka,16200,day,https://fr.wikipedia.org/wiki/Richard_Kolinka,fr.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,FR,,,25,Valentina Vargas,16000,day,https://fr.wikipedia.org/wiki/Valentina_Vargas,fr.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,GB,,,1,Lee Majors,158800,day,https://en.wikipedia.org/wiki/Lee_Majors,en.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,GB,,,2,Killing of JonBenét Ramsey,81000,day,https://en.wikipedia.org/wiki/Killing_of_JonBenét_Ramsey,en.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,GB,,,3,Farrah Fawcett,34300,day,https://en.wikipedia.org/wiki/Farrah_Fawcett,en.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,GB,,,4,Dick Van Dyke,29300,day,https://en.wikipedia.org/wiki/Dick_Van_Dyke,en.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,GB,,,5,John Nellis,26700,day,https://en.wikipedia.org/wiki/John_Nellis,en.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,GB,,,6,Deaths in 2026,26600,day,https://en.wikipedia.org/wiki/Deaths_in_2026,en.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,GB,,,7,2027 PDC World Darts Championship,25100,day,https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship,en.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,GB,,,8,Daisy May Cooper,24500,day,https://en.wikipedia.org/wiki/Daisy_May_Cooper,en.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,GB,,,9,Anthony Joshua,24000,day,https://en.wikipedia.org/wiki/Anthony_Joshua,en.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,GB,,,10,Beau Greaves,22100,day,https://en.wikipedia.org/wiki/Beau_Greaves,en.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,GB,,,11,Delta Goodrem,21900,day,https://en.wikipedia.org/wiki/Delta_Goodrem,en.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,GB,,,12,The Railway Children (1970 film),21100,day,https://en.wikipedia.org/wiki/The_Railway_Children_(1970_film),en.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,GB,,,13,Karen Velez,19100,day,https://en.wikipedia.org/wiki/Karen_Velez,en.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,GB,,,14,Mark Labbett,19100,day,https://en.wikipedia.org/wiki/Mark_Labbett,en.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,GB,,,15,George Michael,17700,day,https://en.wikipedia.org/wiki/George_Michael,en.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,GB,,,16,Tyson Fury,17500,day,https://en.wikipedia.org/wiki/Tyson_Fury,en.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,GB,,,17,Dani Dyer,17400,day,https://en.wikipedia.org/wiki/Dani_Dyer,en.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,GB,,,18,Harry Kane,16900,day,https://en.wikipedia.org/wiki/Harry_Kane,en.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,GB,,,19,Harry McKirdy,16900,day,https://en.wikipedia.org/wiki/Harry_McKirdy,en.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,GB,,,20,Jenny Agutter,16300,day,https://en.wikipedia.org/wiki/Jenny_Agutter,en.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,GB,,,21,Patsy Ramsey,16300,day,https://en.wikipedia.org/wiki/Patsy_Ramsey,en.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,GB,,,22,Eamonn Holmes,16300,day,https://en.wikipedia.org/wiki/Eamonn_Holmes,en.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,GB,,,23,Strictly Come Dancing series 24,15900,day,https://en.wikipedia.org/wiki/Strictly_Come_Dancing_series_24,en.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,GB,,,24,Strike (TV series),15200,day,https://en.wikipedia.org/wiki/Strike_(TV_series),en.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,GB,,,25,BBC Sports Personality of the Year Award,15200,day,https://en.wikipedia.org/wiki/BBC_Sports_Personality_of_the_Year_Award,en.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,ID,,,1,Halaman Utama,13700,day,https://id.wikipedia.org/wiki/Halaman_Utama,id.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,ID,,,2,Andi Amran Sulaiman,11600,day,https://id.wikipedia.org/wiki/Andi_Amran_Sulaiman,id.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,ID,,,3,Amran Sulaiman,6700,day,https://id.wikipedia.org/wiki/Amran_Sulaiman,id.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,ID,,,4,Hong Kong,5700,day,https://id.wikipedia.org/wiki/Hong_Kong,id.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,ID,,,5,Delpedro Marhaen,5400,day,https://id.wikipedia.org/wiki/Delpedro_Marhaen,id.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,ID,,,6,Andi Syamsuddin Arsyad,3400,day,https://id.wikipedia.org/wiki/Andi_Syamsuddin_Arsyad,id.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,ID,,,7,Andi Sudirman Sulaiman,3300,day,https://id.wikipedia.org/wiki/Andi_Sudirman_Sulaiman,id.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,ID,,,8,Rémi Parra,3200,day,https://en.wikipedia.org/wiki/Rémi_Parra,en.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,ID,,,9,3726 MDPL,2900,day,https://id.wikipedia.org/wiki/3726_MDPL,id.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,ID,,,10,UFC 335,2600,day,https://en.wikipedia.org/wiki/UFC_335,en.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,ID,,,11,Martati,2400,day,https://id.wikipedia.org/wiki/Martati,id.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,ID,,,12,Andi Asman Sulaiman,2400,day,https://id.wikipedia.org/wiki/Andi_Asman_Sulaiman,id.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,ID,,,13,Andi Amar Ma'ruf Sulaiman,2300,day,https://id.wikipedia.org/wiki/Andi_Amar_Ma'ruf_Sulaiman,id.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,ID,,,14,Prabowo Subianto,2100,day,https://id.wikipedia.org/wiki/Prabowo_Subianto,id.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,ID,,,15,Sugiono (politikus),2100,day,https://id.wikipedia.org/wiki/Sugiono_(politikus),id.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,ID,,,16,Yandex,2000,day,https://en.wikipedia.org/wiki/Yandex,en.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,ID,,,18,ChatGPT,1800,day,https://en.wikipedia.org/wiki/ChatGPT,en.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,ID,,,19,RK-55,1700,day,https://id.wikipedia.org/wiki/RK-55,id.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,ID,,,20,2026 BWF World Tour Finals,1600,day,https://en.wikipedia.org/wiki/2026_BWF_World_Tour_Finals,en.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,ID,,,21,DuckDuckGo,1600,day,https://en.wikipedia.org/wiki/DuckDuckGo,en.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,ID,,,22,XNXX,1600,day,https://id.wikipedia.org/wiki/XNXX,id.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,ID,,,23,Pramono Anung,1600,day,https://id.wikipedia.org/wiki/Pramono_Anung,id.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,ID,,,24,Wakil Presiden Indonesia,1500,day,https://id.wikipedia.org/wiki/Wakil_Presiden_Indonesia,id.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,ID,,,25,Gibran Rakabuming Raka,1500,day,https://id.wikipedia.org/wiki/Gibran_Rakabuming_Raka,id.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,IE,,,1,Lee Majors,10100,day,https://en.wikipedia.org/wiki/Lee_Majors,en.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,IE,,,2,Killing of JonBenét Ramsey,7700,day,https://en.wikipedia.org/wiki/Killing_of_JonBenét_Ramsey,en.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,IE,,,3,2027 PDC World Darts Championship,3000,day,https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship,en.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,IE,,,4,メインページ,3000,day,https://ja.wikipedia.org/wiki/メインページ,ja.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,IE,,,5,Farrah Fawcett,2300,day,https://en.wikipedia.org/wiki/Farrah_Fawcett,en.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,IE,,,6,Jennifer Carroll MacNeill,2300,day,https://en.wikipedia.org/wiki/Jennifer_Carroll_MacNeill,en.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,IE,,,7,Dick Van Dyke,2200,day,https://en.wikipedia.org/wiki/Dick_Van_Dyke,en.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,IE,,,8,UFC 335,2200,day,https://en.wikipedia.org/wiki/UFC_335,en.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,IE,,,9,Patsy Ramsey,2100,day,https://en.wikipedia.org/wiki/Patsy_Ramsey,en.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,IE,,,10,Beau Greaves,2000,day,https://en.wikipedia.org/wiki/Beau_Greaves,en.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,IE,,,11,Josepha Madigan,1800,day,https://en.wikipedia.org/wiki/Josepha_Madigan,en.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,IE,,,12,John Bennett Ramsey,1800,day,https://en.wikipedia.org/wiki/John_Bennett_Ramsey,en.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,IE,,,13,Hugo MacNeill (rugby union),1700,day,https://en.wikipedia.org/wiki/Hugo_MacNeill_(rugby_union),en.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,IE,,,14,Educating Rita (film),1600,day,https://en.wikipedia.org/wiki/Educating_Rita_(film),en.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,IE,,,15,Vicky Pruim,1600,day,https://en.wikipedia.org/wiki/Vicky_Pruim,en.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,IE,,,16,Joanne McNally,1500,day,https://en.wikipedia.org/wiki/Joanne_McNally,en.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,IE,,,17,Karen Velez,1500,day,https://en.wikipedia.org/wiki/Karen_Velez,en.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,IE,,,18,Anthony Joshua,1400,day,https://en.wikipedia.org/wiki/Anthony_Joshua,en.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,IE,,,19,Tim Cunningham,1400,day,https://en.wikipedia.org/wiki/Tim_Cunningham,en.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,IE,,,20,Eamonn Holmes,1300,day,https://en.wikipedia.org/wiki/Eamonn_Holmes,en.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,IN,,,1,.xxx,94800,day,https://en.wikipedia.org/wiki/.xxx,en.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,IN,,,2,Ramayana (2026 film),78300,day,https://en.wikipedia.org/wiki/Ramayana_(2026_film),en.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,IN,,,3,Eetha,71700,day,https://en.wikipedia.org/wiki/Eetha,en.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,IN,,,4,List of highest-grossing Indian films,62800,day,https://en.wikipedia.org/wiki/List_of_highest-grossing_Indian_films,en.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,IN,,,5,Virat Kohli,53700,day,https://en.wikipedia.org/wiki/Virat_Kohli,en.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,IN,,,6,XXX,52800,day,https://en.wikipedia.org/wiki/XXX,en.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,IN,,,7,Ujjwal Nikam,41100,day,https://en.wikipedia.org/wiki/Ujjwal_Nikam,en.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,IN,,,8,Bigg Boss (Hindi TV series) season 20,36000,day,https://en.wikipedia.org/wiki/Bigg_Boss_(Hindi_TV_series)_season_20,en.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,IN,,,9,Vithabai Narayangaonkar,27600,day,https://en.wikipedia.org/wiki/Vithabai_Narayangaonkar,en.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,IN,,,10,Bigg Boss (Malayalam TV series) season 8,24900,day,https://en.wikipedia.org/wiki/Bigg_Boss_(Malayalam_TV_series)_season_8,en.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,IN,,,11,XXX (film series),24700,day,https://en.wikipedia.org/wiki/XXX_(film_series),en.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,IN,,,12,John Doe (film),22800,day,https://en.wikipedia.org/wiki/John_Doe_(film),en.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,IN,,,13,Rohit Sharma,22000,day,https://en.wikipedia.org/wiki/Rohit_Sharma,en.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,IN,,,14,Scene (2026 film),21500,day,https://en.wikipedia.org/wiki/Scene_(2026_film),en.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,IN,,,15,Ajmal Kasab,21300,day,https://en.wikipedia.org/wiki/Ajmal_Kasab,en.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,IN,,,16,Abbas Kazmi,20000,day,https://en.wikipedia.org/wiki/Abbas_Kazmi,en.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,IN,,,17,Nayyi Navelli,19600,day,https://en.wikipedia.org/wiki/Nayyi_Navelli,en.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,IN,,,18,List of international cricket centuries by Virat Kohli,17700,day,https://en.wikipedia.org/wiki/List_of_international_cricket_centuries_by_Virat_Kohli,en.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,IN,,,19,Angelina Jolie,17300,day,https://en.wikipedia.org/wiki/Angelina_Jolie,en.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,IN,,,20,XXXX (beer),17200,day,https://en.wikipedia.org/wiki/XXXX_(beer),en.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,IN,,,21,Bouma (film),17000,day,https://en.wikipedia.org/wiki/Bouma_(film),en.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,IN,,,22,Bigg Boss (Tamil TV series) season 10,16500,day,https://en.wikipedia.org/wiki/Bigg_Boss_(Tamil_TV_series)_season_10,en.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,IN,,,23,XXXX,16100,day,https://en.wikipedia.org/wiki/XXXX,en.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,IN,,,24,List of Hindi films of 2026,13100,day,https://en.wikipedia.org/wiki/List_of_Hindi_films_of_2026,en.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,IN,,,25,Cleopatra,12300,day,https://en.wikipedia.org/wiki/Cleopatra,en.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,IT,,,1,Pagina principale,125000,day,https://it.wikipedia.org/wiki/Pagina_principale,it.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,IT,,,2,Santa Lucia,32000,day,https://it.wikipedia.org/wiki/Santa_Lucia,it.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,IT,,,3,Daniele Franceschini,29500,day,https://it.wikipedia.org/wiki/Daniele_Franceschini,it.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,IT,,,4,Omicidio di JonBenét Ramsey,19800,day,https://it.wikipedia.org/wiki/Omicidio_di_JonBenét_Ramsey,it.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,IT,,,5,Lee Majors,19000,day,https://it.wikipedia.org/wiki/Lee_Majors,it.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,IT,,,6,Romano Floriani Mussolini,18700,day,https://it.wikipedia.org/wiki/Romano_Floriani_Mussolini,it.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,IT,,,7,Nazionale maschile under 17 di calcio dell'Italia,16000,day,https://it.wikipedia.org/wiki/Nazionale_maschile_under_17_di_calcio_dell'Italia,it.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,IT,,,8,Campionato mondiale maschile under 17 di calcio,14600,day,https://it.wikipedia.org/wiki/Campionato_mondiale_maschile_under_17_di_calcio,it.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,IT,,,9,Gianluca Gori,11600,day,https://it.wikipedia.org/wiki/Gianluca_Gori,it.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,IT,,,10,Atreju (manifestazione),10900,day,https://it.wikipedia.org/wiki/Atreju_(manifestazione),it.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,IT,,,11,Jalisse,9700,day,https://it.wikipedia.org/wiki/Jalisse,it.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,IT,,,12,Festival di Sanremo 2027,9400,day,https://it.wikipedia.org/wiki/Festival_di_Sanremo_2027,it.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,IT,,,13,C'era una volta a... Hollywood,9000,day,https://it.wikipedia.org/wiki/C'era_una_volta_a..._Hollywood,it.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,IT,,,14,I tre giorni del Condor,9000,day,https://it.wikipedia.org/wiki/I_tre_giorni_del_Condor,it.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,IT,,,15,Impresa di Fiume,8800,day,https://it.wikipedia.org/wiki/Impresa_di_Fiume,it.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,IT,,,16,Gennaro Gattuso,8800,day,https://it.wikipedia.org/wiki/Gennaro_Gattuso,it.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,IT,,,17,Mattia Zaccagni,8600,day,https://it.wikipedia.org/wiki/Mattia_Zaccagni,it.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,IT,,,18,Filippo Iannone,8100,day,https://it.wikipedia.org/wiki/Filippo_Iannone,it.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,IT,,,19,Donyell Malen,8100,day,https://it.wikipedia.org/wiki/Donyell_Malen,it.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,IT,,,20,Chrīstos Mandas,8000,day,https://it.wikipedia.org/wiki/Chrīstos_Mandas,it.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,IT,,,21,Sara Curtis,7800,day,https://it.wikipedia.org/wiki/Sara_Curtis,it.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,IT,,,22,Fiume (Croazia),7700,day,https://it.wikipedia.org/wiki/Fiume_(Croazia),it.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,IT,,,23,Campionato mondiale maschile under 17 di calcio 2026,7500,day,https://it.wikipedia.org/wiki/Campionato_mondiale_maschile_under_17_di_calcio_2026,it.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,IT,,,24,Deen Castronovo,7400,day,https://it.wikipedia.org/wiki/Deen_Castronovo,it.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,IT,,,25,Una storia più grande di noi,7200,day,https://it.wikipedia.org/wiki/Una_storia_più_grande_di_noi,it.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,JP,,,1,メインページ,503400,day,https://ja.wikipedia.org/wiki/メインページ,ja.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,JP,,,2,豊臣秀長,112500,day,https://ja.wikipedia.org/wiki/豊臣秀長,ja.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,JP,,,3,小栗忠順,85500,day,https://ja.wikipedia.org/wiki/小栗忠順,ja.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,JP,,,4,大竹しのぶ,85100,day,https://ja.wikipedia.org/wiki/大竹しのぶ,ja.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,JP,,,5,豊臣秀保,82200,day,https://ja.wikipedia.org/wiki/豊臣秀保,ja.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,JP,,,6,宮川大助・花子,73500,day,https://ja.wikipedia.org/wiki/宮川大助・花子,ja.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,JP,,,7,小南光司,69400,day,https://ja.wikipedia.org/wiki/小南光司,ja.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,JP,,,8,渡邊圭祐,56500,day,https://ja.wikipedia.org/wiki/渡邊圭祐,ja.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,JP,,,9,宮﨑あおい,52700,day,https://ja.wikipedia.org/wiki/宮﨑あおい,ja.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,JP,,,10,明石家さんま,50300,day,https://ja.wikipedia.org/wiki/明石家さんま,ja.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,JP,,,11,逆賊の幕臣,50100,day,https://ja.wikipedia.org/wiki/逆賊の幕臣,ja.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,JP,,,12,前川恭子,48000,day,https://ja.wikipedia.org/wiki/前川恭子,ja.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,JP,,,13,豊臣秀吉,40500,day,https://ja.wikipedia.org/wiki/豊臣秀吉,ja.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,JP,,,14,緑川静香,40200,day,https://ja.wikipedia.org/wiki/緑川静香,ja.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,JP,,,15,宮澤エマ,35800,day,https://ja.wikipedia.org/wiki/宮澤エマ,ja.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,JP,,,16,島田麻央,34900,day,https://ja.wikipedia.org/wiki/島田麻央,ja.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,JP,,,17,藤堂高虎,31200,day,https://ja.wikipedia.org/wiki/藤堂高虎,ja.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,JP,,,18,奥田いろは,30700,day,https://ja.wikipedia.org/wiki/奥田いろは,ja.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,JP,,,19,Zeebra,30600,day,https://ja.wikipedia.org/wiki/Zeebra,ja.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,JP,,,20,IMALU,28500,day,https://ja.wikipedia.org/wiki/IMALU,ja.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,JP,,,21,パンチ (ニホンザル),24100,day,https://ja.wikipedia.org/wiki/パンチ_(ニホンザル),ja.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,JP,,,22,豊臣秀次,23500,day,https://ja.wikipedia.org/wiki/豊臣秀次,ja.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,JP,,,23,居谷匠真,22000,day,https://ja.wikipedia.org/wiki/居谷匠真,ja.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,JP,,,24,KEY TO LIT,21800,day,https://ja.wikipedia.org/wiki/KEY_TO_LIT,ja.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,JP,,,25,豊臣兄弟!,21800,day,https://ja.wikipedia.org/wiki/豊臣兄弟!,ja.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,KR,,,1,문화방송,16700,day,https://ko.wikipedia.org/wiki/문화방송,ko.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,KR,,,2,한국방송공사,12400,day,https://ko.wikipedia.org/wiki/한국방송공사,ko.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,KR,,,3,차정원,9200,day,https://ko.wikipedia.org/wiki/차정원,ko.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,KR,,,4,에펨코리아,7300,day,https://ko.wikipedia.org/wiki/에펨코리아,ko.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,KR,,,5,한국교육방송공사,5400,day,https://ko.wikipedia.org/wiki/한국교육방송공사,ko.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,KR,,,6,한준호 (정치인),5200,day,https://ko.wikipedia.org/wiki/한준호_(정치인),ko.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,KR,,,7,문무왕,4200,day,https://ko.wikipedia.org/wiki/문무왕,ko.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,KR,,,8,비담,4100,day,https://ko.wikipedia.org/wiki/비담,ko.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,KR,,,9,진덕여왕,3400,day,https://ko.wikipedia.org/wiki/진덕여왕,ko.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,KR,,,10,박진영 (1994년),3300,day,https://ko.wikipedia.org/wiki/박진영_(1994년),ko.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,KR,,,11,조희대,3200,day,https://ko.wikipedia.org/wiki/조희대,ko.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,KR,,,12,김장훈,3100,day,https://ko.wikipedia.org/wiki/김장훈,ko.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,KR,,,13,태종무열왕,3100,day,https://ko.wikipedia.org/wiki/태종무열왕,ko.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,KR,,,14,사랑이 온다 (드라마),3100,day,https://ko.wikipedia.org/wiki/사랑이_온다_(드라마),ko.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,KR,,,15,Ansel Adams,3000,day,https://en.wikipedia.org/wiki/Ansel_Adams,en.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,KR,,,16,조동성,3000,day,https://ko.wikipedia.org/wiki/조동성,ko.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,KR,,,17,이원석 (가수),2900,day,https://ko.wikipedia.org/wiki/이원석_(가수),ko.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,KR,,,18,안귀령,2700,day,https://ko.wikipedia.org/wiki/안귀령,ko.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,KR,,,19,엄지원,2400,day,https://ko.wikipedia.org/wiki/엄지원,ko.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,KR,,,20,선덕여왕,2200,day,https://ko.wikipedia.org/wiki/선덕여왕,ko.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,KR,,,21,알천,2000,day,https://ko.wikipedia.org/wiki/알천,ko.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,KR,,,22,조지아,1700,day,https://ko.wikipedia.org/wiki/조지아,ko.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,KR,,,23,연개소문,1700,day,https://ko.wikipedia.org/wiki/연개소문,ko.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,KR,,,24,김유신,1600,day,https://ko.wikipedia.org/wiki/김유신,ko.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,KR,,,25,수현 (배우),1600,day,https://ko.wikipedia.org/wiki/수현_(배우),ko.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,LK,,,1,Pavan Rathnayake,1400,day,https://en.wikipedia.org/wiki/Pavan_Rathnayake,en.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,MX,,,1,Lee Majors,6800,day,https://es.wikipedia.org/wiki/Lee_Majors,es.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,MX,,,2,Diego Lopes,6100,day,https://es.wikipedia.org/wiki/Diego_Lopes,es.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,MX,,,3,Asesinato de JonBenét Ramsey,4900,day,https://es.wikipedia.org/wiki/Asesinato_de_JonBenét_Ramsey,es.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,MX,,,4,Nuestra Señora de Guadalupe (México),3200,day,https://es.wikipedia.org/wiki/Nuestra_Señora_de_Guadalupe_(México),es.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,MX,,,5,UFC 335,2600,day,https://en.wikipedia.org/wiki/UFC_335,en.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,MX,,,6,ChatGPT,2400,day,https://es.wikipedia.org/wiki/ChatGPT,es.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,MX,,,7,Deen Castronovo,2300,day,https://es.wikipedia.org/wiki/Deen_Castronovo,es.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,MX,,,8,Ansel Adams,2300,day,https://en.wikipedia.org/wiki/Ansel_Adams,en.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,MX,,,9,Pornografía,2000,day,https://es.wikipedia.org/wiki/Pornografía,es.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,MX,,,10,Cameron Diaz,1900,day,https://es.wikipedia.org/wiki/Cameron_Diaz,es.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,MX,,,11,Joel Huiqui,1900,day,https://es.wikipedia.org/wiki/Joel_Huiqui,es.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,MX,,,12,Zhangjiajie,1800,day,https://en.wikipedia.org/wiki/Zhangjiajie,en.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,MX,,,13,Jennifer Connelly,1700,day,https://es.wikipedia.org/wiki/Jennifer_Connelly,es.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,MX,,,14,XXX,1700,day,https://es.wikipedia.org/wiki/XXX,es.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,MX,,,15,Club de Fútbol Cruz Azul,1600,day,https://es.wikipedia.org/wiki/Club_de_Fútbol_Cruz_Azul,es.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,MX,,,16,Primera División de México,1600,day,https://es.wikipedia.org/wiki/Primera_División_de_México,es.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,MX,,,17,Florence Cassez,1500,day,https://es.wikipedia.org/wiki/Florence_Cassez,es.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,MX,,,18,Charles Oliveira,1500,day,https://es.wikipedia.org/wiki/Charles_Oliveira,es.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,MX,,,19,Brandon Moreno,1500,day,https://es.wikipedia.org/wiki/Brandon_Moreno,es.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,MX,,,20,Paul Bettany,1400,day,https://es.wikipedia.org/wiki/Paul_Bettany,es.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,MX,,,21,María Victoria,1400,day,https://es.wikipedia.org/wiki/María_Victoria,es.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,MX,,,22,Diego Alonso,1400,day,https://es.wikipedia.org/wiki/Diego_Alonso,es.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,MX,,,24,Primera División de Argentina,1300,day,https://es.wikipedia.org/wiki/Primera_División_de_Argentina,es.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,MX,,,25,Farrah Fawcett,1300,day,https://es.wikipedia.org/wiki/Farrah_Fawcett,es.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,MY,,,1,Dayang Nurfaizah,17100,day,https://ms.wikipedia.org/wiki/Dayang_Nurfaizah,ms.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,MY,,,2,Hael Husaini,12800,day,https://ms.wikipedia.org/wiki/Hael_Husaini,ms.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,MY,,,4,Ara Johari,8600,day,https://ms.wikipedia.org/wiki/Ara_Johari,ms.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,MY,,,6,Gegar Vaganza (musim 13),5700,day,https://ms.wikipedia.org/wiki/Gegar_Vaganza_(musim_13),ms.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,MY,,,7,BTS,3400,day,https://en.wikipedia.org/wiki/BTS,en.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,MY,,,8,娜然,3200,day,https://zh.wikipedia.org/wiki/娜然,zh.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,MY,,,9,Ansel Adams,3200,day,https://en.wikipedia.org/wiki/Ansel_Adams,en.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,MY,,,10,2026 Sarawak state election,2900,day,https://en.wikipedia.org/wiki/2026_Sarawak_state_election,en.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,MY,,,11,Rémi Parra,2600,day,https://en.wikipedia.org/wiki/Rémi_Parra,en.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,MY,,,12,Bigg Boss (Tamil TV series) season 10,2100,day,https://en.wikipedia.org/wiki/Bigg_Boss_(Tamil_TV_series)_season_10,en.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,MY,,,13,John Doe (film),2000,day,https://en.wikipedia.org/wiki/John_Doe_(film),en.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,MY,,,14,Pilihan raya negeri Sarawak 2026,1900,day,https://ms.wikipedia.org/wiki/Pilihan_raya_negeri_Sarawak_2026,ms.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,MY,,,15,2026 BWF World Tour Finals,1700,day,https://en.wikipedia.org/wiki/2026_BWF_World_Tour_Finals,en.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,MY,,,16,Anugerah Bintang Popular Berita Harian ke-38,1700,day,https://ms.wikipedia.org/wiki/Anugerah_Bintang_Popular_Berita_Harian_ke-38,ms.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,MY,,,17,霍啟山,1700,day,https://zh.wikipedia.org/wiki/霍啟山,zh.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,MY,,,18,Abang Johari,1700,day,https://en.wikipedia.org/wiki/Abang_Johari,en.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,MY,,,19,Laman Utama,1700,day,https://ms.wikipedia.org/wiki/Laman_Utama,ms.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,MY,,,20,Arirang World Tour,1600,day,https://en.wikipedia.org/wiki/Arirang_World_Tour,en.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,MY,,,21,Jamak Hussain,1600,day,https://ms.wikipedia.org/wiki/Jamak_Hussain,ms.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,MY,,,22,Killing of Jacky Jie Cai Liang,1600,day,https://en.wikipedia.org/wiki/Killing_of_Jacky_Jie_Cai_Liang,en.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,MY,,,23,Gabungan Parti Sarawak,1500,day,https://en.wikipedia.org/wiki/Gabungan_Parti_Sarawak,en.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,MY,,,24,朱玲玲,1500,day,https://zh.wikipedia.org/wiki/朱玲玲,zh.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,MY,,,25,Larry Sng,1400,day,https://en.wikipedia.org/wiki/Larry_Sng,en.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,NG,,,1,Anthony Joshua,1300,day,https://en.wikipedia.org/wiki/Anthony_Joshua,en.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,NL,,,1,Hoofdpagina,43800,day,https://nl.wikipedia.org/wiki/Hoofdpagina,nl.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,NL,,,2,Ontvoering van Toos van der Valk,13100,day,https://nl.wikipedia.org/wiki/Ontvoering_van_Toos_van_der_Valk,nl.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,NL,,,3,Hein Otterspeer,8700,day,https://nl.wikipedia.org/wiki/Hein_Otterspeer,nl.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,NL,,,4,Lee Majors,6600,day,https://nl.wikipedia.org/wiki/Lee_Majors,nl.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,NL,,,5,Joep van den Nieuwenhuijzen,5800,day,https://nl.wikipedia.org/wiki/Joep_van_den_Nieuwenhuijzen,nl.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,NL,,,6,Заглавная страница,5600,day,https://ru.wikipedia.org/wiki/Заглавная_страница,ru.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,NL,,,7,Aad Kosto,5600,day,https://nl.wikipedia.org/wiki/Aad_Kosto,nl.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,NL,,,8,Jeroen Overbeek,5400,day,https://nl.wikipedia.org/wiki/Jeroen_Overbeek,nl.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,NL,,,9,Gerrit van der Valk,5300,day,https://nl.wikipedia.org/wiki/Gerrit_van_der_Valk,nl.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,NL,,,10,Theo Nijland,5100,day,https://nl.wikipedia.org/wiki/Theo_Nijland,nl.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,NL,,,11,Moord op JonBenét Ramsey,4900,day,https://nl.wikipedia.org/wiki/Moord_op_JonBenét_Ramsey,nl.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,NL,,,12,Cor Dekker (darter),4700,day,https://nl.wikipedia.org/wiki/Cor_Dekker_(darter),nl.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,NL,,,13,Vicky Pruim,3900,day,https://nl.wikipedia.org/wiki/Vicky_Pruim,nl.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,NL,,,14,2027 PDC World Darts Championship,3400,day,https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship,en.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,NL,,,16,Beau Greaves,3100,day,https://nl.wikipedia.org/wiki/Beau_Greaves,nl.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,NL,,,17,Bryan Linssen,3100,day,https://nl.wikipedia.org/wiki/Bryan_Linssen,nl.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,NL,,,18,Jason Bhugwandass,3000,day,https://nl.wikipedia.org/wiki/Jason_Bhugwandass,nl.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,NL,,,19,Killing of JonBenét Ramsey,2800,day,https://en.wikipedia.org/wiki/Killing_of_JonBenét_Ramsey,en.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,NL,,,20,Ben van der Burg,2700,day,https://nl.wikipedia.org/wiki/Ben_van_der_Burg,nl.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,NL,,,21,Luciano Valente,2700,day,https://nl.wikipedia.org/wiki/Luciano_Valente,nl.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,NL,,,22,Giovanni van Bronckhorst,2700,day,https://nl.wikipedia.org/wiki/Giovanni_van_Bronckhorst,nl.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,NL,,,23,Shirma Rouse,2700,day,https://nl.wikipedia.org/wiki/Shirma_Rouse,nl.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,NL,,,24,Van der Valk (bedrijf),2700,day,https://nl.wikipedia.org/wiki/Van_der_Valk_(bedrijf),nl.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,NL,,,25,Herman den Blijker,2600,day,https://nl.wikipedia.org/wiki/Herman_den_Blijker,nl.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,NZ,,,1,Lee Majors,3800,day,https://en.wikipedia.org/wiki/Lee_Majors,en.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,NZ,,,2,Killing of JonBenét Ramsey,2800,day,https://en.wikipedia.org/wiki/Killing_of_JonBenét_Ramsey,en.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,NZ,,,3,UFC 335,2300,day,https://en.wikipedia.org/wiki/UFC_335,en.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,NZ,,,4,Mount Erebus disaster,1900,day,https://en.wikipedia.org/wiki/Mount_Erebus_disaster,en.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,PH,,,1,MGI All Stars 2nd Edition,4400,day,https://en.wikipedia.org/wiki/MGI_All_Stars_2nd_Edition,en.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,PH,,,2,Beeg,4400,day,https://en.wikipedia.org/wiki/Beeg,en.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,PH,,,3,2026 East Asia Baseball Cup,4200,day,https://en.wikipedia.org/wiki/2026_East_Asia_Baseball_Cup,en.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,PH,,,4,UFC 335,4000,day,https://en.wikipedia.org/wiki/UFC_335,en.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,PH,,,5,.xxx,3800,day,https://en.wikipedia.org/wiki/.xxx,en.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,PH,,,6,Vanessa Pulgarin,3000,day,https://en.wikipedia.org/wiki/Vanessa_Pulgarin,en.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,PH,,,7,Ansel Adams,2600,day,https://en.wikipedia.org/wiki/Ansel_Adams,en.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,PH,,,8,Alex Pereira,2300,day,https://en.wikipedia.org/wiki/Alex_Pereira,en.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,PH,,,9,Tantara (TV series),2100,day,https://en.wikipedia.org/wiki/Tantara_(TV_series),en.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,PH,,,10,Sergei Pavlovich,2100,day,https://en.wikipedia.org/wiki/Sergei_Pavlovich,en.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,PH,,,11,Erislandy Lara,1900,day,https://en.wikipedia.org/wiki/Erislandy_Lara,en.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,PH,,,12,Kelsey Grammer,1900,day,https://en.wikipedia.org/wiki/Kelsey_Grammer,en.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,PH,,,13,Diego Lopes (fighter),1800,day,https://en.wikipedia.org/wiki/Diego_Lopes_(fighter),en.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,PH,,,14,Tim Tszyu,1500,day,https://en.wikipedia.org/wiki/Tim_Tszyu,en.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,PH,,,15,Philippines national baseball team,1400,day,https://en.wikipedia.org/wiki/Philippines_national_baseball_team,en.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,PH,,,16,Death of Basti Roque,1400,day,https://en.wikipedia.org/wiki/Death_of_Basti_Roque,en.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,PH,,,17,Killing of Jacky Jie Cai Liang,1400,day,https://en.wikipedia.org/wiki/Killing_of_Jacky_Jie_Cai_Liang,en.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,PH,,,18,MGI All Stars 1st Edition,1300,day,https://en.wikipedia.org/wiki/MGI_All_Stars_1st_Edition,en.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,PH,,,19,Charles Oliveira,1300,day,https://en.wikipedia.org/wiki/Charles_Oliveira,en.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,PH,,,20,Killing of JonBenét Ramsey,1300,day,https://en.wikipedia.org/wiki/Killing_of_JonBenét_Ramsey,en.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,PH,,,21,Google Drive,1300,day,https://en.wikipedia.org/wiki/Google_Drive,en.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,PH,,,22,Upsilon Sigma Phi,1300,day,https://en.wikipedia.org/wiki/Upsilon_Sigma_Phi,en.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,PL,,,1,Zbrodnia połaniecka,32300,day,https://pl.wikipedia.org/wiki/Zbrodnia_połaniecka,pl.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,PL,,,2,Stan wojenny w Polsce (1981–1983),14800,day,https://pl.wikipedia.org/wiki/Stan_wojenny_w_Polsce_(1981–1983),pl.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,PL,,,3,Édith Piaf,13000,day,https://pl.wikipedia.org/wiki/Édith_Piaf,pl.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,PL,,,4,JonBenét Ramsey,9100,day,https://pl.wikipedia.org/wiki/JonBenét_Ramsey,pl.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,PL,,,5,Wśród nocnej ciszy (serial telewizyjny),7700,day,https://pl.wikipedia.org/wiki/Wśród_nocnej_ciszy_(serial_telewizyjny),pl.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,PL,,,6,Bombing of Wieluń,7700,day,https://en.wikipedia.org/wiki/Bombing_of_Wieluń,en.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,PL,,,7,Zakład Karny w Czarnem,6800,day,https://pl.wikipedia.org/wiki/Zakład_Karny_w_Czarnem,pl.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,PL,,,8,G20,5600,day,https://pl.wikipedia.org/wiki/G20,pl.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,PL,,,9,Irena Santor,5100,day,https://pl.wikipedia.org/wiki/Irena_Santor,pl.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,PL,,,10,Mariusz Trynkiewicz,4700,day,https://pl.wikipedia.org/wiki/Mariusz_Trynkiewicz,pl.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,PL,,,11,Puchar Świata w skokach narciarskich 2026/2027,4500,day,https://pl.wikipedia.org/wiki/Puchar_Świata_w_skokach_narciarskich_2026/2027,pl.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,PL,,,12,Wojciech Jaruzelski,4400,day,https://pl.wikipedia.org/wiki/Wojciech_Jaruzelski,pl.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,PL,,,13,Łukasz Simlat,4300,day,https://pl.wikipedia.org/wiki/Łukasz_Simlat,pl.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,PL,,,14,Marta Klubowicz,3400,day,https://pl.wikipedia.org/wiki/Marta_Klubowicz,pl.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,PL,,,15,Tomasz Schuchardt,3400,day,https://pl.wikipedia.org/wiki/Tomasz_Schuchardt,pl.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,PL,,,16,Zmarli w grudniu 2026,3200,day,https://pl.wikipedia.org/wiki/Zmarli_w_grudniu_2026,pl.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,PL,,,17,Amnestie w Polsce,3100,day,https://pl.wikipedia.org/wiki/Amnestie_w_Polsce,pl.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,PL,,,18,13 grudnia,3000,day,https://pl.wikipedia.org/wiki/13_grudnia,pl.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,PL,,,19,Marta Lipińska,3000,day,https://pl.wikipedia.org/wiki/Marta_Lipińska,pl.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,PL,,,20,Jan Holoubek,2900,day,https://pl.wikipedia.org/wiki/Jan_Holoubek,pl.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,PL,,,21,Pectus,2900,day,https://pl.wikipedia.org/wiki/Pectus,pl.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,PL,,,22,Alicja Lenczewska,2900,day,https://pl.wikipedia.org/wiki/Alicja_Lenczewska,pl.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,PL,,,23,Małgorzata Niezabitowska,2800,day,https://pl.wikipedia.org/wiki/Małgorzata_Niezabitowska,pl.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,PL,,,24,Magda Umer,2700,day,https://pl.wikipedia.org/wiki/Magda_Umer,pl.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,PL,,,25,Polska,2700,day,https://pl.wikipedia.org/wiki/Polska,pl.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,SE,,,1,Lucia,8100,day,https://sv.wikipedia.org/wiki/Lucia,sv.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,SE,,,2,Vadstena,6600,day,https://sv.wikipedia.org/wiki/Vadstena,sv.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,SE,,,3,Lucia (helgon),5900,day,https://sv.wikipedia.org/wiki/Lucia_(helgon),sv.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,SE,,,4,Gunde Svan,5100,day,https://sv.wikipedia.org/wiki/Gunde_Svan,sv.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,SE,,,5,Världsmästerskapet i innebandy för herrar,5100,day,https://sv.wikipedia.org/wiki/Världsmästerskapet_i_innebandy_för_herrar,sv.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,SE,,,6,JonBenét Ramsey,4400,day,https://sv.wikipedia.org/wiki/JonBenét_Ramsey,sv.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,SE,,,7,Jessica Almenäs,3500,day,https://sv.wikipedia.org/wiki/Jessica_Almenäs,sv.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,SE,,,8,Rebecca Plymholt,3400,day,https://sv.wikipedia.org/wiki/Rebecca_Plymholt,sv.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,SE,,,9,Vladimir Smirnov,3400,day,https://sv.wikipedia.org/wiki/Vladimir_Smirnov,sv.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,SE,,,10,Masskjutningen på Bondi Beach,3400,day,https://sv.wikipedia.org/wiki/Masskjutningen_på_Bondi_Beach,sv.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,SE,,,11,Lars von Trier,3400,day,https://sv.wikipedia.org/wiki/Lars_von_Trier,sv.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,SE,,,12,Vicky Pruim,2900,day,https://en.wikipedia.org/wiki/Vicky_Pruim,en.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,SE,,,13,Den ofrivillige tomten,2600,day,https://sv.wikipedia.org/wiki/Den_ofrivillige_tomten,sv.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,SE,,,14,2027 PDC World Darts Championship,2500,day,https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship,en.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,SE,,,15,Deen Castronovo,2400,day,https://sv.wikipedia.org/wiki/Deen_Castronovo,sv.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,SE,,,16,Ernst Kirchsteiger,2400,day,https://sv.wikipedia.org/wiki/Ernst_Kirchsteiger,sv.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,SE,,,17,Killing of JonBenét Ramsey,2200,day,https://en.wikipedia.org/wiki/Killing_of_JonBenét_Ramsey,en.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,SE,,,18,Julkalendern i Sveriges Television,2100,day,https://sv.wikipedia.org/wiki/Julkalendern_i_Sveriges_Television,sv.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,SE,,,19,Sture Bergwall,2000,day,https://sv.wikipedia.org/wiki/Sture_Bergwall,sv.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,SE,,,20,Staffan stalledräng,2000,day,https://sv.wikipedia.org/wiki/Staffan_stalledräng,sv.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,SE,,,21,Carl-Oskar Bohlin,2000,day,https://sv.wikipedia.org/wiki/Carl-Oskar_Bohlin,sv.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,SE,,,22,Saint Lucy's Day,2000,day,https://en.wikipedia.org/wiki/Saint_Lucy's_Day,en.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,SE,,,23,Vadstena kloster,1900,day,https://sv.wikipedia.org/wiki/Vadstena_kloster,sv.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,SE,,,24,Mona Brorsson,1900,day,https://sv.wikipedia.org/wiki/Mona_Brorsson,sv.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,SE,,,25,Julia Svan,1800,day,https://sv.wikipedia.org/wiki/Julia_Svan,sv.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,SG,,,1,Killing of Jacky Jie Cai Liang,3100,day,https://en.wikipedia.org/wiki/Killing_of_Jacky_Jie_Cai_Liang,en.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,SG,,,2,.xxx,2800,day,https://en.wikipedia.org/wiki/.xxx,en.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,SG,,,3,Dayang Nurfaizah,2700,day,https://en.wikipedia.org/wiki/Dayang_Nurfaizah,en.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,SG,,,4,娜然,2100,day,https://zh.wikipedia.org/wiki/娜然,zh.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,SG,,,5,XXX,1700,day,https://en.wikipedia.org/wiki/XXX,en.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,SG,,,6,Tantara (TV series),1500,day,https://en.wikipedia.org/wiki/Tantara_(TV_series),en.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,SG,,,7,Kelsey Grammer,1300,day,https://en.wikipedia.org/wiki/Kelsey_Grammer,en.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,TH,,,1,หน้าหลัก,10700,day,https://th.wikipedia.org/wiki/หน้าหลัก,th.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,TH,,,2,องค์การกระจายเสียงและแพร่ภาพสาธารณะแห่งประเทศไทย,7600,day,https://th.wikipedia.org/wiki/องค์การกระจายเสียงและแพร่ภาพสาธารณะแห่งประเทศไทย,th.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,TH,,,3,ชวลิต ยงใจยุทธ,4100,day,https://th.wikipedia.org/wiki/ชวลิต_ยงใจยุทธ,th.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,TH,,,4,สมเด็จพระนางเจ้าสิริกิติ์ พระบรมราชินีนาถ พระบรมราชชนนีพันปีหลวง,3400,day,https://th.wikipedia.org/wiki/สมเด็จพระนางเจ้าสิริกิติ์_พระบรมราชินีนาถ_พระบรมราชชนนีพันปีหลวง,th.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,TH,,,5,หี,2600,day,https://th.wikipedia.org/wiki/หี,th.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,TH,,,6,โกศล แสงวิเชียร,2200,day,https://th.wikipedia.org/wiki/โกศล_แสงวิเชียร,th.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,TH,,,7,ณัฏฐพล ทีปสุวรรณ,1500,day,https://th.wikipedia.org/wiki/ณัฏฐพล_ทีปสุวรรณ,th.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,TH,,,8,อสมท,1300,day,https://th.wikipedia.org/wiki/อสมท,th.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,TW,,,1,我們的藍調時光 (臺灣電視劇),23100,day,https://zh.wikipedia.org/wiki/我們的藍調時光_(臺灣電視劇),zh.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,TW,,,2,娜然,11800,day,https://zh.wikipedia.org/wiki/娜然,zh.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,TW,,,3,我們的藍調時光,9600,day,https://zh.wikipedia.org/wiki/我們的藍調時光,zh.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,TW,,,4,夢響年代,9000,day,https://zh.wikipedia.org/wiki/夢響年代,zh.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,TW,,,5,TWS (團體),8900,day,https://zh.wikipedia.org/wiki/TWS_(團體),zh.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,TW,,,6,霍啟山,8100,day,https://zh.wikipedia.org/wiki/霍啟山,zh.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,TW,,,7,梁傑財遇害案,8000,day,https://zh.wikipedia.org/wiki/梁傑財遇害案,zh.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,TW,,,8,百日謊言,6300,day,https://zh.wikipedia.org/wiki/百日謊言,zh.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,TW,,,9,吳克群,5500,day,https://zh.wikipedia.org/wiki/吳克群,zh.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,TW,,,10,2026年WTT总决赛,5100,day,https://zh.wikipedia.org/wiki/2026年WTT总决赛,zh.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,TW,,,11,2026年世界羽聯世界巡迴賽總決賽,5000,day,https://zh.wikipedia.org/wiki/2026年世界羽聯世界巡迴賽總決賽,zh.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,TW,,,12,兩京十五日,4400,day,https://zh.wikipedia.org/wiki/兩京十五日,zh.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,TW,,,13,Ansel Adams,4200,day,https://en.wikipedia.org/wiki/Ansel_Adams,en.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,TW,,,14,高雄監獄挾持事件,4100,day,https://zh.wikipedia.org/wiki/高雄監獄挾持事件,zh.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,TW,,,15,滅火器樂團,4100,day,https://zh.wikipedia.org/wiki/滅火器樂團,zh.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,TW,,,16,朱玲玲,4000,day,https://zh.wikipedia.org/wiki/朱玲玲,zh.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,TW,,,17,Stray Kids,3900,day,https://zh.wikipedia.org/wiki/Stray_Kids,zh.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,TW,,,18,天賦 (韓國電視劇),3900,day,https://zh.wikipedia.org/wiki/天賦_(韓國電視劇),zh.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,TW,,,19,Punch (猴子),3800,day,https://zh.wikipedia.org/wiki/Punch_(猴子),zh.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,TW,,,20,嫁金钗,3700,day,https://zh.wikipedia.org/wiki/嫁金钗,zh.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,TW,,,21,詹子萱,3600,day,https://zh.wikipedia.org/wiki/詹子萱,zh.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,TW,,,22,霍震霆,3600,day,https://zh.wikipedia.org/wiki/霍震霆,zh.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,TW,,,23,空枪,3600,day,https://zh.wikipedia.org/wiki/空枪,zh.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,TW,,,24,ATEEZ,3400,day,https://zh.wikipedia.org/wiki/ATEEZ,zh.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,TW,,,25,劉建國 (台灣政治人物),3300,day,https://zh.wikipedia.org/wiki/劉建國_(台灣政治人物),zh.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,US,,,1,Lee Majors,436400,day,https://en.wikipedia.org/wiki/Lee_Majors,en.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,US,,,2,Killing of JonBenét Ramsey,118600,day,https://en.wikipedia.org/wiki/Killing_of_JonBenét_Ramsey,en.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,US,,,3,メインページ,96000,day,https://ja.wikipedia.org/wiki/メインページ,ja.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,US,,,4,Deen Castronovo,94400,day,https://en.wikipedia.org/wiki/Deen_Castronovo,en.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,US,,,5,Killing of Jacky Jie Cai Liang,82100,day,https://en.wikipedia.org/wiki/Killing_of_Jacky_Jie_Cai_Liang,en.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,US,,,6,UFC 335,79400,day,https://en.wikipedia.org/wiki/UFC_335,en.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,US,,,7,Slayyyter,76800,day,https://en.wikipedia.org/wiki/Slayyyter,en.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,US,,,8,Dick Van Dyke,73900,day,https://en.wikipedia.org/wiki/Dick_Van_Dyke,en.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,US,,,9,Diego Lopes (fighter),72500,day,https://en.wikipedia.org/wiki/Diego_Lopes_(fighter),en.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,US,,,10,Jake Lang,70800,day,https://en.wikipedia.org/wiki/Jake_Lang,en.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,US,,,11,Jeremiah Smith (American football),70500,day,https://en.wikipedia.org/wiki/Jeremiah_Smith_(American_football),en.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,US,,,12,Deaths in 2026,70400,day,https://en.wikipedia.org/wiki/Deaths_in_2026,en.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,US,,,13,Karen Velez,66400,day,https://en.wikipedia.org/wiki/Karen_Velez,en.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,US,,,14,John Bennett Ramsey,50000,day,https://en.wikipedia.org/wiki/John_Bennett_Ramsey,en.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,US,,,15,Farrah Fawcett,48200,day,https://en.wikipedia.org/wiki/Farrah_Fawcett,en.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,US,,,16,List of Heisman Trophy winners,47100,day,https://en.wikipedia.org/wiki/List_of_Heisman_Trophy_winners,en.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,US,,,17,Jessica Lange,44800,day,https://en.wikipedia.org/wiki/Jessica_Lange,en.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,US,,,18,Patsy Ramsey,44400,day,https://en.wikipedia.org/wiki/Patsy_Ramsey,en.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,US,,,19,Robert De Niro,39600,day,https://en.wikipedia.org/wiki/Robert_De_Niro,en.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,US,,,20,2026 Milwaukee Islamic Dawa Center shooting,38900,day,https://en.wikipedia.org/wiki/2026_Milwaukee_Islamic_Dawa_Center_shooting,en.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,US,,,21,Alex Pereira,35800,day,https://en.wikipedia.org/wiki/Alex_Pereira,en.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,US,,,22,Charles Oliveira,34200,day,https://en.wikipedia.org/wiki/Charles_Oliveira,en.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,US,,,23,Cameron Diaz,33500,day,https://en.wikipedia.org/wiki/Cameron_Diaz,en.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,US,,,24,Heisman Trophy,31500,day,https://en.wikipedia.org/wiki/Heisman_Trophy,en.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,US,,,25,Don McLean,31100,day,https://en.wikipedia.org/wiki/Don_McLean,en.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,ZA,,,1,Killing of JonBenét Ramsey,3500,day,https://en.wikipedia.org/wiki/Killing_of_JonBenét_Ramsey,en.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,ZA,,,2,Lee Majors,1900,day,https://en.wikipedia.org/wiki/Lee_Majors,en.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,ZA,,,3,J. Cole,1800,day,https://en.wikipedia.org/wiki/J._Cole,en.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia,ZA,,,4,Abdeslam Ouaddou,1400,day,https://en.wikipedia.org/wiki/Abdeslam_Ouaddou,en.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-ar,,,,1,الصفحة الرئيسة,31655,day,https://ar.wikipedia.org/wiki/الصفحة_الرئيسة,ar.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-ar,,,,2,كلب (جنس),8946,day,https://ar.wikipedia.org/wiki/كلب_(جنس),ar.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-ar,,,,3,غادي أيزنكوت,6406,day,https://ar.wikipedia.org/wiki/غادي_أيزنكوت,ar.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-ar,,,,4,منصة مدرستي,6271,day,https://ar.wikipedia.org/wiki/منصة_مدرستي,ar.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-ar,,,,5,نهرو محمد عبد الكريم الكسنزاني,6074,day,https://ar.wikipedia.org/wiki/نهرو_محمد_عبد_الكريم_الكسنزاني,ar.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-ar,,,,6,هنادي الكندري,5977,day,https://ar.wikipedia.org/wiki/هنادي_الكندري,ar.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-ar,,,,7,نورمان أسعد,4581,day,https://ar.wikipedia.org/wiki/نورمان_أسعد,ar.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-ar,,,,8,أحمد بن سلمان بن عبد العزيز آل سعود,3720,day,https://ar.wikipedia.org/wiki/أحمد_بن_سلمان_بن_عبد_العزيز_آل_سعود,ar.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-ar,,,,9,زكريا عزمي,3703,day,https://ar.wikipedia.org/wiki/زكريا_عزمي,ar.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-ar,,,,10,ميا خليفة,3297,day,https://ar.wikipedia.org/wiki/ميا_خليفة,ar.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-ar,,,,11,خيل (جنس),3194,day,https://ar.wikipedia.org/wiki/خيل_(جنس),ar.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-ar,,,,12,شمس المعارف الكبرى (كتاب),2929,day,https://ar.wikipedia.org/wiki/شمس_المعارف_الكبرى_(كتاب),ar.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-ar,,,,13,محمد الحداد (ممثل),2631,day,https://ar.wikipedia.org/wiki/محمد_الحداد_(ممثل),ar.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-ar,,,,14,بنيامين نتنياهو,2584,day,https://ar.wikipedia.org/wiki/بنيامين_نتنياهو,ar.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-ar,,,,15,الصفحة الرئيسية,2373,day,https://ar.wikipedia.org/wiki/الصفحة_الرئيسية,ar.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-ar,,,,16,الطريقة العلية القادرية الكسنزانية,2350,day,https://ar.wikipedia.org/wiki/الطريقة_العلية_القادرية_الكسنزانية,ar.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-ar,,,,17,الغورو ناناك,2118,day,https://ar.wikipedia.org/wiki/الغورو_ناناك,ar.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-ar,,,,18,سلمان بن عبد العزيز آل سعود,2049,day,https://ar.wikipedia.org/wiki/سلمان_بن_عبد_العزيز_آل_سعود,ar.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-ar,,,,19,قائمة الأفلام المصرية سنة 2026,2018,day,https://ar.wikipedia.org/wiki/قائمة_الأفلام_المصرية_سنة_2026,ar.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-ar,,,,20,أحمد الطيبي,1982,day,https://ar.wikipedia.org/wiki/أحمد_الطيبي,ar.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-ar,,,,21,سعود بوشهري,1924,day,https://ar.wikipedia.org/wiki/سعود_بوشهري,ar.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-ar,,,,22,مادلين طبر,1853,day,https://ar.wikipedia.org/wiki/مادلين_طبر,ar.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-ar,,,,23,يسرا,1837,day,https://ar.wikipedia.org/wiki/يسرا,ar.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-ar,,,,24,يائير لبيد,1807,day,https://ar.wikipedia.org/wiki/يائير_لبيد,ar.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-ar,,,,25,جنسانية المراهقين,1754,day,https://ar.wikipedia.org/wiki/جنسانية_المراهقين,ar.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-bn,,,,1,প্রধান পাতা,3209,day,https://bn.wikipedia.org/wiki/প্রধান_পাতা,bn.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-bn,,,,2,শহীদ বুদ্ধিজীবী দিবস,2032,day,https://bn.wikipedia.org/wiki/শহীদ_বুদ্ধিজীবী_দিবস,bn.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-bn,,,,3,বুলু ফিল্ম,996,day,https://bn.wikipedia.org/wiki/বুলু_ফিল্ম,bn.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-bn,,,,4,শিশুদের বাণিজ্যিক যৌন শোষণ,985,day,https://bn.wikipedia.org/wiki/শিশুদের_বাণিজ্যিক_যৌন_শোষণ,bn.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-bn,,,,5,পরীমনি,850,day,https://bn.wikipedia.org/wiki/পরীমনি,bn.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-bn,,,,6,মিয়া খলিফা,843,day,https://bn.wikipedia.org/wiki/মিয়া_খলিফা,bn.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-bn,,,,7,১৯৭১ বাংলাদেশী বুদ্ধিজীবী হত্যাকাণ্ড,806,day,https://bn.wikipedia.org/wiki/১৯৭১_বাংলাদেশী_বুদ্ধিজীবী_হত্যাকাণ্ড,bn.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-bn,,,,8,এক্স এক্স এক্স এক্স (অ্যালবাম),705,day,https://bn.wikipedia.org/wiki/এক্স_এক্স_এক্স_এক্স_(অ্যালবাম),bn.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-bn,,,,9,ফ্যামিলি কার্ড,670,day,https://bn.wikipedia.org/wiki/ফ্যামিলি_কার্ড,bn.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-bn,,,,10,বাংলাদেশ,668,day,https://bn.wikipedia.org/wiki/বাংলাদেশ,bn.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-bn,,,,11,শিশু যৌনতা,625,day,https://bn.wikipedia.org/wiki/শিশু_যৌনতা,bn.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-bn,,,,12,শেখ মুজিবুর রহমান,563,day,https://bn.wikipedia.org/wiki/শেখ_মুজিবুর_রহমান,bn.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-bn,,,,13,যৌনসঙ্গম,505,day,https://bn.wikipedia.org/wiki/যৌনসঙ্গম,bn.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-bn,,,,14,বাংলা ভাষা,505,day,https://bn.wikipedia.org/wiki/বাংলা_ভাষা,bn.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-bn,,,,15,চ,492,day,https://bn.wikipedia.org/wiki/চ,bn.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-bn,,,,16,সানি লিওন,376,day,https://bn.wikipedia.org/wiki/সানি_লিওন,bn.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-bn,,,,17,কাজী নজরুল ইসলাম,361,day,https://bn.wikipedia.org/wiki/কাজী_নজরুল_ইসলাম,bn.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-bn,,,,18,শহীদ বুদ্ধিজীবী স্মৃতিসৌধ,356,day,https://bn.wikipedia.org/wiki/শহীদ_বুদ্ধিজীবী_স্মৃতিসৌধ,bn.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-bn,,,,19,খন্দকার মোশাররফ হোসেন (কুমিল্লার রাজনীতিবিদ),338,day,https://bn.wikipedia.org/wiki/খন্দকার_মোশাররফ_হোসেন_(কুমিল্লার_রাজনীতিবিদ),bn.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-bn,,,,20,পশুকামিতা,336,day,https://bn.wikipedia.org/wiki/পশুকামিতা,bn.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-bn,,,,21,বিরাট কোহলি,330,day,https://bn.wikipedia.org/wiki/বিরাট_কোহলি,bn.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-bn,,,,22,কুকি-চিন ন্যাশনাল ফ্রন্ট,328,day,https://bn.wikipedia.org/wiki/কুকি-চিন_ন্যাশনাল_ফ্রন্ট,bn.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-bn,,,,23,পুরুষে পুরুষে যৌনতা,325,day,https://bn.wikipedia.org/wiki/পুরুষে_পুরুষে_যৌনতা,bn.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-bn,,,,24,শেখ লুৎফুর রহমান,322,day,https://bn.wikipedia.org/wiki/শেখ_লুৎফুর_রহমান,bn.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-bn,,,,25,পায়ুসঙ্গম,307,day,https://bn.wikipedia.org/wiki/পায়ুসঙ্গম,bn.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-de,,,,1,Lee Majors,148147,day,https://de.wikipedia.org/wiki/Lee_Majors,de.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-de,,,,2,Der Name der Rose (Film),66904,day,https://de.wikipedia.org/wiki/Der_Name_der_Rose_(Film),de.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-de,,,,3,Ulrich Siegmund,37865,day,https://de.wikipedia.org/wiki/Ulrich_Siegmund,de.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-de,,,,4,Elevation (2024),33674,day,https://de.wikipedia.org/wiki/Elevation_(2024),de.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-de,,,,5,Liste der größten Auslegerbrücken,32904,day,https://de.wikipedia.org/wiki/Liste_der_größten_Auslegerbrücken,de.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-de,,,,6,Faith Majors,31045,day,https://de.wikipedia.org/wiki/Faith_Majors,de.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-de,,,,7,Farrah Fawcett,29957,day,https://de.wikipedia.org/wiki/Farrah_Fawcett,de.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-de,,,,8,JonBenét Ramsey,29316,day,https://de.wikipedia.org/wiki/JonBenét_Ramsey,de.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-de,,,,9,Ein Colt für alle Fälle,29047,day,https://de.wikipedia.org/wiki/Ein_Colt_für_alle_Fälle,de.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-de,,,,10,Seilbahnunfall von Cavalese (1976),28991,day,https://de.wikipedia.org/wiki/Seilbahnunfall_von_Cavalese_(1976),de.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-de,,,,11,Roland Seidler,28243,day,https://de.wikipedia.org/wiki/Roland_Seidler,de.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-de,,,,12,Annegret Kramp-Karrenbauer,24834,day,https://de.wikipedia.org/wiki/Annegret_Kramp-Karrenbauer,de.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-de,,,,13,Elif Oskan,24524,day,https://de.wikipedia.org/wiki/Elif_Oskan,de.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-de,,,,14,Peer Steinbrück,23072,day,https://de.wikipedia.org/wiki/Peer_Steinbrück,de.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-de,,,,15,Die Päpstin (Film),22900,day,https://de.wikipedia.org/wiki/Die_Päpstin_(Film),de.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-de,,,,16,Elvis Presley,22354,day,https://de.wikipedia.org/wiki/Elvis_Presley,de.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-de,,,,17,Heather Thomas,22329,day,https://de.wikipedia.org/wiki/Heather_Thomas,de.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-de,,,,18,Sean Connery,21792,day,https://de.wikipedia.org/wiki/Sean_Connery,de.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-de,,,,19,Burkhard Jung,20353,day,https://de.wikipedia.org/wiki/Burkhard_Jung,de.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-de,,,,20,Herbert Roth,20027,day,https://de.wikipedia.org/wiki/Herbert_Roth,de.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-de,,,,21,Valentina Vargas,19943,day,https://de.wikipedia.org/wiki/Valentina_Vargas,de.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-de,,,,22,Markus Stöckle,19303,day,https://de.wikipedia.org/wiki/Markus_Stöckle,de.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-de,,,,23,Manuela Schwesig,18709,day,https://de.wikipedia.org/wiki/Manuela_Schwesig,de.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-de,,,,24,Tatort (Dortmund),18329,day,https://de.wikipedia.org/wiki/Tatort_(Dortmund),de.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-de,,,,25,Christian Slater,17860,day,https://de.wikipedia.org/wiki/Christian_Slater,de.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-en,,,,1,Lee Majors,735726,day,https://en.wikipedia.org/wiki/Lee_Majors,en.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-en,,,,2,Killing of JonBenét Ramsey,305916,day,https://en.wikipedia.org/wiki/Killing_of_JonBenét_Ramsey,en.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-en,,,,3,UFC 335,211554,day,https://en.wikipedia.org/wiki/UFC_335,en.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-en,,,,4,.xxx,155161,day,https://en.wikipedia.org/wiki/.xxx,en.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-en,,,,5,Deen Castronovo,150053,day,https://en.wikipedia.org/wiki/Deen_Castronovo,en.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-en,,,,6,Deaths in 2026,149864,day,https://en.wikipedia.org/wiki/Deaths_in_2026,en.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-en,,,,7,Killing of Jacky Jie Cai Liang,137892,day,https://en.wikipedia.org/wiki/Killing_of_Jacky_Jie_Cai_Liang,en.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-en,,,,8,Diego Lopes (fighter),131677,day,https://en.wikipedia.org/wiki/Diego_Lopes_(fighter),en.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-en,,,,9,Dick Van Dyke,130299,day,https://en.wikipedia.org/wiki/Dick_Van_Dyke,en.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-en,,,,10,Farrah Fawcett,105455,day,https://en.wikipedia.org/wiki/Farrah_Fawcett,en.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-en,,,,11,Karen Velez,104816,day,https://en.wikipedia.org/wiki/Karen_Velez,en.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-en,,,,12,Ansel Adams,101411,day,https://en.wikipedia.org/wiki/Ansel_Adams,en.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-en,,,,13,Ramayana (2026 film),100676,day,https://en.wikipedia.org/wiki/Ramayana_(2026_film),en.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-en,,,,14,Patsy Ramsey,100486,day,https://en.wikipedia.org/wiki/Patsy_Ramsey,en.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-en,,,,15,Jake Lang,99408,day,https://en.wikipedia.org/wiki/Jake_Lang,en.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-en,,,,16,John Bennett Ramsey,95503,day,https://en.wikipedia.org/wiki/John_Bennett_Ramsey,en.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-en,,,,17,Slayyyter,93621,day,https://en.wikipedia.org/wiki/Slayyyter,en.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-en,,,,18,XXX,90320,day,https://en.wikipedia.org/wiki/XXX,en.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-en,,,,19,Eetha,90067,day,https://en.wikipedia.org/wiki/Eetha,en.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-en,,,,20,Alex Pereira,82706,day,https://en.wikipedia.org/wiki/Alex_Pereira,en.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-en,,,,21,Jeremiah Smith (American football),77831,day,https://en.wikipedia.org/wiki/Jeremiah_Smith_(American_football),en.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-en,,,,22,List of highest-grossing Indian films,75929,day,https://en.wikipedia.org/wiki/List_of_highest-grossing_Indian_films,en.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-en,,,,23,Gadi Eisenkot,75626,day,https://en.wikipedia.org/wiki/Gadi_Eisenkot,en.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-en,,,,24,Virat Kohli,72817,day,https://en.wikipedia.org/wiki/Virat_Kohli,en.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-en,,,,25,2026 Milwaukee Islamic Dawa Center shooting,72442,day,https://en.wikipedia.org/wiki/2026_Milwaukee_Islamic_Dawa_Center_shooting,en.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-es,,,,1,Lee Majors,39294,day,https://es.wikipedia.org/wiki/Lee_Majors,es.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-es,,,,2,Pasqual Maragall,32448,day,https://es.wikipedia.org/wiki/Pasqual_Maragall,es.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-es,,,,3,Asesinato de JonBenét Ramsey,30466,day,https://es.wikipedia.org/wiki/Asesinato_de_JonBenét_Ramsey,es.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-es,,,,4,Diego Lopes,18890,day,https://es.wikipedia.org/wiki/Diego_Lopes,es.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-es,,,,5,Roberto Iniesta,16653,day,https://es.wikipedia.org/wiki/Roberto_Iniesta,es.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-es,,,,6,Leonardo Ponzio,14579,day,https://es.wikipedia.org/wiki/Leonardo_Ponzio,es.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-es,,,,7,Copa Libertadores 2027,13974,day,https://es.wikipedia.org/wiki/Copa_Libertadores_2027,es.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-es,,,,8,Axel Werner,13684,day,https://es.wikipedia.org/wiki/Axel_Werner,es.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-es,,,,9,Deen Castronovo,13311,day,https://es.wikipedia.org/wiki/Deen_Castronovo,es.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-es,,,,10,Lucía de Siracusa,11883,day,https://es.wikipedia.org/wiki/Lucía_de_Siracusa,es.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-es,,,,11,Blanca Suárez,10939,day,https://es.wikipedia.org/wiki/Blanca_Suárez,es.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-es,,,,12,XXX,10814,day,https://es.wikipedia.org/wiki/XXX,es.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-es,,,,13,Ángel Correa,10265,day,https://es.wikipedia.org/wiki/Ángel_Correa,es.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-es,,,,14,Cayetana Álvarez de Toledo,9431,day,https://es.wikipedia.org/wiki/Cayetana_Álvarez_de_Toledo,es.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-es,,,,15,Pornografía,9124,day,https://es.wikipedia.org/wiki/Pornografía,es.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-es,,,,16,Daniel Ortega,8981,day,https://es.wikipedia.org/wiki/Daniel_Ortega,es.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-es,,,,17,Club Atlético River Plate,8838,day,https://es.wikipedia.org/wiki/Club_Atlético_River_Plate,es.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-es,,,,18,Farrah Fawcett,8683,day,https://es.wikipedia.org/wiki/Farrah_Fawcett,es.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-es,,,,19,Los Calis,8597,day,https://es.wikipedia.org/wiki/Los_Calis,es.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-es,,,,20,Primera División de Argentina,8285,day,https://es.wikipedia.org/wiki/Primera_División_de_Argentina,es.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-es,,,,21,Copa Mundial de Fútbol Sub-17,8176,day,https://es.wikipedia.org/wiki/Copa_Mundial_de_Fútbol_Sub-17,es.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-es,,,,22,Cameron Diaz,7965,day,https://es.wikipedia.org/wiki/Cameron_Diaz,es.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-es,,,,23,Charles Oliveira,7713,day,https://es.wikipedia.org/wiki/Charles_Oliveira,es.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-es,,,,24,Nuestra Señora de Guadalupe (México),7682,day,https://es.wikipedia.org/wiki/Nuestra_Señora_de_Guadalupe_(México),es.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-es,,,,25,Atentados del 11 de septiembre de 2001,7255,day,https://es.wikipedia.org/wiki/Atentados_del_11_de_septiembre_de_2001,es.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-fr,,,,1,Shana Mendes,172825,day,https://fr.wikipedia.org/wiki/Shana_Mendes,fr.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-fr,,,,2,David Lisnard,124998,day,https://fr.wikipedia.org/wiki/David_Lisnard,fr.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-fr,,,,3,Miss France 2027,99082,day,https://fr.wikipedia.org/wiki/Miss_France_2027,fr.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-fr,,,,4,Lee Majors,91234,day,https://fr.wikipedia.org/wiki/Lee_Majors,fr.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-fr,,,,5,Le Nom de la rose (film),59402,day,https://fr.wikipedia.org/wiki/Le_Nom_de_la_rose_(film),fr.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-fr,,,,6,Miss France,52871,day,https://fr.wikipedia.org/wiki/Miss_France,fr.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-fr,,,,7,Liste de sondages sur l'élection présidentielle française de 2027,50343,day,https://fr.wikipedia.org/wiki/Liste_de_sondages_sur_l'élection_présidentielle_française_de_2027,fr.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-fr,,,,8,Miss France 2026,47788,day,https://fr.wikipedia.org/wiki/Miss_France_2026,fr.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-fr,,,,9,"Frères (film, 2024)",37685,day,"https://fr.wikipedia.org/wiki/Frères_(film,_2024)",fr.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-fr,,,,10,Hinaupoko Devèze,32758,day,https://fr.wikipedia.org/wiki/Hinaupoko_Devèze,fr.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-fr,,,,11,Jean-Christophe Mitterrand,30585,day,https://fr.wikipedia.org/wiki/Jean-Christophe_Mitterrand,fr.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-fr,,,,12,Gérard Filoche,29970,day,https://fr.wikipedia.org/wiki/Gérard_Filoche,fr.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-fr,,,,13,Arnold Schwarzenegger,27731,day,https://fr.wikipedia.org/wiki/Arnold_Schwarzenegger,fr.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-fr,,,,14,Dwayne Johnson,27584,day,https://fr.wikipedia.org/wiki/Dwayne_Johnson,fr.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-fr,,,,15,"Dune, deuxième partie",24542,day,"https://fr.wikipedia.org/wiki/Dune,_deuxième_partie",fr.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-fr,,,,16,JonBenét Ramsey,24371,day,https://fr.wikipedia.org/wiki/JonBenét_Ramsey,fr.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-fr,,,,17,Christian Slater,19937,day,https://fr.wikipedia.org/wiki/Christian_Slater,fr.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-fr,,,,18,Miss Nord-Pas-de-Calais,19765,day,https://fr.wikipedia.org/wiki/Miss_Nord-Pas-de-Calais,fr.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-fr,,,,19,Iris Mittenaere,19657,day,https://fr.wikipedia.org/wiki/Iris_Mittenaere,fr.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-fr,,,,20,"Dune (film, 2021)",19066,day,"https://fr.wikipedia.org/wiki/Dune_(film,_2021)",fr.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-fr,,,,21,Ginette Kolinka,18166,day,https://fr.wikipedia.org/wiki/Ginette_Kolinka,fr.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-fr,,,,22,Yaël Braun-Pivet,17612,day,https://fr.wikipedia.org/wiki/Yaël_Braun-Pivet,fr.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-fr,,,,23,Dominique Schnapper,17346,day,https://fr.wikipedia.org/wiki/Dominique_Schnapper,fr.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-fr,,,,24,Richard Kolinka,17251,day,https://fr.wikipedia.org/wiki/Richard_Kolinka,fr.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-fr,,,,25,Valentina Vargas,17092,day,https://fr.wikipedia.org/wiki/Valentina_Vargas,fr.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-hi,,,,1,ब्लू मूवी,8627,day,https://hi.wikipedia.org/wiki/ब्लू_मूवी,hi.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-hi,,,,2,मुखपृष्ठ,2889,day,https://hi.wikipedia.org/wiki/मुखपृष्ठ,hi.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-hi,,,,3,ब्लू (2009 फ़िल्म),2708,day,https://hi.wikipedia.org/wiki/ब्लू_(2009_फ़िल्म),hi.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-hi,,,,4,रामायण (2026 फिल्म),2704,day,https://hi.wikipedia.org/wiki/रामायण_(2026_फिल्म),hi.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-hi,,,,5,भारत में 2027 के चुनाव,2136,day,https://hi.wikipedia.org/wiki/भारत_में_2027_के_चुनाव,hi.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-hi,,,,6,विराट कोहली,2004,day,https://hi.wikipedia.org/wiki/विराट_कोहली,hi.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-hi,,,,7,हनुमान चालीसा,1817,day,https://hi.wikipedia.org/wiki/हनुमान_चालीसा,hi.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-hi,,,,8,इंस्टाग्राम,1782,day,https://hi.wikipedia.org/wiki/इंस्टाग्राम,hi.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-hi,,,,9,गुरु तेग़ बहादुर,1658,day,https://hi.wikipedia.org/wiki/गुरु_तेग़_बहादुर,hi.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-hi,,,,10,घोड़ा,1454,day,https://hi.wikipedia.org/wiki/घोड़ा,hi.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-hi,,,,11,मिया खलीफ़ा,1418,day,https://hi.wikipedia.org/wiki/मिया_खलीफ़ा,hi.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-hi,,,,12,मतदाता पहचान पत्र,1224,day,https://hi.wikipedia.org/wiki/मतदाता_पहचान_पत्र,hi.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-hi,,,,13,एंजेलिना जोली,1163,day,https://hi.wikipedia.org/wiki/एंजेलिना_जोली,hi.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-hi,,,,14,जॉनी सिन्स,1112,day,https://hi.wikipedia.org/wiki/जॉनी_सिन्स,hi.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-hi,,,,15,हिन्दी,1067,day,https://hi.wikipedia.org/wiki/हिन्दी,hi.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-hi,,,,16,यौन आसनों की सूची,1000,day,https://hi.wikipedia.org/wiki/यौन_आसनों_की_सूची,hi.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-hi,,,,17,कुत्ता,908,day,https://hi.wikipedia.org/wiki/कुत्ता,hi.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-hi,,,,18,सुहाग रात,831,day,https://hi.wikipedia.org/wiki/सुहाग_रात,hi.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-hi,,,,19,आत्महत्या के तरीके,825,day,https://hi.wikipedia.org/wiki/आत्महत्या_के_तरीके,hi.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-hi,,,,20,खाटूश्यामजी,817,day,https://hi.wikipedia.org/wiki/खाटूश्यामजी,hi.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-hi,,,,21,अजमल क़साब,778,day,https://hi.wikipedia.org/wiki/अजमल_क़साब,hi.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-hi,,,,22,डॉगी स्टाइल,723,day,https://hi.wikipedia.org/wiki/डॉगी_स्टाइल,hi.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-hi,,,,23,ईठा,717,day,https://hi.wikipedia.org/wiki/ईठा,hi.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-hi,,,,24,नीम करौली बाबा,695,day,https://hi.wikipedia.org/wiki/नीम_करौली_बाबा,hi.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-hi,,,,25,भारत का संविधान,694,day,https://hi.wikipedia.org/wiki/भारत_का_संविधान,hi.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-id,,,,1,Halaman Utama,15972,day,https://id.wikipedia.org/wiki/Halaman_Utama,id.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-id,,,,2,Andi Amran Sulaiman,11994,day,https://id.wikipedia.org/wiki/Andi_Amran_Sulaiman,id.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-id,,,,3,Amran Sulaiman,6741,day,https://id.wikipedia.org/wiki/Amran_Sulaiman,id.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-id,,,,4,Hong Kong,5734,day,https://id.wikipedia.org/wiki/Hong_Kong,id.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-id,,,,5,Delpedro Marhaen,5537,day,https://id.wikipedia.org/wiki/Delpedro_Marhaen,id.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-id,,,,6,Andi Syamsuddin Arsyad,3404,day,https://id.wikipedia.org/wiki/Andi_Syamsuddin_Arsyad,id.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-id,,,,7,Andi Sudirman Sulaiman,3342,day,https://id.wikipedia.org/wiki/Andi_Sudirman_Sulaiman,id.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-id,,,,8,3726 MDPL,3010,day,https://id.wikipedia.org/wiki/3726_MDPL,id.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-id,,,,9,Situs web,2898,day,https://id.wikipedia.org/wiki/Situs_web,id.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-id,,,,10,XNXX,2730,day,https://id.wikipedia.org/wiki/XNXX,id.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-id,,,,11,Facebook,2589,day,https://id.wikipedia.org/wiki/Facebook,id.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-id,,,,12,Martati,2420,day,https://id.wikipedia.org/wiki/Martati,id.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-id,,,,13,Andi Asman Sulaiman,2402,day,https://id.wikipedia.org/wiki/Andi_Asman_Sulaiman,id.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-id,,,,14,Andi Amar Ma'ruf Sulaiman,2359,day,https://id.wikipedia.org/wiki/Andi_Amar_Ma'ruf_Sulaiman,id.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-id,,,,15,Prabowo Subianto,2178,day,https://id.wikipedia.org/wiki/Prabowo_Subianto,id.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-id,,,,16,Sugiono (politikus),2084,day,https://id.wikipedia.org/wiki/Sugiono_(politikus),id.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-id,,,,17,RK-55,1635,day,https://id.wikipedia.org/wiki/RK-55,id.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-id,,,,18,Indonesia,1591,day,https://id.wikipedia.org/wiki/Indonesia,id.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-id,,,,19,Pramono Anung,1589,day,https://id.wikipedia.org/wiki/Pramono_Anung,id.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-id,,,,20,Wakil Presiden Indonesia,1551,day,https://id.wikipedia.org/wiki/Wakil_Presiden_Indonesia,id.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-id,,,,21,Alexis Mac Allister,1534,day,https://id.wikipedia.org/wiki/Alexis_Mac_Allister,id.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-id,,,,22,Gibran Rakabuming Raka,1513,day,https://id.wikipedia.org/wiki/Gibran_Rakabuming_Raka,id.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-id,,,,23,Yandex,1456,day,https://id.wikipedia.org/wiki/Yandex,id.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-id,,,,24,Guru Sekumpul,1448,day,https://id.wikipedia.org/wiki/Guru_Sekumpul,id.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-id,,,,25,XHamster,1436,day,https://id.wikipedia.org/wiki/XHamster,id.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-ja,,,,1,メインページ,626328,day,https://ja.wikipedia.org/wiki/メインページ,ja.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-ja,,,,2,豊臣秀長,112910,day,https://ja.wikipedia.org/wiki/豊臣秀長,ja.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-ja,,,,3,小栗忠順,85769,day,https://ja.wikipedia.org/wiki/小栗忠順,ja.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-ja,,,,4,大竹しのぶ,85214,day,https://ja.wikipedia.org/wiki/大竹しのぶ,ja.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-ja,,,,5,豊臣秀保,82403,day,https://ja.wikipedia.org/wiki/豊臣秀保,ja.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-ja,,,,6,宮川大助・花子,74165,day,https://ja.wikipedia.org/wiki/宮川大助・花子,ja.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-ja,,,,7,小南光司,69909,day,https://ja.wikipedia.org/wiki/小南光司,ja.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-ja,,,,8,渡邊圭祐,56503,day,https://ja.wikipedia.org/wiki/渡邊圭祐,ja.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-ja,,,,9,宮﨑あおい,52653,day,https://ja.wikipedia.org/wiki/宮﨑あおい,ja.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-ja,,,,10,明石家さんま,50372,day,https://ja.wikipedia.org/wiki/明石家さんま,ja.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-ja,,,,11,逆賊の幕臣,50343,day,https://ja.wikipedia.org/wiki/逆賊の幕臣,ja.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-ja,,,,12,前川恭子,48169,day,https://ja.wikipedia.org/wiki/前川恭子,ja.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-ja,,,,13,豊臣秀吉,40744,day,https://ja.wikipedia.org/wiki/豊臣秀吉,ja.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-ja,,,,14,緑川静香,40187,day,https://ja.wikipedia.org/wiki/緑川静香,ja.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-ja,,,,15,宮澤エマ,35842,day,https://ja.wikipedia.org/wiki/宮澤エマ,ja.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-ja,,,,16,島田麻央,35133,day,https://ja.wikipedia.org/wiki/島田麻央,ja.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-ja,,,,17,藤堂高虎,31268,day,https://ja.wikipedia.org/wiki/藤堂高虎,ja.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-ja,,,,18,奥田いろは,30968,day,https://ja.wikipedia.org/wiki/奥田いろは,ja.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-ja,,,,19,Zeebra,30922,day,https://ja.wikipedia.org/wiki/Zeebra,ja.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-ja,,,,20,IMALU,28480,day,https://ja.wikipedia.org/wiki/IMALU,ja.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-ja,,,,21,パンチ (ニホンザル),24656,day,https://ja.wikipedia.org/wiki/パンチ_(ニホンザル),ja.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-ja,,,,22,豊臣秀次,23514,day,https://ja.wikipedia.org/wiki/豊臣秀次,ja.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-ja,,,,23,居谷匠真,22172,day,https://ja.wikipedia.org/wiki/居谷匠真,ja.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-ja,,,,24,豊臣兄弟!,21995,day,https://ja.wikipedia.org/wiki/豊臣兄弟!,ja.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-ja,,,,25,KEY TO LIT,21827,day,https://ja.wikipedia.org/wiki/KEY_TO_LIT,ja.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-kn,,,,1,ಕುವೆಂಪು,265,day,https://kn.wikipedia.org/wiki/ಕುವೆಂಪು,kn.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-kn,,,,2,ಮುಖ್ಯ ಪುಟ,244,day,https://kn.wikipedia.org/wiki/ಮುಖ್ಯ_ಪುಟ,kn.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-kn,,,,3,ಸಂಭೋಗ,191,day,https://kn.wikipedia.org/wiki/ಸಂಭೋಗ,kn.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-kn,,,,4,ಕನ್ನಡ,131,day,https://kn.wikipedia.org/wiki/ಕನ್ನಡ,kn.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-kn,,,,5,ಬಸವೇಶ್ವರ,129,day,https://kn.wikipedia.org/wiki/ಬಸವೇಶ್ವರ,kn.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-kn,,,,6,ಸಂಭೋಗ ಭಂಗಿಗಳು,117,day,https://kn.wikipedia.org/wiki/ಸಂಭೋಗ_ಭಂಗಿಗಳು,kn.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-kn,,,,7,ಜ್ಞಾನಪೀಠ ಪ್ರಶಸ್ತಿ ಪುರಸ್ಕೃತ ಕನ್ನಡಿಗರು,107,day,https://kn.wikipedia.org/wiki/ಜ್ಞಾನಪೀಠ_ಪ್ರಶಸ್ತಿ_ಪುರಸ್ಕೃತ_ಕನ್ನಡಿಗರು,kn.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-kn,,,,8,ಹಸ್ತ ಮೈಥುನ,95,day,https://kn.wikipedia.org/wiki/ಹಸ್ತ_ಮೈಥುನ,kn.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-kn,,,,9,ದ.ರಾ.ಬೇಂದ್ರೆ,92,day,https://kn.wikipedia.org/wiki/ದ.ರಾ.ಬೇಂದ್ರೆ,kn.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-kn,,,,10,ಎ.ಪಿ.ಜೆ.ಅಬ್ದುಲ್ ಕಲಾಂ,85,day,https://kn.wikipedia.org/wiki/ಎ.ಪಿ.ಜೆ.ಅಬ್ದುಲ್_ಕಲಾಂ,kn.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-kn,,,,11,ಬಿ. ಆರ್. ಅಂಬೇಡ್ಕರ್,83,day,https://kn.wikipedia.org/wiki/ಬಿ._ಆರ್._ಅಂಬೇಡ್ಕರ್,kn.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-kn,,,,12,ಕನಕದಾಸರು,77,day,https://kn.wikipedia.org/wiki/ಕನಕದಾಸರು,kn.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-kn,,,,13,ಬಿಗ್ ಬಾಸ್ ಕನ್ನಡ (ಸೀಸನ್ 13),76,day,https://kn.wikipedia.org/wiki/ಬಿಗ್_ಬಾಸ್_ಕನ್ನಡ_(ಸೀಸನ್_13),kn.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-kn,,,,14,ಬುದ್ಧಿಮಾಂದ್ಯ,75,day,https://kn.wikipedia.org/wiki/ಬುದ್ಧಿಮಾಂದ್ಯ,kn.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-kn,,,,15,ಚಂದ್ರಶೇಖರ ಕಂಬಾರ,69,day,https://kn.wikipedia.org/wiki/ಚಂದ್ರಶೇಖರ_ಕಂಬಾರ,kn.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-kn,,,,16,ಸಲಹೆ,68,day,https://kn.wikipedia.org/wiki/ಸಲಹೆ,kn.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-kn,,,,17,ಕನ್ನಡ ಅಕ್ಷರಮಾಲೆ,62,day,https://kn.wikipedia.org/wiki/ಕನ್ನಡ_ಅಕ್ಷರಮಾಲೆ,kn.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-kn,,,,18,ಅಕ್ಕಮಹಾದೇವಿ,60,day,https://kn.wikipedia.org/wiki/ಅಕ್ಕಮಹಾದೇವಿ,kn.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-kn,,,,19,ಭಾರತದ ಸಂವಿಧಾನ,59,day,https://kn.wikipedia.org/wiki/ಭಾರತದ_ಸಂವಿಧಾನ,kn.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-kn,,,,20,ಕನ್ನಡ ಗುಣಿತಾಕ್ಷರಗಳು,57,day,https://kn.wikipedia.org/wiki/ಕನ್ನಡ_ಗುಣಿತಾಕ್ಷರಗಳು,kn.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-kn,,,,21,ಮಹಾತ್ಮ ಗಾಂಧಿ,57,day,https://kn.wikipedia.org/wiki/ಮಹಾತ್ಮ_ಗಾಂಧಿ,kn.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-kn,,,,22,ಪಿ.ಲಂಕೇಶ್,56,day,https://kn.wikipedia.org/wiki/ಪಿ.ಲಂಕೇಶ್,kn.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-kn,,,,23,ಪಂಪ,53,day,https://kn.wikipedia.org/wiki/ಪಂಪ,kn.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-kn,,,,24,ಕಾಮಸೂತ್ರ,52,day,https://kn.wikipedia.org/wiki/ಕಾಮಸೂತ್ರ,kn.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-kn,,,,25,ಜಿ.ಎಸ್.ಶಿವರುದ್ರಪ್ಪ,51,day,https://kn.wikipedia.org/wiki/ಜಿ.ಎಸ್.ಶಿವರುದ್ರಪ್ಪ,kn.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-ml,,,,1,കറുത്ത കുർബ്ബാന,675,day,https://ml.wikipedia.org/wiki/കറുത്ത_കുർബ്ബാന,ml.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-ml,,,,2,പ്രധാന താൾ,558,day,https://ml.wikipedia.org/wiki/പ്രധാന_താൾ,ml.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-ml,,,,3,കലാഭവൻ റഹ്മാൻ,345,day,https://ml.wikipedia.org/wiki/കലാഭവൻ_റഹ്മാൻ,ml.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-ml,,,,4,തുഞ്ചത്തെഴുത്തച്ഛൻ,254,day,https://ml.wikipedia.org/wiki/തുഞ്ചത്തെഴുത്തച്ഛൻ,ml.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-ml,,,,5,മലയാളം,144,day,https://ml.wikipedia.org/wiki/മലയാളം,ml.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-ml,,,,6,അടൂർ ഗോപാലകൃഷ്ണൻ,136,day,https://ml.wikipedia.org/wiki/അടൂർ_ഗോപാലകൃഷ്ണൻ,ml.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-ml,,,,7,ലൈംഗികബന്ധം,130,day,https://ml.wikipedia.org/wiki/ലൈംഗികബന്ധം,ml.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-ml,,,,8,വിരാട് കോഹ്‌ലി,122,day,https://ml.wikipedia.org/wiki/വിരാട്_കോഹ്‌ലി,ml.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-ml,,,,9,തൃപ്പൂണിത്തുറ ശ്രീപൂർണ്ണത്രയീശ ക്ഷേത്രം,110,day,https://ml.wikipedia.org/wiki/തൃപ്പൂണിത്തുറ_ശ്രീപൂർണ്ണത്രയീശ_ക്ഷേത്രം,ml.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-ml,,,,10,കെ.കെ. മുഹമ്മദ്,107,day,https://ml.wikipedia.org/wiki/കെ.കെ._മുഹമ്മദ്,ml.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-ml,,,,11,മീര ജാസ്മിൻ,105,day,https://ml.wikipedia.org/wiki/മീര_ജാസ്മിൻ,ml.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-ml,,,,12,മാതൃഭൂമി ദിനപ്പത്രം,102,day,https://ml.wikipedia.org/wiki/മാതൃഭൂമി_ദിനപ്പത്രം,ml.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-ml,,,,13,പി. സീതി ഹാജി,88,day,https://ml.wikipedia.org/wiki/പി._സീതി_ഹാജി,ml.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-ml,,,,14,ഏഷ്യാനെറ്റ് സംപ്രേഷണം ചെയ്യുന്ന പരിപാടികളുടെ പട്ടിക,78,day,https://ml.wikipedia.org/wiki/ഏഷ്യാനെറ്റ്_സംപ്രേഷണം_ചെയ്യുന്ന_പരിപാടികളുടെ_പട്ടിക,ml.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-ml,,,,15,തത്ത്വമസി,72,day,https://ml.wikipedia.org/wiki/തത്ത്വമസി,ml.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-ml,,,,16,ദയാ ബായ്,72,day,https://ml.wikipedia.org/wiki/ദയാ_ബായ്,ml.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-ml,,,,17,മനോജ് കെ. ജയൻ,70,day,https://ml.wikipedia.org/wiki/മനോജ്_കെ._ജയൻ,ml.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-ml,,,,18,ഉൽക്ക,66,day,https://ml.wikipedia.org/wiki/ഉൽക്ക,ml.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-ml,,,,19,ഉമ്മം,58,day,https://ml.wikipedia.org/wiki/ഉമ്മം,ml.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-ml,,,,20,മലയാളം അക്ഷരമാല,58,day,https://ml.wikipedia.org/wiki/മലയാളം_അക്ഷരമാല,ml.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-ml,,,,21,ഫസൽ വധക്കേസ്,57,day,https://ml.wikipedia.org/wiki/ഫസൽ_വധക്കേസ്,ml.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-ml,,,,22,കൈറ്റ് മാപ്‌സ്,57,day,https://ml.wikipedia.org/wiki/കൈറ്റ്_മാപ്‌സ്,ml.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-ml,,,,23,മമിത ബൈജു,55,day,https://ml.wikipedia.org/wiki/മമിത_ബൈജു,ml.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-ml,,,,24,സന്തോഷ് പണ്ഡിറ്റ്,52,day,https://ml.wikipedia.org/wiki/സന്തോഷ്_പണ്ഡിറ്റ്,ml.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-ml,,,,25,എം.ജി. സോമൻ,51,day,https://ml.wikipedia.org/wiki/എം.ജി._സോമൻ,ml.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-mr,,,,1,विठाबाई नारायणगावकर,2663,day,https://mr.wikipedia.org/wiki/विठाबाई_नारायणगावकर,mr.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-mr,,,,2,मटका,2281,day,https://mr.wikipedia.org/wiki/मटका,mr.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-mr,,,,3,ईठा,365,day,https://mr.wikipedia.org/wiki/ईठा,mr.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-mr,,,,4,जुने भारतीय चलन,360,day,https://mr.wikipedia.org/wiki/जुने_भारतीय_चलन,mr.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-mr,,,,5,मुखपृष्ठ,341,day,https://mr.wikipedia.org/wiki/मुखपृष्ठ,mr.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-mr,,,,6,नवग्रह स्तोत्र,286,day,https://mr.wikipedia.org/wiki/नवग्रह_स्तोत्र,mr.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-mr,,,,7,बाबासाहेब आंबेडकर,266,day,https://mr.wikipedia.org/wiki/बाबासाहेब_आंबेडकर,mr.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-mr,,,,8,मात्रावृत्त,204,day,https://mr.wikipedia.org/wiki/मात्रावृत्त,mr.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-mr,,,,9,छत्रपती शिवाजी महाराज,190,day,https://mr.wikipedia.org/wiki/छत्रपती_शिवाजी_महाराज,mr.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-mr,,,,10,विराट कोहली,179,day,https://mr.wikipedia.org/wiki/विराट_कोहली,mr.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-mr,,,,11,शरद पवार,177,day,https://mr.wikipedia.org/wiki/शरद_पवार,mr.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-mr,,,,12,दीपाली भोसले-सय्यद,153,day,https://mr.wikipedia.org/wiki/दीपाली_भोसले-सय्यद,mr.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-mr,,,,13,माणिक सीताराम गोडघाटे,150,day,https://mr.wikipedia.org/wiki/माणिक_सीताराम_गोडघाटे,mr.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-mr,,,,14,भारताचे संविधान,145,day,https://mr.wikipedia.org/wiki/भारताचे_संविधान,mr.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-mr,,,,15,नाना फडणवीस,142,day,https://mr.wikipedia.org/wiki/नाना_फडणवीस,mr.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-mr,,,,16,जया किशोरी,137,day,https://mr.wikipedia.org/wiki/जया_किशोरी,mr.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-mr,,,,17,अँजेलिना जोली,132,day,https://mr.wikipedia.org/wiki/अँजेलिना_जोली,mr.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-mr,,,,18,ज्ञानेश्वर,130,day,https://mr.wikipedia.org/wiki/ज्ञानेश्वर,mr.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-mr,,,,19,श्रद्धा कपूर,127,day,https://mr.wikipedia.org/wiki/श्रद्धा_कपूर,mr.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-mr,,,,20,मराठी भाषा,127,day,https://mr.wikipedia.org/wiki/मराठी_भाषा,mr.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-mr,,,,21,महात्मा फुले,125,day,https://mr.wikipedia.org/wiki/महात्मा_फुले,mr.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-mr,,,,22,उज्ज्वल निकम,123,day,https://mr.wikipedia.org/wiki/उज्ज्वल_निकम,mr.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-mr,,,,23,महाराष्ट्रातील प्रादेशिक वाहन नोंदणी क्रमांक यादी,118,day,https://mr.wikipedia.org/wiki/महाराष्ट्रातील_प्रादेशिक_वाहन_नोंदणी_क्रमांक_यादी,mr.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-mr,,,,24,चंपाषष्ठी,113,day,https://mr.wikipedia.org/wiki/चंपाषष्ठी,mr.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-mr,,,,25,स्मिता पाटील,112,day,https://mr.wikipedia.org/wiki/स्मिता_पाटील,mr.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-pt,,,,1,Diego Lopes,51059,day,https://pt.wikipedia.org/wiki/Diego_Lopes,pt.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-pt,,,,2,Charles Oliveira,14783,day,https://pt.wikipedia.org/wiki/Charles_Oliveira,pt.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-pt,,,,3,Alex Poatan,12667,day,https://pt.wikipedia.org/wiki/Alex_Poatan,pt.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-pt,,,,4,Mamelodi Sundowns Football Club,11131,day,https://pt.wikipedia.org/wiki/Mamelodi_Sundowns_Football_Club,pt.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-pt,,,,5,Lee Majors,10103,day,https://pt.wikipedia.org/wiki/Lee_Majors,pt.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-pt,,,,6,Marcus Menna,9166,day,https://pt.wikipedia.org/wiki/Marcus_Menna,pt.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-pt,,,,7,JonBenét Ramsey,8159,day,https://pt.wikipedia.org/wiki/JonBenét_Ramsey,pt.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-pt,,,,8,Sergei Pavlovich,8112,day,https://pt.wikipedia.org/wiki/Sergei_Pavlovich,pt.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-pt,,,,9,Mell Muzzillo,7214,day,https://pt.wikipedia.org/wiki/Mell_Muzzillo,pt.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-pt,,,,10,Talpidae,7204,day,https://pt.wikipedia.org/wiki/Talpidae,pt.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-pt,,,,11,Carlos Alberto de Nóbrega,6101,day,https://pt.wikipedia.org/wiki/Carlos_Alberto_de_Nóbrega,pt.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-pt,,,,12,Deen Castronovo,6019,day,https://pt.wikipedia.org/wiki/Deen_Castronovo,pt.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-pt,,,,13,Almir Sater,5807,day,https://pt.wikipedia.org/wiki/Almir_Sater,pt.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-pt,,,,14,Otto (cantor),3911,day,https://pt.wikipedia.org/wiki/Otto_(cantor),pt.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-pt,,,,15,UFC 335,3792,day,https://pt.wikipedia.org/wiki/UFC_335,pt.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-pt,,,,16,Lista de clubes campeões mundiais de futebol,3763,day,https://pt.wikipedia.org/wiki/Lista_de_clubes_campeões_mundiais_de_futebol,pt.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-pt,,,,17,Copa Libertadores da América de 2027,3637,day,https://pt.wikipedia.org/wiki/Copa_Libertadores_da_América_de_2027,pt.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-pt,,,,18,FalleN,3445,day,https://pt.wikipedia.org/wiki/FalleN,pt.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-pt,,,,19,Luzia de Siracusa,3349,day,https://pt.wikipedia.org/wiki/Luzia_de_Siracusa,pt.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-pt,,,,20,Brasil,3167,day,https://pt.wikipedia.org/wiki/Brasil,pt.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-pt,,,,21,Renato Moicano,2954,day,https://pt.wikipedia.org/wiki/Renato_Moicano,pt.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-pt,,,,22,Sociedade Esportiva Palmeiras,2936,day,https://pt.wikipedia.org/wiki/Sociedade_Esportiva_Palmeiras,pt.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-pt,,,,23,Manuel de Nóbrega,2928,day,https://pt.wikipedia.org/wiki/Manuel_de_Nóbrega,pt.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-pt,,,,24,Copa Intercontinental da FIFA de 2026,2926,day,https://pt.wikipedia.org/wiki/Copa_Intercontinental_da_FIFA_de_2026,pt.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-pt,,,,25,Elizabeth Holmes,2875,day,https://pt.wikipedia.org/wiki/Elizabeth_Holmes,pt.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-ru,,,,1,Заглавная страница,180148,day,https://ru.wikipedia.org/wiki/Заглавная_страница,ru.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-ru,,,,2,Руссо-Балт,28018,day,https://ru.wikipedia.org/wiki/Руссо-Балт,ru.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-ru,,,,3,"Бивол, Дмитрий Юрьевич",21373,day,"https://ru.wikipedia.org/wiki/Бивол,_Дмитрий_Юрьевич",ru.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-ru,,,,4,"Павлович, Сергей Владимирович",16177,day,"https://ru.wikipedia.org/wiki/Павлович,_Сергей_Владимирович",ru.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-ru,,,,5,"Нагель, Андрей Платонович",14785,day,"https://ru.wikipedia.org/wiki/Нагель,_Андрей_Платонович",ru.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-ru,,,,6,"Збруев, Александр Викторович",14780,day,"https://ru.wikipedia.org/wiki/Збруев,_Александр_Викторович",ru.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-ru,,,,7,Список умерших в 2026 году,13680,day,https://ru.wikipedia.org/wiki/Список_умерших_в_2026_году,ru.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-ru,,,,8,"Перейра, Алекс",13291,day,"https://ru.wikipedia.org/wiki/Перейра,_Алекс",ru.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-ru,,,,9,Сармат (ракетный комплекс),12436,day,https://ru.wikipedia.org/wiki/Сармат_(ракетный_комплекс),ru.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-ru,,,,10,"Айзенкот, Гади",11799,day,"https://ru.wikipedia.org/wiki/Айзенкот,_Гади",ru.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-ru,,,,11,Тяп-ляп,11449,day,https://ru.wikipedia.org/wiki/Тяп-ляп,ru.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-ru,,,,12,"Лопес, Диегу (боец)",11197,day,"https://ru.wikipedia.org/wiki/Лопес,_Диегу_(боец)",ru.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-ru,,,,13,IMGSRC.RU,10679,day,https://ru.wikipedia.org/wiki/IMGSRC.RU,ru.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-ru,,,,14,"Цзю, Тим",10559,day,"https://ru.wikipedia.org/wiki/Цзю,_Тим",ru.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-ru,,,,15,"Сихарулидзе, Антон Тариэльевич",9849,day,"https://ru.wikipedia.org/wiki/Сихарулидзе,_Антон_Тариэльевич",ru.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-ru,,,,16,"Ковальчук, Юлия Олеговна",9627,day,"https://ru.wikipedia.org/wiki/Ковальчук,_Юлия_Олеговна",ru.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-ru,,,,17,Голодные игры (серия фильмов),9502,day,https://ru.wikipedia.org/wiki/Голодные_игры_(серия_фильмов),ru.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-ru,,,,18,"Оливейра, Чарльз",9242,day,"https://ru.wikipedia.org/wiki/Оливейра,_Чарльз",ru.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-ru,,,,19,"Макаревич, Андрей Вадимович",9101,day,"https://ru.wikipedia.org/wiki/Макаревич,_Андрей_Вадимович",ru.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-ru,,,,20,Битва моторов,8839,day,https://ru.wikipedia.org/wiki/Битва_моторов,ru.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-ru,,,,21,RuTracker.org,8373,day,https://ru.wikipedia.org/wiki/RuTracker.org,ru.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-ru,,,,22,Пинап,8217,day,https://ru.wikipedia.org/wiki/Пинап,ru.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-ru,,,,23,"Лекарев, Николай Григорьевич",8155,day,"https://ru.wikipedia.org/wiki/Лекарев,_Николай_Григорьевич",ru.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-ru,,,,24,"Горбань, Мария Александровна",7489,day,"https://ru.wikipedia.org/wiki/Горбань,_Мария_Александровна",ru.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-ru,,,,25,"Нетаньяху, Биньямин",7380,day,"https://ru.wikipedia.org/wiki/Нетаньяху,_Биньямин",ru.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-ta,,,,1,ராம்குமார் (இயக்குநர்),2175,day,https://ta.wikipedia.org/wiki/ராம்குமார்_(இயக்குநர்),ta.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-ta,,,,2,"தமிழ்த் திரைப்படங்களின் பட்டியல், 2026",1312,day,"https://ta.wikipedia.org/wiki/தமிழ்த்_திரைப்படங்களின்_பட்டியல்,_2026",ta.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-ta,,,,3,தமிழ்த் திரைப்படங்களின் பட்டியல் (ஆண்டு வரிசை),741,day,https://ta.wikipedia.org/wiki/தமிழ்த்_திரைப்படங்களின்_பட்டியல்_(ஆண்டு_வரிசை),ta.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-ta,,,,4,முதற்பக்கம்,688,day,https://ta.wikipedia.org/wiki/முதற்பக்கம்,ta.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-ta,,,,5,எஸ். வி. ராஜதுரை,313,day,https://ta.wikipedia.org/wiki/எஸ்._வி._ராஜதுரை,ta.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-ta,,,,6,நவநீதம் பிள்ளை,299,day,https://ta.wikipedia.org/wiki/நவநீதம்_பிள்ளை,ta.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-ta,,,,7,மூக்குத்தி அம்மன் 2,274,day,https://ta.wikipedia.org/wiki/மூக்குத்தி_அம்மன்_2,ta.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-ta,,,,8,திருவிடைமருதூர் மகாலிங்கேஸ்வரர் கோயில்,247,day,https://ta.wikipedia.org/wiki/திருவிடைமருதூர்_மகாலிங்கேஸ்வரர்_கோயில்,ta.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-ta,,,,9,ராட்சசன் (திரைப்படம்),238,day,https://ta.wikipedia.org/wiki/ராட்சசன்_(திரைப்படம்),ta.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-ta,,,,10,சுப்பிரமணிய பாரதி,235,day,https://ta.wikipedia.org/wiki/சுப்பிரமணிய_பாரதி,ta.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-ta,,,,11,ஆண் தமிழ்ப் பெயர்கள்,227,day,https://ta.wikipedia.org/wiki/ஆண்_தமிழ்ப்_பெயர்கள்,ta.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-ta,,,,12,பழனி பாபா,224,day,https://ta.wikipedia.org/wiki/பழனி_பாபா,ta.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-ta,,,,13,மக்கள் காவலன்,216,day,https://ta.wikipedia.org/wiki/மக்கள்_காவலன்,ta.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-ta,,,,14,அறுபடைவீடுகள்,197,day,https://ta.wikipedia.org/wiki/அறுபடைவீடுகள்,ta.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-ta,,,,15,தமிழ்,195,day,https://ta.wikipedia.org/wiki/தமிழ்,ta.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-ta,,,,16,பெண் தமிழ்ப் பெயர்கள்,195,day,https://ta.wikipedia.org/wiki/பெண்_தமிழ்ப்_பெயர்கள்,ta.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-ta,,,,17,திசம்பர் 14,177,day,https://ta.wikipedia.org/wiki/திசம்பர்_14,ta.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-ta,,,,18,திசம்பர் 13,162,day,https://ta.wikipedia.org/wiki/திசம்பர்_13,ta.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-ta,,,,19,விராட் கோலி,158,day,https://ta.wikipedia.org/wiki/விராட்_கோலி,ta.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-ta,,,,20,"தமிழ்த் திரைப்படங்களின் பட்டியல், 2025",153,day,"https://ta.wikipedia.org/wiki/தமிழ்த்_திரைப்படங்களின்_பட்டியல்,_2025",ta.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-ta,,,,21,புலிக்குத்தி பாண்டி,140,day,https://ta.wikipedia.org/wiki/புலிக்குத்தி_பாண்டி,ta.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-ta,,,,22,சுய இன்பம்,137,day,https://ta.wikipedia.org/wiki/சுய_இன்பம்,ta.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-ta,,,,23,முண்டாசுப்பட்டி,136,day,https://ta.wikipedia.org/wiki/முண்டாசுப்பட்டி,ta.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-ta,,,,24,வாய்வழிப் பாலுறவு,133,day,https://ta.wikipedia.org/wiki/வாய்வழிப்_பாலுறவு,ta.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-ta,,,,25,இந்தியா,122,day,https://ta.wikipedia.org/wiki/இந்தியா,ta.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-te,,,,1,తెలుగు సినిమాలు 2026,7270,day,https://te.wikipedia.org/wiki/తెలుగు_సినిమాలు_2026,te.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-te,,,,2,ఇడుపు కాయితం,5063,day,https://te.wikipedia.org/wiki/ఇడుపు_కాయితం,te.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-te,,,,3,సుప్రియ యార్లగడ్డ,936,day,https://te.wikipedia.org/wiki/సుప్రియ_యార్లగడ్డ,te.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-te,,,,4,మొదటి పేజీ,611,day,https://te.wikipedia.org/wiki/మొదటి_పేజీ,te.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-te,,,,5,త్రినాథ వ్రతకల్పం,422,day,https://te.wikipedia.org/wiki/త్రినాథ_వ్రతకల్పం,te.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-te,,,,6,తెలుగు సినిమాలు 2025,385,day,https://te.wikipedia.org/wiki/తెలుగు_సినిమాలు_2025,te.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-te,,,,7,ప్రియదర్శి పులికొండ,362,day,https://te.wikipedia.org/wiki/ప్రియదర్శి_పులికొండ,te.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-te,,,,8,సాత్విక వీరవల్లి,346,day,https://te.wikipedia.org/wiki/సాత్విక_వీరవల్లి,te.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-te,,,,9,సుజాత దీక్షిత్,328,day,https://te.wikipedia.org/wiki/సుజాత_దీక్షిత్,te.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-te,,,,10,మౌళి (నటుడు),297,day,https://te.wikipedia.org/wiki/మౌళి_(నటుడు),te.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-te,,,,11,విరాట్ కోహ్లి,273,day,https://te.wikipedia.org/wiki/విరాట్_కోహ్లి,te.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-te,,,,12,భారతదేశంలో కోడి పందాలు,257,day,https://te.wikipedia.org/wiki/భారతదేశంలో_కోడి_పందాలు,te.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-te,,,,13,గరివిడి లక్ష్మి,241,day,https://te.wikipedia.org/wiki/గరివిడి_లక్ష్మి,te.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-te,,,,14,బ్రహ్మ,208,day,https://te.wikipedia.org/wiki/బ్రహ్మ,te.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-te,,,,15,శ్రీమతి (2026 సినిమా),203,day,https://te.wikipedia.org/wiki/శ్రీమతి_(2026_సినిమా),te.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-te,,,,16,లోహిత్ కుమార్,199,day,https://te.wikipedia.org/wiki/లోహిత్_కుమార్,te.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-te,,,,17,పార్వతి,175,day,https://te.wikipedia.org/wiki/పార్వతి,te.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-te,,,,18,రోహిత్ శర్మ,170,day,https://te.wikipedia.org/wiki/రోహిత్_శర్మ,te.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-te,,,,19,తెల్లకాగితం,169,day,https://te.wikipedia.org/wiki/తెల్లకాగితం,te.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-te,,,,20,బిగ్‌బాస్ (తెలుగు రియాలిటీ గేమ్),166,day,https://te.wikipedia.org/wiki/బిగ్‌బాస్_(తెలుగు_రియాలిటీ_గేమ్),te.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-te,,,,21,పరివేషము,165,day,https://te.wikipedia.org/wiki/పరివేషము,te.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-te,,,,22,త్రిగుణ్,158,day,https://te.wikipedia.org/wiki/త్రిగుణ్,te.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-te,,,,23,దేబ్జానీ మోదక్,157,day,https://te.wikipedia.org/wiki/దేబ్జానీ_మోదక్,te.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-te,,,,24,మహేంద్రగిరి వారాహి,134,day,https://te.wikipedia.org/wiki/మహేంద్రగిరి_వారాహి,te.wikipedia
+2026-12-13,2026-12-14T14:11Z,wikipedia-te,,,,25,చిత్తూరు నాగయ్య,133,day,https://te.wikipedia.org/wiki/చిత్తూరు_నాగయ్య,te.wikipedia
 2026-12-13,2026-12-13T04:30Z,x-trends,AE,,,1,#ماراثون_أدنوك_أبوظبي,0,now,https://twitter.com/search?q=%23%D9%85%D8%A7%D8%B1%D8%A7%D8%AB%D9%88%D9%86_%D8%A3%D8%AF%D9%86%D9%88%D9%83_%D8%A3%D8%A8%D9%88%D8%B8%D8%A8%D9%8A,
 2026-12-13,2026-12-13T21:41Z,x-trends,AE,,,1,#سلطان_النيادي,0,now,https://twitter.com/search?q=%23%D8%B3%D9%84%D8%B7%D8%A7%D9%86_%D8%A7%D9%84%D9%86%D9%8A%D8%A7%D8%AF%D9%8A,
 2026-12-13,2026-12-13T04:30Z,x-trends,AE,,,2,Astra,0,now,https://twitter.com/search?q=Astra,
