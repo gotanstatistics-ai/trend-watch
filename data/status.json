@@ -1,25 +1,25 @@
 {
-  "fetched_at": "2027-01-02T06:23Z",
+  "fetched_at": "2027-01-02T18:26Z",
   "sources": {
     "google-trends": {
       "ok": true,
-      "rows": 482,
-      "seconds": 78
+      "rows": 515,
+      "seconds": 102
     },
     "wikipedia": {
       "ok": true,
       "rows": 971,
-      "seconds": 35
+      "seconds": 38
     },
     "x-trends": {
       "ok": true,
-      "rows": 3749,
-      "seconds": 19
+      "rows": 3750,
+      "seconds": 24
     },
     "google-news": {
       "ok": true,
       "rows": 780,
-      "seconds": 6
+      "seconds": 7
     },
     "youtube": {
       "ok": true,
@@ -28,13 +28,13 @@
     },
     "youtube-suggest": {
       "ok": true,
-      "rows": 7046,
-      "seconds": 151
+      "rows": 5743,
+      "seconds": 170
     },
     "lane-news": {
       "ok": true,
       "rows": 270,
-      "seconds": 4
+      "seconds": 30
     }
   }
 }
